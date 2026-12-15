@@ -13,6 +13,11 @@ try:
     json.dump([{"name": x["name"], "voice_id": x["voice_id"], "labels": x.get("labels"), "category": x.get("category")} for x in v["voices"]],
               open("tts/voices.json", "w"), ensure_ascii=False, indent=1)
 except Exception as e: print("voices list failed:", e)
+try:
+    m = json.loads(api("/v1/models"))
+    json.dump([{"model_id": x["model_id"], "name": x.get("name"), "languages": [l.get("language_id") for l in x.get("languages", [])][:80]} for x in m],
+              open("tts/models.json", "w"), ensure_ascii=False, indent=1)
+except Exception as e: print("models list failed:", e)
 default = {"voices": {"george": "JBFqnCBsd6RMkjVDRZzb"}, "models": ["eleven_multilingual_v2"]}
 for job in sorted(glob.glob("tts/*/")):
     cfgp = os.path.join(job, "config.json")
