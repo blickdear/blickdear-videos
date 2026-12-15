@@ -1,6 +1,6 @@
 """Generate speech for every tts/<job>/<n>.txt that has no audio yet (ElevenLabs API).
 Config per job: tts/<job>/config.json {"voices": {...name: voice_id}, "models": [...]} (optional)."""
-import os, json, glob, sys, urllib.request
+import os, json, glob, sys, re, subprocess, tempfile, urllib.request
 KEY = os.environ.get("ELEVENLABS_API_KEY")
 if not KEY: sys.exit("ELEVENLABS_API_KEY secret missing")
 def api(path, data=None):
@@ -19,9 +19,28 @@ try:
               open("tts/models.json", "w"), ensure_ascii=False, indent=1)
 except Exception as e: print("models list failed:", e)
 default = {"voices": {"george": "JBFqnCBsd6RMkjVDRZzb"}, "models": ["eleven_multilingual_v2"]}
+def tts(vid, model, text, lang, settings, prev=None, nxt=None):
+    body = {"text": text, "model_id": model, "voice_settings": settings}
+    if lang: body["language_code"] = lang
+    if prev: body["previous_text"] = prev
+    if nxt: body["next_text"] = nxt
+    try:
+        return api(f"/v1/text-to-speech/{vid}?output_format=mp3_44100_128", body)
+    except Exception as e:
+        print("retry without extras:", e, getattr(e, "read", lambda: b"")()[:300])
+        for k in ("previous_text", "next_text"): body.pop(k, None)
+        return api(f"/v1/text-to-speech/{vid}?output_format=mp3_44100_128", body)
+
+def trimmed(src, dst):
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", src, "-af",
+        "silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse",
+        "-ar", "44100", "-ac", "1", dst], check=True)
+
+default = {"voices": {"george": "JBFqnCBsd6RMkjVDRZzb"}, "models": ["eleven_multilingual_v2"]}
 for job in sorted(glob.glob("tts/*/")):
     cfgp = os.path.join(job, "config.json")
     cfg = json.load(open(cfgp)) if os.path.exists(cfgp) else default
+    settings = cfg.get("voice_settings", {"stability": 0.45, "similarity_boost": 0.8, "style": 0.3, "use_speaker_boost": True})
     for txt in sorted(glob.glob(os.path.join(job, "*.txt"))):
         text = open(txt, encoding="utf-8").read().strip()
         base = txt[:-4]
@@ -29,18 +48,27 @@ for job in sorted(glob.glob("tts/*/")):
             for model in cfg["models"]:
                 out = f"{base}__{vname}__{model}.mp3"
                 if os.path.exists(out): continue
-                body = {"text": text, "model_id": model, "voice_settings": {"stability": 0.45, "similarity_boost": 0.8, "style": 0.3, "use_speaker_boost": True}}
-                if model == "eleven_v3": body["voice_settings"] = {"stability": 0.5}
-                if cfg.get("language_code"): body["language_code"] = cfg["language_code"]
-                if cfg.get("voice_settings"): body["voice_settings"] = cfg["voice_settings"]
                 try:
-                    try:
-                        audio = api(f"/v1/text-to-speech/{vid}?output_format=mp3_44100_128", body)
-                    except Exception as e1:
-                        if "language_code" not in body: raise
-                        print("retry without language_code:", e1, getattr(e1, "read", lambda: b"")()[:200])
-                        body.pop("language_code"); audio = api(f"/v1/text-to-speech/{vid}?output_format=mp3_44100_128", body)
-                    open(out, "wb").write(audio); print("ok", out)
+                    if "<de>" not in text:
+                        open(out, "wb").write(tts(vid, model, text, cfg.get("language_code"), settings)); print("ok", out); continue
+                    # segmented: German terms spoken with language_code de, the rest with the main language
+                    parts = [p for p in re.split(r"(<de>.*?</de>)", text) if p.strip()]
+                    segs = [(p[4:-5].strip(), "de") if p.startswith("<de>") else (p.strip(), cfg.get("language_code")) for p in parts]
+                    plain = [t for t, _ in segs]
+                    tmp = tempfile.mkdtemp(); files = []
+                    for k, (t, lang) in enumerate(segs):
+                        raw = os.path.join(tmp, f"{k}.mp3"); open(raw, "wb").write(tts(vid, model, t, lang, settings,
+                            " ".join(plain[:k])[-300:] or None, " ".join(plain[k+1:])[:300] or None))
+                        tw = os.path.join(tmp, f"{k}.wav"); trimmed(raw, tw); files.append(tw)
+                    gap = os.path.join(tmp, "gap.wav")
+                    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono", "-t", "0.09", gap], check=True)
+                    seq = []
+                    for k, f in enumerate(files):
+                        seq.append(f)
+                        if k < len(files) - 1: seq.append(gap)
+                    lst = os.path.join(tmp, "l.txt"); open(lst, "w").write("".join(f"file '{f}'\n" for f in seq))
+                    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c:a", "libmp3lame", "-b:a", "128k", out], check=True)
+                    print("ok (segmented)", out)
                 except Exception as e:
                     msg = getattr(e, "read", lambda: b"")().decode(errors="ignore")
                     print("FAIL", out, e, msg[:300])
