@@ -31,8 +31,15 @@ for job in sorted(glob.glob("tts/*/")):
                 if os.path.exists(out): continue
                 body = {"text": text, "model_id": model, "voice_settings": {"stability": 0.45, "similarity_boost": 0.8, "style": 0.3, "use_speaker_boost": True}}
                 if model == "eleven_v3": body["voice_settings"] = {"stability": 0.5}
+                if cfg.get("language_code"): body["language_code"] = cfg["language_code"]
+                if cfg.get("voice_settings"): body["voice_settings"] = cfg["voice_settings"]
                 try:
-                    audio = api(f"/v1/text-to-speech/{vid}?output_format=mp3_44100_128", body)
+                    try:
+                        audio = api(f"/v1/text-to-speech/{vid}?output_format=mp3_44100_128", body)
+                    except Exception as e1:
+                        if "language_code" not in body: raise
+                        print("retry without language_code:", e1, getattr(e1, "read", lambda: b"")()[:200])
+                        body.pop("language_code"); audio = api(f"/v1/text-to-speech/{vid}?output_format=mp3_44100_128", body)
                     open(out, "wb").write(audio); print("ok", out)
                 except Exception as e:
                     msg = getattr(e, "read", lambda: b"")().decode(errors="ignore")
