@@ -54,6 +54,7 @@ for job in sorted(glob.glob("tts/*/")):
                     # segmented: German terms spoken with language_code de, the rest with the main language
                     parts = [p for p in re.split(r"(<de>.*?</de>)", text) if p.strip()]
                     segs = [(p[4:-5].strip(), "de") if p.startswith("<de>") else (p.strip(), cfg.get("language_code")) for p in parts]
+                    segs = [(t, l) for t, l in segs if re.search(r"\w", t)]  # drop punctuation-only pieces
                     plain = [t for t, _ in segs]
                     tmp = tempfile.mkdtemp(); files = []
                     for k, (t, lang) in enumerate(segs):
