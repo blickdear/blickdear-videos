@@ -1,6 +1,9 @@
 """Generate speech for every tts/<job>/<n>.txt that has no audio yet (ElevenLabs API).
 Config per job: tts/<job>/config.json {"voices": {...name: voice_id}, "models": [...]} (optional)."""
 import os, json, glob, sys, re, subprocess, tempfile, urllib.request
+from importlib.util import find_spec
+if not find_spec("numpy"): subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--user", "--break-system-packages", "numpy"], check=True); import site; sys.path.append(site.getusersitepackages())
+import tts_de
 KEY = os.environ.get("ELEVENLABS_API_KEY")
 if not KEY: sys.exit("ELEVENLABS_API_KEY secret missing")
 def api(path, data=None):
@@ -58,9 +61,17 @@ for job in sorted(glob.glob("tts/*/")):
                     plain = [t for t, _ in segs]
                     tmp = tempfile.mkdtemp(); files = []
                     for k, (t, lang) in enumerate(segs):
+                        if lang == "de" and cfg.get("german") == "sentence":  # recorded in a German sentence, shared library
+                            files.append(tts_de.word(api, vid, vname, model, t)); continue
                         raw = os.path.join(tmp, f"{k}.mp3"); open(raw, "wb").write(tts(vid, model, t, lang, settings,
                             " ".join(plain[:k])[-300:] or None, " ".join(plain[k+1:])[:300] or None))
                         tw = os.path.join(tmp, f"{k}.wav"); trimmed(raw, tw); files.append(tw)
+                    if cfg.get("german") == "sentence":  # German words as loud as the Arabic around them
+                        ar = [tts_de.loud(tts_de.decode(f)) for f, (_, l) in zip(files, segs) if l != "de"]
+                        for k, (f, (_, l)) in enumerate(zip(list(files), segs)):
+                            x = tts_de.decode(f)
+                            if l == "de" and ar and tts_de.loud(x): x = (x * (sum(ar) / len(ar) / tts_de.loud(x))).clip(-.97, .97)
+                            files[k] = os.path.join(tmp, f"n{k}.wav"); tts_de.save(x, files[k])
                     gap = os.path.join(tmp, "gap.wav")
                     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono", "-t", "0.09", gap], check=True)
                     seq = []
@@ -74,4 +85,4 @@ for job in sorted(glob.glob("tts/*/")):
                     msg = getattr(e, "read", lambda: b"")().decode(errors="ignore")
                     print("FAIL", out, e, msg[:300])
 
-from tts_de import run; run(api)  # opt-in jobs with words.json
+tts_de.check()
