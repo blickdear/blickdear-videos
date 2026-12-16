@@ -1,0 +1,16 @@
+{
+ "krankenkasse__brian.wav": {
+  "word_heard": "Krankenkasse",
+  "word_lang": "de",
+  "p_de": 0.777,
+  "sentence_heard": "Das Thema heute heißt Krankenkasse. Danach geht es weiter.",
+  "sentence_lang": "de"
+ },
+ "jobcenter__brian.wav": {
+  "word_heard": "Job Center.",
+  "word_lang": "en",
+  "p_de": 0.014,
+  "sentence_heard": "Das Thema heute heißt Jobcenter. Danach geht es weiter.",
+  "sentence_lang": "de"
+ }
+}
