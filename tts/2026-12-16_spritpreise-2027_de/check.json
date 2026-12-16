@@ -1,0 +1,288 @@
+[
+ {
+  "clip": "autobahn__eleven_flash_v2_5__cut.wav",
+  "lang": "de",
+  "p": {
+   "de": 0.468,
+   "en": 0.317,
+   "ar": 0.003,
+   "nl": 0.008
+  },
+  "auto": " Autobahn",
+  "de": " Autobahn",
+  "wp": [
+   [
+    " Autobahn",
+    0.946
+   ]
+  ]
+ },
+ {
+  "clip": "autobahn__eleven_multilingual_v2__cut.wav",
+  "lang": "de",
+  "p": {
+   "de": 0.598,
+   "en": 0.278,
+   "ar": 0.001,
+   "nl": 0.006
+  },
+  "auto": " Autobahn",
+  "de": " Autobahn",
+  "wp": [
+   [
+    " Autobahn",
+    0.93
+   ]
+  ]
+ },
+ {
+  "clip": "autobahn__eleven_v4__cut.wav",
+  "lang": "de",
+  "p": {
+   "de": 0.781,
+   "en": 0.118,
+   "ar": 0.001,
+   "nl": 0.003
+  },
+  "auto": " Autobahn",
+  "de": " Autobahn",
+  "wp": [
+   [
+    " Autobahn",
+    0.934
+   ]
+  ]
+ },
+ {
+  "clip": "e10__eleven_flash_v2_5__cut.wav",
+  "lang": "en",
+  "p": {
+   "de": 0.009,
+   "en": 0.903,
+   "ar": 0.003,
+   "nl": 0.003
+  },
+  "auto": " It's in.",
+  "de": " It's in.",
+  "wp": [
+   [
+    " It's",
+    0.722
+   ],
+   [
+    " in.",
+    0.942
+   ]
+  ]
+ },
+ {
+  "clip": "e10__eleven_multilingual_v2__cut.wav",
+  "lang": "en",
+  "p": {
+   "de": 0.011,
+   "en": 0.868,
+   "ar": 0.003,
+   "nl": 0.003
+  },
+  "auto": " It's in.",
+  "de": " It's in!",
+  "wp": [
+   [
+    " It's",
+    0.534
+   ],
+   [
+    " in!",
+    0.939
+   ]
+  ]
+ },
+ {
+  "clip": "e10__eleven_v4__cut.wav",
+  "lang": "en",
+  "p": {
+   "de": 0.019,
+   "en": 0.871,
+   "ar": 0.002,
+   "nl": 0.006
+  },
+  "auto": " It's in",
+  "de": " It's in!",
+  "wp": [
+   [
+    " It's",
+    0.623
+   ],
+   [
+    " in!",
+    0.909
+   ]
+  ]
+ },
+ {
+  "clip": "ref_ok_bundesrat.wav",
+  "lang": "de",
+  "p": {
+   "de": 0.945,
+   "en": 0.024,
+   "ar": 0.0,
+   "nl": 0.002
+  },
+  "auto": " Bundesrat",
+  "de": " Bundesrat",
+  "wp": [
+   [
+    " Bundesrat",
+    0.92
+   ]
+  ]
+ },
+ {
+  "clip": "ref_ok_spritpreisdeckel.wav",
+  "lang": "nl",
+  "p": {
+   "de": 0.208,
+   "en": 0.04,
+   "ar": 0.001,
+   "nl": 0.683
+  },
+  "auto": " Spritprijsdekken",
+  "de": " Spritpreistecke",
+  "wp": [
+   [
+    " Spritpreistecke",
+    0.779
+   ]
+  ]
+ },
+ {
+  "clip": "ref_old_autobahn3.wav",
+  "lang": "de",
+  "p": {
+   "de": 0.626,
+   "en": 0.252,
+   "ar": 0.001,
+   "nl": 0.005
+  },
+  "auto": " Autobahn",
+  "de": " Autobahn",
+  "wp": [
+   [
+    " Autobahn",
+    0.967
+   ]
+  ]
+ },
+ {
+  "clip": "ref_old_autobahn5.wav",
+  "lang": "en",
+  "p": {
+   "de": 0.035,
+   "en": 0.743,
+   "ar": 0.017,
+   "nl": 0.002
+  },
+  "auto": " Autobahn",
+  "de": " Autobahn",
+  "wp": [
+   [
+    " Autobahn",
+    0.979
+   ]
+  ]
+ },
+ {
+  "clip": "ref_old_e10.wav",
+  "lang": "ar",
+  "p": {
+   "de": 0.001,
+   "en": 0.014,
+   "ar": 0.969,
+   "nl": 0.0
+  },
+  "auto": " الزهن",
+  "de": " As-Zahm",
+  "wp": [
+   [
+    " As",
+    0.065
+   ],
+   [
+    "-Zahm",
+    0.503
+   ]
+  ]
+ },
+ {
+  "clip": "ref_old_tankrabatt.wav",
+  "lang": "en",
+  "p": {
+   "de": 0.001,
+   "en": 0.976,
+   "ar": 0.0,
+   "nl": 0.0
+  },
+  "auto": " Tank robot.",
+  "de": " Tankrobot",
+  "wp": [
+   [
+    " Tankrobot",
+    0.781
+   ]
+  ]
+ },
+ {
+  "clip": "tankrabatt__eleven_flash_v2_5__cut.wav",
+  "lang": "de",
+  "p": {
+   "de": 0.834,
+   "en": 0.09,
+   "ar": 0.001,
+   "nl": 0.004
+  },
+  "auto": " Tankrabatt",
+  "de": " Tankrabatt",
+  "wp": [
+   [
+    " Tankrabatt",
+    0.757
+   ]
+  ]
+ },
+ {
+  "clip": "tankrabatt__eleven_multilingual_v2__cut.wav",
+  "lang": "de",
+  "p": {
+   "de": 0.872,
+   "en": 0.071,
+   "ar": 0.001,
+   "nl": 0.004
+  },
+  "auto": " Tankrabatt",
+  "de": " Tankrabatt",
+  "wp": [
+   [
+    " Tankrabatt",
+    0.747
+   ]
+  ]
+ },
+ {
+  "clip": "tankrabatt__eleven_v4__cut.wav",
+  "lang": "de",
+  "p": {
+   "de": 0.882,
+   "en": 0.062,
+   "ar": 0.0,
+   "nl": 0.004
+  },
+  "auto": " Tankrabatt",
+  "de": " Tankrabatt",
+  "wp": [
+   [
+    " Tankrabatt",
+    0.776
+   ]
+  ]
+ }
+]
