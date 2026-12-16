@@ -4,7 +4,10 @@ import os, json, glob, base64, subprocess, sys
 def run(api):
     for cfgp in sorted(glob.glob("tts/*/words.json")):
         job = os.path.dirname(cfgp); rep = os.path.join(job, "report.json")
-        if os.path.exists(rep): continue
+        if os.path.exists(rep):
+            if not os.path.exists(os.path.join(job, "check.json")):
+                subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--break-system-packages", "faster-whisper"]); subprocess.run([sys.executable, "scripts/check_de.py", job])
+            continue
         cfg = json.load(open(cfgp, encoding="utf-8")); report = []; clips = []
         for w in cfg["words"]:
             for m in cfg["models"]:
@@ -25,14 +28,8 @@ def run(api):
             cut = os.path.join(job, f"ref_{f['id']}.wav")
             subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", str(f["start"]), "-to", str(f["end"]), "-i", f["file"], "-ac", "1", cut], check=True)
             report.append({"clip": "ref_" + f["id"]}); clips.append((report[-1], cut))
+        json.dump(report, open(rep, "w"), ensure_ascii=False, indent=1)
         try:
             subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--break-system-packages", "faster-whisper"], check=True)
-            from faster_whisper import WhisperModel
-            wm = WhisperModel("small", device="cpu", compute_type="int8")
-            for r, c in clips:
-                seg, info = wm.transcribe(c, beam_size=5); r["auto"] = " ".join(x.text for x in seg)
-                p = dict(info.all_language_probs or []); r["lang"] = info.language; r["p"] = {k: round(p.get(k, 0), 3) for k in ("de", "en", "ar", "nl")}
-                seg, _ = wm.transcribe(c, language="de", beam_size=5); seg = list(seg)
-                r["de"] = " ".join(x.text for x in seg); r["logprob"] = round(sum(x.avg_logprob for x in seg) / max(1, len(seg)), 3)
-        except Exception as ex: report.append({"whisper_error": str(ex)})
-        json.dump(report, open(rep, "w"), ensure_ascii=False, indent=1)
+            subprocess.run([sys.executable, "scripts/check_de.py", job], check=True)
+        except Exception as ex: print("check failed", ex)
