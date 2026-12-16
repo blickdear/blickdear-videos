@@ -73,3 +73,5 @@ for job in sorted(glob.glob("tts/*/")):
                 except Exception as e:
                     msg = getattr(e, "read", lambda: b"")().decode(errors="ignore")
                     print("FAIL", out, e, msg[:300])
+
+from tts_de import run; run(api)  # opt-in jobs with words.json
