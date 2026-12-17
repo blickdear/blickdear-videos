@@ -1,0 +1,19 @@
+{
+ "voices": {},
+ "shared": {
+  "khaled": [
+   "937339be96d573aadb75f1cc37f1fe851f7392043ea61779a67e6a38527356b8",
+   "drMurExmkWVIH5nW8snR"
+  ]
+ },
+ "models": [
+  "eleven_v4"
+ ],
+ "language_code": "ar",
+ "voice_settings": {
+  "stability": 0.4,
+  "similarity_boost": 0.8,
+  "style": 0.3,
+  "use_speaker_boost": true
+ }
+}

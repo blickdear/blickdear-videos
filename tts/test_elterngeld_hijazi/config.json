@@ -1,0 +1,19 @@
+{
+ "voices": {},
+ "shared": {
+  "hijazi": [
+   "71d379dc6b3dbdc0a13b69ef9654aefb896627f40dc7f6ec9d34595edefdfd09",
+   "fkqevZRU7Xj52dY1CTkq"
+  ]
+ },
+ "models": [
+  "eleven_v4"
+ ],
+ "language_code": "ar",
+ "voice_settings": {
+  "stability": 0.4,
+  "similarity_boost": 0.8,
+  "style": 0.3,
+  "use_speaker_boost": true
+ }
+}
