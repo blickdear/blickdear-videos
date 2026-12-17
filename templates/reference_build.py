@@ -1,0 +1,71 @@
+import sys, subprocess, re, os, asyncio, json
+job, html_src, out, N = sys.argv[1], sys.argv[2], sys.argv[3], int(sys.argv[4]); mid_after = int(sys.argv[5]); preview = len(sys.argv)>6
+J=f"/home/claude/blickdear-videos/tts/{job}"; TEMPO=float(os.environ.get("TEMPO","1.08")); VOICE=os.environ.get("VOICE","brian"); MUSIC=os.environ.get("MUSIC","1")=="1"
+def prep(name):
+    src=f"{J}/{name}__{VOICE}__eleven_v4.mp3"; dst=f"vx_{name}.wav"
+    subprocess.run(["ffmpeg","-nostdin","-loglevel","error","-y","-i",src,"-af",(f"atempo={TEMPO}" if TEMPO!=1 else "anull"),"-ar","44100",dst],check=True)
+    return dst, float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",dst]))
+clips={str(i):prep(str(i)) for i in range(N)}; clips['m']=prep('m')
+lead,tail,gap=0.25,0.5,0.35
+S=[];place=[];t=0;MB=[0,0]
+for i in range(N):
+    p,d=clips[str(i)]; L=lead+d+tail; place.append((p,t+lead))
+    if i==mid_after:
+        mp,md=clips['m']; ms=t+lead+d+gap; place.append((mp,ms)); MB=[ms-0.1,ms+md+0.4]; L=lead+d+gap+md+tail
+    if i==N-1: L=max(L,9)
+    S.append([round(t,2),round(t+L,2)]); t+=L
+total=round(t,2)
+h=open(html_src).read()
+h=re.sub(r"const S=\[\[.*?\]\];","const S="+json.dumps(S)+";",h); h=h.replace("let MB=[0,0];",f"let MB={json.dumps([round(x,2) for x in MB])};")
+open("build3.html","w").write(h)
+from playwright.async_api import async_playwright
+FPS=30
+async def m():
+    async with async_playwright() as p:
+        b=await p.chromium.launch(executable_path="/usr/bin/google-chrome",args=["--allow-file-access-from-files"])
+        pg=await b.new_page(viewport={"width":1080,"height":1920})
+        await pg.goto("file:///home/claude/video/build3.html"); await pg.evaluate("document.fonts.ready")
+        if preview:
+            from PIL import Image
+            ts=[0]+[ (a+b)/2+1.5 for a,b in S[1:]]+[ (MB[0]+MB[1])/2 ]
+            ims=[]
+            for k,tt in enumerate(ts):
+                await pg.evaluate(f"render({tt})"); await pg.screenshot(path=f"pv_{k}.png"); ims.append(Image.open(f"pv_{k}.png").resize((540,960)))
+            c=Image.new('RGB',(540*4,960*((len(ims)+3)//4)))
+            for k,im in enumerate(ims): c.paste(im,((k%4)*540,(k//4)*960))
+            c.save("pv_sheet.png"); await b.close(); return
+        for i,(a,e) in enumerate(S):
+            n=round((e-a)*FPS); tmp=f"ww{i}.tmp.mp4"
+            ff=subprocess.Popen(["ffmpeg","-y","-loglevel","error","-f","image2pipe","-framerate",str(FPS),"-c:v","mjpeg","-i","-","-c:v","libx264","-crf","23","-preset","veryfast","-pix_fmt","yuv420p","-r",str(FPS),tmp],stdin=subprocess.PIPE)
+            for k in range(n):
+                await pg.evaluate(f"render({a+k/FPS})"); ff.stdin.write(await pg.screenshot(type="jpeg",quality=92))
+            ff.stdin.close(); assert ff.wait()==0; os.rename(tmp,f"ww{i}.mp4")
+        await b.close()
+asyncio.run(m())
+print(S,MB,total)
+if preview: sys.exit()
+open("ww.txt","w").write("".join(f"file 'ww{i}.mp4'\n" for i in range(N)))
+subprocess.run(["ffmpeg","-nostdin","-loglevel","error","-y","-f","concat","-safe","0","-i","ww.txt","-c","copy","ww_silent.mp4"],check=True)
+ins=[];fl=[]
+for k,(p,st) in enumerate(place):
+    ins+=["-i",p]; fl.append(f"[{k}]adelay={int(st*1000)}:all=1[a{k}]")
+fl.append("".join(f"[a{k}]" for k in range(len(place)))+f"amix=inputs={len(place)}:normalize=0,apad=whole_dur={total},loudnorm=I=-15:TP=-1.5:LRA=7,aresample=44100[a]")
+subprocess.run(["ffmpeg","-nostdin","-loglevel","error","-y",*ins,"-filter_complex",";".join(fl),"-map","[a]","-t",str(total),"-ac","2","ww_voice.wav"],check=True)
+# new sound effects (whoosh on cuts, click per list row, pop on follow badge, per-scene data-sfx from the html)
+ev=[[a,"whoosh"] for a,b in S[1:]]
+html_txt=open(html_src).read()
+for i in range(1,N):
+    blk=html_txt[html_txt.index(f'id="s{i}"'):]; blk=blk[:blk.index(f'id="s{i+1}"')] if f'id="s{i+1}"' in blk else blk
+    ev+=[[S[i][0]+0.6+0.35*j,"click"] for j in range(len(re.findall(r'class="r"',blk)))]
+    mm=re.search(r"data-sfx='([^']*)'",html_txt[html_txt.index(f'id="s{i}"')-200:html_txt.index(f'id="s{i}"')+200])
+    if mm: ev+=[[S[i][0]+dt,k] for dt,k in json.loads(mm.group(1))]
+if MB[0]>0: ev.append([MB[0]+0.1,"pop"])
+subprocess.run(["python3","sfx.py",str(total),json.dumps(ev),"ww_sfx.wav"],check=True)
+if MUSIC:
+    subprocess.run(["python3","music_gen.py",str(total),json.dumps([s[0] for s in S[1:]]),"ww_music.wav"],check=True)
+    subprocess.run(["ffmpeg","-nostdin","-loglevel","error","-y","-i","ww_voice.wav","-i","ww_music.wav","-i","ww_sfx.wav","-filter_complex",
+      "[1]volume=0.22[m];[m][0]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[md];[2]volume=0.55[s];[0][md][s]amix=inputs=3:normalize=0,alimiter=limit=0.9[a]","-map","[a]","-ac","2","ww_mix.wav"],check=True)
+else:
+    subprocess.run(["ffmpeg","-nostdin","-loglevel","error","-y","-i","ww_voice.wav","-i","ww_sfx.wav","-filter_complex",
+      "[1]volume=0.55[s];[0][s]amix=inputs=2:normalize=0,alimiter=limit=0.92[a]","-map","[a]","-ac","2","ww_mix.wav"],check=True)
+subprocess.run(["ffmpeg","-nostdin","-loglevel","error","-y","-i","ww_silent.mp4","-i","ww_mix.wav","-map","0:v","-map","1:a","-c:v","copy","-c:a","aac","-b:a","128k","-shortest",out],check=True)

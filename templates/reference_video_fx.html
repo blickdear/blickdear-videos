@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:C;font-weight:600;src:url(../fonts/fontsource-cairo-5.3.0/files/cairo-arabic-600-normal.woff2);unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F;}
+@font-face{font-family:C;font-weight:600;src:url(../fonts/fontsource-cairo-5.3.0/files/cairo-latin-600-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2192;}
+@font-face{font-family:C;font-weight:900;src:url(../fonts/fontsource-cairo-5.3.0/files/cairo-arabic-900-normal.woff2);unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F;}
+@font-face{font-family:C;font-weight:900;src:url(../fonts/fontsource-cairo-5.3.0/files/cairo-latin-900-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2192;}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0b1020}
+body{font-family:C,sans-serif;color:#fff;position:relative}
+#bg{position:absolute;inset:0;background:radial-gradient(1200px 900px at 80% 10%,#1c2a55 0%,rgba(11,16,32,0) 60%),radial-gradient(900px 900px at 10% 95%,#3a1420 0%,rgba(11,16,32,0) 60%),#0b1020}
+#grid{position:absolute;inset:-200px;background-image:linear-gradient(rgba(255,255,255,.04) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.04) 2px,transparent 2px);background-size:90px 90px}
+.flag{position:absolute;left:0;right:0;height:14px;display:flex;direction:ltr}
+.flag i{flex:1}
+.flag i:nth-child(1){background:#111}.flag i:nth-child(2){background:#dd1c1c}.flag i:nth-child(3){background:#ffcc00}
+#top{top:0}
+#brand{position:absolute;top:230px;right:170px;left:80px;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:40px;color:#c9d2ea}
+#brand b{font-weight:900;color:#fff;font-size:46px}
+#brand .h{direction:ltr;color:#ffcc00}
+#prog{position:absolute;top:320px;right:170px;left:80px;display:flex;gap:16px}
+#prog div{flex:1;height:10px;border-radius:6px;background:rgba(255,255,255,.15);overflow:hidden}
+#prog div span{display:block;height:100%;width:0;background:#ffcc00}
+.scene{position:absolute;inset:0;opacity:0}
+.center{position:absolute;left:70px;right:160px;top:370px;bottom:450px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.kicker{font-size:50px;font-weight:600;color:#ffcc00}
+.sub{font-size:84px;font-weight:900;line-height:1.3}
+.title{font-size:82px;font-weight:900;line-height:1.2}
+.de{font-size:42px;font-weight:600;color:#9fb0d8;direction:ltr;margin-top:6px}
+.chips{display:flex;gap:18px;direction:ltr;margin:34px 0 10px;flex-wrap:wrap;justify-content:center}
+.chips span{font-size:46px;font-weight:900;padding:8px 30px;border-radius:22px;background:rgba(255,255,255,.08);border:3px solid rgba(255,255,255,.18)}
+.alarm{display:inline-block;margin-top:30px;background:#dd1c1c;border-radius:26px;padding:12px 36px;font-size:50px;font-weight:900;white-space:nowrap}
+.list{margin-top:36px;width:100%;background:rgba(255,255,255,.06);border:3px solid rgba(255,255,255,.12);border-radius:40px;padding:14px 34px}
+.r{display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:2px solid rgba(255,255,255,.1)}
+.r:last-child{border-bottom:0}
+.r .n{font-size:52px;font-weight:900;text-align:right;line-height:1.2}
+.r .n small{display:block;font-size:34px;font-weight:600;color:#9fb0d8}
+.lt{direction:ltr;unicode-bidi:isolate}
+.d{direction:ltr;font-size:60px;font-weight:900;color:#ffcc00;white-space:nowrap}
+.d small{font-size:34px;color:#c9d2ea;font-weight:600}
+.d.red{color:#ff5a5a}
+.d.gone{color:#8d97b3;text-decoration:line-through;text-decoration-color:#dd1c1c;text-decoration-thickness:8px}
+.status{margin-top:36px;font-size:44px;font-weight:600;padding:14px 40px;border-radius:60px;display:inline-flex;align-items:center;gap:18px;line-height:1.3}
+.status.ok{background:rgba(46,204,113,.16);color:#5fe39a;border:3px solid rgba(95,227,154,.5)}
+.status.wait{background:rgba(255,204,0,.12);color:#ffd84d;border:3px solid rgba(255,216,77,.5)}
+.status.bad{background:rgba(221,28,28,.16);color:#ff7b7b;border:3px solid rgba(255,107,107,.5)}
+.dot{width:22px;height:22px;border-radius:11px;background:currentColor;flex:none}
+.tip{display:flex;align-items:center;gap:30px;text-align:right;padding:28px 0;border-bottom:2px solid rgba(255,255,255,.1)}
+.tip:last-child{border-bottom:0}
+.tip .i{flex:none;width:96px;height:96px;border-radius:48px;background:#ffcc00;color:#0b1020;font-size:56px;font-weight:900;display:flex;align-items:center;justify-content:center}
+.tip .t{font-size:46px;font-weight:900;line-height:1.35}
+.tip .t small{display:block;font-size:34px;font-weight:600;color:#9fb0d8}
+#src{position:absolute;bottom:360px;left:80px;right:170px;text-align:center;font-size:30px;font-weight:600;color:#7f8bab}
+#ai{position:absolute;bottom:310px;left:80px;right:170px;text-align:center;font-size:30px;font-weight:600;color:#5d678a}
+.handle{direction:ltr;font-size:96px;font-weight:900;color:#ffcc00;margin:18px 0}
+.cta{font-size:56px;font-weight:600;color:#c9d2ea;line-height:1.5}
+.fixed{font-size:60px;font-weight:900;line-height:1.45;margin-top:46px}
+.plat{direction:ltr;font-size:44px;font-weight:600;color:#c9d2ea}
+</style>
+</head>
+<body>
+<div id="bg"></div><div id="grid"></div>
+<div class="flag" id="top"><i></i><i></i><i></i></div>
+<div id="brand"><span><b>عين على ألمانيا</b></span><span class="h">@blickdear</span></div>
+<div id="prog"><div><span></span></div><div><span></span></div><div><span></span></div><div><span></span></div><div><span></span></div></div>
+
+<!-- 0 hook -->
+<div class="scene" id="s0"><div class="center">
+  <div class="kicker">لكل عائلة تنتظر مولوداً 👶</div>
+  <div class="sub" style="margin-top:16px">إلترن غيلد <span class="lt">2027</span></div>
+  <div class="sub" style="font-size:72px"><span style="color:#ffcc00">4 أشياء</span> ستتغيّر</div>
+  <div class="de" style="margin-top:10px">Elterngeld 2027 · Elterngeldreform</div>
+  <div class="alarm" style="background:#ffcc00;color:#0b1020">حتى <span class="lt">1.900€</span> شهرياً</div>
+  <div class="status wait" style="margin-top:28px"><span class="dot"></span>مُخطَّط · للمواليد من <span class="lt">1.11.2027</span></div>
+</div></div>
+
+<!-- 1 Betrag -->
+<div class="scene" id="s1" data-sfx='[[2.9,"cash"]]'><div class="center">
+  <div class="kicker">1 من 4 · المبلغ</div>
+  <div class="title">أول زيادة منذ <span class="lt">2007</span></div>
+  <div class="de">Mindestbetrag · Höchstbetrag</div>
+  <div class="list">
+    <div class="r"><span class="n">الحد الأدنى<small>شهرياً</small></span><span class="d"><s style="color:#8d97b3;font-size:44px">300€</s> → <span class="cu" data-from="300" data-to="330" data-suf="€">330€</span></span></div>
+    <div class="r"><span class="n">الحد الأعلى<small>شهرياً</small></span><span class="d"><s style="color:#8d97b3;font-size:44px">1.800€</s> → <span class="cu" data-from="1800" data-to="1900" data-suf="€">1900€</span></span></div>
+  </div>
+  <div class="chips" style="direction:ltr"><span style="background:#ffcc00;color:#0b1020;font-size:40px">330€ − 300€ = +30€</span><span style="background:#ffcc00;color:#0b1020;font-size:40px">1.900€ − 1.800€ = +100€</span></div>
+  <div class="status wait"><span class="dot"></span>مُخطَّط · أول نقاش في البرلمان <span class="lt">17.12</span></div>
+</div></div>
+
+<!-- 2 Prozent -->
+<div class="scene" id="s2" data-sfx='[[2.1,"ding"]]'><div class="center">
+  <div class="kicker">2 من 4 · النسبة من صافي راتبك</div>
+  <div class="title"><span class="lt cu" style="color:#ffcc00" data-from="65" data-to="80" data-suf="%">80%</span> ثم <span class="lt cu" style="color:#ff5a5a" data-from="65" data-to="50" data-suf="%">50%</span></div>
+  <div class="de">Beispiel: 2.000€ netto</div>
+  <div class="list">
+    <div class="r"><span class="n">الآن<small>عادةً كل الأشهر</small></span><span class="d" style="font-size:42px;color:#c9d2ea">2.000€ × 65% = <span class="cu" data-from="0" data-to="1300" data-suf="€">1300€</span></span></div>
+    <div class="r"><span class="n">أول 4 أشهر<small>لكل واحد من الوالدين</small></span><span class="d" style="font-size:42px">2.000€ × 80% = <span class="cu" data-from="0" data-to="1600" data-suf="€">1600€</span></span></div>
+    <div class="r"><span class="n">بعد ذلك<small>من الشهر الخامس</small></span><span class="d red" style="font-size:42px">2.000€ × 50% = <span class="cu" data-from="0" data-to="1000" data-suf="€">1000€</span></span></div>
+  </div>
+  <div class="status wait"><span class="dot"></span>مُخطَّط · بانتظار البرلمان</div>
+</div></div>
+
+<!-- 3 Monate -->
+<div class="scene" id="s3" data-sfx='[[1.4,"ding"]]'><div class="center">
+  <div class="kicker">3 من 4 · تقسيم الأشهر</div>
+  <div class="title"><span class="lt">4 + 6 + 4 = <span class="cu" data-from="0" data-to="14" data-suf="">14</span></span> شهراً</div>
+  <div class="de">reservierte Monate · nicht übertragbar</div>
+  <div class="boxes" style="display:flex;gap:18px;margin-top:26px;width:100%">
+    <div style="flex:1;background:#ffcc00;color:#0b1020;border-radius:26px;padding:18px 0"><div style="font-size:80px;font-weight:900;line-height:1"><span class="cu" data-from="0" data-to="4" data-suf="">4</span></div><div style="font-size:38px;font-weight:900">للأم فقط</div></div>
+    <div style="flex:1;background:rgba(255,255,255,.12);border-radius:26px;padding:18px 0"><div style="font-size:80px;font-weight:900;line-height:1"><span class="cu" data-from="0" data-to="6" data-suf="">6</span></div><div style="font-size:38px;font-weight:900">تتقاسمانها</div></div>
+    <div style="flex:1;background:#dd1c1c;border-radius:26px;padding:18px 0"><div style="font-size:80px;font-weight:900;line-height:1"><span class="cu" data-from="0" data-to="4" data-suf="">4</span></div><div style="font-size:38px;font-weight:900">للأب فقط</div></div>
+  </div>
+  <div class="list" style="margin-top:26px">
+    <div class="r"><span class="n">👩 الأم وحدها<small>الآن حتى <span class="lt">12</span> شهراً</small></span><span class="d red">حتى <span class="lt"><span class="cu" data-from="12" data-to="10" data-suf="">10</span></span> أشهر</span></div>
+    <div class="r"><span class="n">🧑‍🍼 وحدك مع الأطفال<small class="lt">Alleinerziehende</small></span><span class="d" style="color:#5fe39a"><span class="lt">14</span> شهراً ✅</span></div>
+  </div>
+  <div class="status wait"><span class="dot"></span>مُخطَّط · للمواليد من <span class="lt">1.11.2027</span></div>
+</div></div>
+
+<!-- 4 gleichzeitig -->
+<div class="scene" id="s4" data-sfx='[[1.4,"ding"]]'><div class="center">
+  <div class="kicker">4 من 4 · في الوقت نفسه</div>
+  <div class="title" style="font-size:66px">الأب والأم معاً في البيت</div>
+  <div class="de">gleichzeitiger Bezug</div>
+  <div class="list">
+    <div class="r"><span class="n">الآن<small>أخذه معاً</small></span><span class="d" style="color:#c9d2ea">شهر واحد فقط</span></div>
+    <div class="r"><span class="n">النظام الجديد<small>أخذه معاً</small></span><span class="d" style="color:#5fe39a">بلا حدود ✅</span></div>
+  </div>
+  <div class="status wait"><span class="dot"></span>مُخطَّط · للمواليد من <span class="lt">1.11.2027</span></div>
+</div></div>
+
+<!-- 5 Beispiel -->
+<div class="scene" id="s5" data-sfx='[[0,"riser"],[2.1,"cash"]]'><div class="center">
+  <div class="kicker" style="font-size:42px">حسب الخطة · مثال: <span class="lt">2.000€</span> صافي لكل واحد</div>
+  <div class="title" style="font-size:74px">من يربح؟ ومن يخسر؟</div>
+  <div class="list" style="padding:18px 34px">
+    <div style="font-size:46px;font-weight:900">👩 الأم وحدها</div>
+    <div style="font-size:36px;color:#c9d2ea;font-weight:600">الآن: <span class="lt">12 × 1.300€ = 15.600€</span><br>الجديد: <span class="lt">4 × 1.600€ + 6 × 1.000€ = 12.400€</span></div>
+    <div class="alarm" style="margin-top:12px;font-size:50px;padding:6px 30px"><span class="lt"><span class="cu" data-from="0" data-to="-3200" data-suf="€" data-sign="1">-3200€</span></span></div>
+  </div>
+  <div class="list" style="padding:18px 34px;margin-top:20px">
+    <div style="font-size:46px;font-weight:900">👨‍👩‍👧 الأم 7 أشهر + الأب 7 أشهر</div>
+    <div style="font-size:36px;color:#c9d2ea;font-weight:600">الآن: <span class="lt">14 × 1.300€ = 18.200€</span><br>الجديد: <span class="lt">8 × 1.600€ + 6 × 1.000€ = 18.800€</span></div>
+    <div class="alarm" style="margin-top:12px;font-size:50px;padding:6px 30px;background:#1fa863"><span class="lt"><span class="cu" data-from="0" data-to="600" data-suf="€" data-sign="1">600€</span></span></div>
+  </div>
+  <div class="cta" style="margin-top:20px;font-size:40px;color:#ffcc00">👶 مولود قبل <span class="lt">1.11.2027</span>؟ يبقى على القانون الحالي</div>
+</div></div>
+
+<!-- 6 CTA -->
+<div class="scene" id="s6" data-sfx='[[5.0,"click"],[6.1,"click"],[6.2,"ding"]]'><div class="center">
+  <div class="sub" style="font-size:74px">النظام الجديد<br>أفضل أم أسوأ لعائلتك؟</div>
+  <div class="cta" style="margin-top:10px">ستربح أم ستخسر؟<br>اكتب لنا في التعليقات 👇</div>
+  <div class="fixed">تابعنا على جميع المنصات<br>لتعرف حقوقك وكل جديد<br>في ألمانيا… <span style="color:#ffcc00">بالعربي</span></div>
+  <div class="handle">@blickdear</div>
+  <div class="plat">TikTok • Instagram • Facebook • YouTube</div>
+  <div id="sf" style="display:flex;gap:26px;justify-content:center;margin-top:26px;opacity:0">
+    <div class="btn" id="bsave" style="font-size:44px;font-weight:900;padding:10px 38px;border-radius:50px;background:rgba(255,255,255,.12);border:3px solid rgba(255,255,255,.35)">🔖 احفظ</div>
+    <div class="btn" id="bfol" style="font-size:44px;font-weight:900;padding:10px 38px;border-radius:50px;background:#dd1c1c;border:3px solid #dd1c1c">＋ تابِعنا</div>
+  </div>
+</div></div>
+
+<div id="follow" style="position:absolute;left:0;right:160px;top:1340px;display:flex;justify-content:center;opacity:0"><div style="background:#ffcc00;color:#0b1020;font-weight:900;font-size:54px;padding:14px 46px;border-radius:60px;box-shadow:0 10px 40px rgba(255,204,0,.35)">＋ تابِعنا <span class="lt">@blickdear</span></div></div>
+
+<svg id="cur" width="70" height="90" viewBox="0 0 24 30" style="position:absolute;left:0;top:0;opacity:0;z-index:50;filter:drop-shadow(0 4px 8px rgba(0,0,0,.6))"><path d="M2 2 L2 24 L8 18 L12 28 L16 26 L12 17 L20 17 Z" fill="#fff" stroke="#0b1020" stroke-width="1.6"/></svg>
+<div id="src">المصادر: <span class="lt">Bundestag (Drs. 21/9748) · Haufe · epd · finanz.de</span></div>
+<div id="ai">محتوى مُعدّ بمساعدة الذكاء الاصطناعي</div>
+<div class="flag" style="bottom:0"><i></i><i></i><i></i></div>
+
+<script>
+let MB=[0,0];
+const S=[[0,4.5],[4.5,12],[12,19],[19,26.5],[26.5,33.5],[33.5,41]];
+const ease=x=>x<0?0:x>1?1:1-Math.pow(1-x,3);
+const clamp=x=>Math.max(0,Math.min(1,x));
+window.render=function(t){
+  document.getElementById('grid').style.transform=`translateY(${-(t*12)%90}px)`;
+  S.forEach(([a,b],i)=>{
+    const el=document.getElementById('s'+i);
+    const lt=t-a;
+    let op=0;
+    if(t>=a&&t<b){op=Math.min(clamp(lt/0.35),clamp((b-t)/0.3)); if(i==0)op=clamp((b-t)/0.3); if(i==S.length-1)op=clamp(lt/0.35);}
+    el.style.opacity=op;
+    if(i>0){const z=clamp(lt/0.45);el.style.transform=`scale(${1.07-0.07*ease(z)})`;}
+    const kids=el.querySelectorAll('.center > *');
+    kids.forEach((k,j)=>{
+      if(i==0){k.style.opacity=1;k.style.transform='none';return;}  // cover fully visible at t=0
+      const p=ease((lt-0.12*j)/0.5);k.style.transform=`translateY(${(1-p)*60}px)`;k.style.opacity=p;});
+    el.querySelectorAll('.r,.tip').forEach((r,j)=>{const p=ease((lt-0.6-0.35*j)/0.45);r.style.opacity=p;r.style.transform=`translateX(${(1-p)*-80}px)`;});
+    if(i==0){const al=el.querySelector('.alarm');al.style.transform=`scale(${1+0.04*Math.sin(t*6)})`;}
+  });
+  const fl=document.getElementById('follow');const fp=Math.min(clamp((t-MB[0])/0.3),clamp((MB[1]-t)/0.3));fl.style.opacity=fp;const st=document.querySelector('#s1 .status');if(st&&fp>0)st.style.opacity=Math.min(parseFloat(st.style.opacity||1),1-fp);fl.style.transform=`scale(${0.9+0.1*fp+0.03*Math.sin(t*8)*fp})`;
+  document.querySelectorAll('.cu').forEach(c=>{const sc=c.closest('.scene');const i=+sc.id.slice(1);if(i==0)return;const lt=t-S[i][0];
+    const p=ease((lt-(c.closest('.r')?1.5+0.35*[...sc.querySelectorAll('.r')].indexOf(c.closest('.r')):0.7))/1.4);const f=+c.dataset.from,to=+c.dataset.to;const v=Math.round(f+(to-f)*p);
+    const s=Math.abs(v).toString().replace(/\B(?=(\d{3})+(?!\d))/g,'.');
+    c.textContent=(c.dataset.sign?(v<0?'−':'+'):(v<0?'−':''))+s+c.dataset.suf;
+    c.style.textShadow=(p>0&&p<1)?'0 0 24px rgba(255,204,0,.55)':'none';
+    const st0=(c.closest('.r')?1.5+0.35*[...sc.querySelectorAll('.r')].indexOf(c.closest('.r')):0.7)+1.4;const pe=lt-st0;
+    c.style.display='inline-block';c.style.transform=(pe>0&&pe<0.35)?`scale(${1+0.22*Math.sin(Math.PI*pe/0.35)})`:'none';});
+  {const a=S[S.length-1][0],lt=t-a,sf=document.getElementById('sf'),cur=document.getElementById('cur'),bs=document.getElementById('bsave'),bf=document.getElementById('bfol');
+   sf.style.opacity=clamp((lt-3.5)/0.3);
+   const rs=bs.getBoundingClientRect(),rf=bf.getBoundingClientRect();
+   const P0=[880,1750],P1=[rs.left+rs.width*0.55,rs.top+rs.height*0.55],P2=[rf.left+rf.width*0.55,rf.top+rf.height*0.55];
+   let P=P0;if(lt<4.8)P=[P0[0]+(P1[0]-P0[0])*ease((lt-4.0)/0.8),P0[1]+(P1[1]-P0[1])*ease((lt-4.0)/0.8)];else if(lt<5.3)P=P1;else{const k=ease((lt-5.3)/0.7);P=[P1[0]+(P2[0]-P1[0])*k,P1[1]+(P2[1]-P1[1])*k];}
+   cur.style.opacity=lt>4.0?Math.min(clamp((lt-4.0)/0.2),clamp((9.5-lt)/0.3)):0;
+   const press=(x)=>(lt>x&&lt<x+0.15)?0.88:1;
+   cur.style.transform=`translate(${P[0]-6}px,${P[1]-4}px) scale(${press(5.0)*press(6.1)})`;
+   bs.style.transform=`scale(${press(5.0)})`;bf.style.transform=`scale(${press(6.1)})`;
+   if(lt>=5.0){bs.textContent='✓ محفوظ';bs.style.background='#ffcc00';bs.style.color='#0b1020';bs.style.borderColor='#ffcc00';}else{bs.textContent='🔖 احفظ';bs.style.background='rgba(255,255,255,.12)';bs.style.color='#fff';bs.style.borderColor='rgba(255,255,255,.35)';}
+   if(lt>=6.1){bf.textContent='✓ تتابعنا';bf.style.background='#1fa863';bf.style.borderColor='#1fa863';}else{bf.textContent='＋ تابِعنا';bf.style.background='#dd1c1c';bf.style.borderColor='#dd1c1c';}}
+  const bars=document.querySelectorAll('#prog span');
+  bars.forEach((s,k)=>{const [a,b]=S[k+1];s.style.width=(clamp((t-a)/(b-a))*100)+'%';});
+};
+render(0);
+</script>
+</body>
+</html>
