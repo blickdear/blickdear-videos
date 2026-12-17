@@ -1877,6 +1877,229 @@
   ]
  },
  {
+  "name": "Meisam - Deep, Strong and Engaging",
+  "voice_id": "KXptrwcsEqqFSwRKJukF",
+  "public_owner_id": "1cd37ebf6afc97655627ed8dbe39b87398568d9025f932742567c90533269933",
+  "gender": "male",
+  "age": "young",
+  "accent": "modern standard",
+  "language": "ar",
+  "locale": "ar-SA",
+  "descriptive": "professional",
+  "use_case": "narrative_story",
+  "category": "high_quality",
+  "description": "Strong Emotional Cinematic Tone.",
+  "cloned_by_count": 33005,
+  "usage_character_count_1y": 40652401,
+  "free_users_allowed": true,
+  "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/0d0114f7bd0346ad8200d951340aa58b/voices/KXptrwcsEqqFSwRKJukF/lJmmSoNix3eXSEKAdnoI.mp3",
+  "verified_languages": [
+   {
+    "language": "ar",
+    "model_id": "eleven_multilingual_v2",
+    "accent": "modern standard",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/0d0114f7bd0346ad8200d951340aa58b/voices/KXptrwcsEqqFSwRKJukF/lJmmSoNix3eXSEKAdnoI.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_turbo_v2_5",
+    "accent": "modern standard",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/0d0114f7bd0346ad8200d951340aa58b/voices/KXptrwcsEqqFSwRKJukF/lJmmSoNix3eXSEKAdnoI.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v2_5_flash",
+    "accent": "modern standard",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/0d0114f7bd0346ad8200d951340aa58b/voices/KXptrwcsEqqFSwRKJukF/lJmmSoNix3eXSEKAdnoI.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_flash_v2_5",
+    "accent": "modern standard",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/0d0114f7bd0346ad8200d951340aa58b/voices/KXptrwcsEqqFSwRKJukF/lJmmSoNix3eXSEKAdnoI.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_multilingual_sts_v2",
+    "accent": "modern standard",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/0d0114f7bd0346ad8200d951340aa58b/voices/KXptrwcsEqqFSwRKJukF/lJmmSoNix3eXSEKAdnoI.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4",
+    "accent": "modern standard",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/0d0114f7bd0346ad8200d951340aa58b/voices/KXptrwcsEqqFSwRKJukF/lJmmSoNix3eXSEKAdnoI.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_eval",
+    "accent": "modern standard",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/0d0114f7bd0346ad8200d951340aa58b/voices/KXptrwcsEqqFSwRKJukF/lJmmSoNix3eXSEKAdnoI.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_exp",
+    "accent": "modern standard",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/0d0114f7bd0346ad8200d951340aa58b/voices/KXptrwcsEqqFSwRKJukF/lJmmSoNix3eXSEKAdnoI.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_hq",
+    "accent": "modern standard",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/0d0114f7bd0346ad8200d951340aa58b/voices/KXptrwcsEqqFSwRKJukF/lJmmSoNix3eXSEKAdnoI.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_post_trained",
+    "accent": "modern standard",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/0d0114f7bd0346ad8200d951340aa58b/voices/KXptrwcsEqqFSwRKJukF/lJmmSoNix3eXSEKAdnoI.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_turbo",
+    "accent": "modern standard",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/0d0114f7bd0346ad8200d951340aa58b/voices/KXptrwcsEqqFSwRKJukF/lJmmSoNix3eXSEKAdnoI.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_turbo_exp",
+    "accent": "modern standard",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/0d0114f7bd0346ad8200d951340aa58b/voices/KXptrwcsEqqFSwRKJukF/lJmmSoNix3eXSEKAdnoI.mp3"
+   },
+   {
+    "language": "el",
+    "model_id": "eleven_multilingual_v2",
+    "accent": "el-standard",
+    "locale": null,
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/KXptrwcsEqqFSwRKJukF/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImVsIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
+   },
+   {
+    "language": "el",
+    "model_id": "eleven_flash_v2_5",
+    "accent": "el-cypriot",
+    "locale": null,
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/KXptrwcsEqqFSwRKJukF/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImVsIiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
+   },
+   {
+    "language": "el",
+    "model_id": "eleven_turbo_v2_5",
+    "accent": "el-cypriot",
+    "locale": null,
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/KXptrwcsEqqFSwRKJukF/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImVsIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
+   },
+   {
+    "language": "it",
+    "model_id": "eleven_multilingual_v2",
+    "accent": "it-standard",
+    "locale": "it-IT",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/KXptrwcsEqqFSwRKJukF/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Iml0IiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
+   },
+   {
+    "language": "it",
+    "model_id": "eleven_flash_v2_5",
+    "accent": "it-standard",
+    "locale": "it-IT",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/KXptrwcsEqqFSwRKJukF/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Iml0IiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
+   },
+   {
+    "language": "id",
+    "model_id": "eleven_turbo_v2_5",
+    "accent": "id-standard",
+    "locale": "id-ID",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/KXptrwcsEqqFSwRKJukF/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImlkIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
+   },
+   {
+    "language": "ko",
+    "model_id": "eleven_flash_v2_5",
+    "accent": "ko-standard",
+    "locale": "ko-KR",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/KXptrwcsEqqFSwRKJukF/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImtvIiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
+   },
+   {
+    "language": "no",
+    "model_id": "eleven_multilingual_v2",
+    "accent": "no-sørlandsk",
+    "locale": null,
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/KXptrwcsEqqFSwRKJukF/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Im5vIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
+   },
+   {
+    "language": "no",
+    "model_id": "eleven_flash_v2_5",
+    "accent": "no-standard",
+    "locale": null,
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/KXptrwcsEqqFSwRKJukF/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Im5vIiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
+   },
+   {
+    "language": "no",
+    "model_id": "eleven_turbo_v2_5",
+    "accent": "no-standard",
+    "locale": null,
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/KXptrwcsEqqFSwRKJukF/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Im5vIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
+   },
+   {
+    "language": "es",
+    "model_id": "eleven_multilingual_v2",
+    "accent": "es-galician",
+    "locale": "es-ES",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/KXptrwcsEqqFSwRKJukF/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImVzIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
+   },
+   {
+    "language": "vi",
+    "model_id": "eleven_flash_v2_5",
+    "accent": "vi-northern",
+    "locale": null,
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/KXptrwcsEqqFSwRKJukF/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InZpIiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
+   },
+   {
+    "language": "vi",
+    "model_id": "eleven_turbo_v2_5",
+    "accent": "vi-northern",
+    "locale": null,
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/KXptrwcsEqqFSwRKJukF/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InZpIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
+   },
+   {
+    "language": "tr",
+    "model_id": "eleven_flash_v2_5",
+    "accent": "tr-standard",
+    "locale": "tr-TR",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/KXptrwcsEqqFSwRKJukF/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InRyIiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
+   },
+   {
+    "language": "tr",
+    "model_id": "eleven_turbo_v2_5",
+    "accent": "tr-standard",
+    "locale": "tr-TR",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/KXptrwcsEqqFSwRKJukF/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InRyIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
+   },
+   {
+    "language": "en",
+    "model_id": "eleven_turbo_v2_5",
+    "accent": "en-japanese",
+    "locale": "en-US",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/KXptrwcsEqqFSwRKJukF/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImVuIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
+   },
+   {
+    "language": "en",
+    "model_id": "eleven_flash_v2_5",
+    "accent": "en-japanese",
+    "locale": "en-US",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/KXptrwcsEqqFSwRKJukF/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImVuIiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
+   }
+  ]
+ },
+ {
   "name": "Mohamed khaled - Excited",
   "voice_id": "TgKpg7w45Xo03bY3aAsH",
   "public_owner_id": "06a3c398e2429529eb260ebaeec3a35fd4810c23c4fe8546e5d1bf21d1394ceb",
@@ -2473,229 +2696,6 @@
     "accent": "pl-standard",
     "locale": "pl-PL",
     "preview_url": "https://api.us.elevenlabs.io/v1/voices/LBWTcQo7Ie6Rzp2s8Xff/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InBsIiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
-   }
-  ]
- },
- {
-  "name": "Meisam - Deep, Strong and Engaging",
-  "voice_id": "KXptrwcsEqqFSwRKJukF",
-  "public_owner_id": "1cd37ebf6afc97655627ed8dbe39b87398568d9025f932742567c90533269933",
-  "gender": "male",
-  "age": "young",
-  "accent": "modern standard",
-  "language": "ar",
-  "locale": "ar-SA",
-  "descriptive": "professional",
-  "use_case": "narrative_story",
-  "category": "high_quality",
-  "description": "Strong Emotional Cinematic Tone.",
-  "cloned_by_count": 32930,
-  "usage_character_count_1y": 40526448,
-  "free_users_allowed": true,
-  "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/0d0114f7bd0346ad8200d951340aa58b/voices/KXptrwcsEqqFSwRKJukF/lJmmSoNix3eXSEKAdnoI.mp3",
-  "verified_languages": [
-   {
-    "language": "ar",
-    "model_id": "eleven_multilingual_v2",
-    "accent": "modern standard",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/0d0114f7bd0346ad8200d951340aa58b/voices/KXptrwcsEqqFSwRKJukF/lJmmSoNix3eXSEKAdnoI.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_turbo_v2_5",
-    "accent": "modern standard",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/0d0114f7bd0346ad8200d951340aa58b/voices/KXptrwcsEqqFSwRKJukF/lJmmSoNix3eXSEKAdnoI.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v2_5_flash",
-    "accent": "modern standard",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/0d0114f7bd0346ad8200d951340aa58b/voices/KXptrwcsEqqFSwRKJukF/lJmmSoNix3eXSEKAdnoI.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_flash_v2_5",
-    "accent": "modern standard",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/0d0114f7bd0346ad8200d951340aa58b/voices/KXptrwcsEqqFSwRKJukF/lJmmSoNix3eXSEKAdnoI.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_multilingual_sts_v2",
-    "accent": "modern standard",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/0d0114f7bd0346ad8200d951340aa58b/voices/KXptrwcsEqqFSwRKJukF/lJmmSoNix3eXSEKAdnoI.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4",
-    "accent": "modern standard",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/0d0114f7bd0346ad8200d951340aa58b/voices/KXptrwcsEqqFSwRKJukF/lJmmSoNix3eXSEKAdnoI.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_eval",
-    "accent": "modern standard",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/0d0114f7bd0346ad8200d951340aa58b/voices/KXptrwcsEqqFSwRKJukF/lJmmSoNix3eXSEKAdnoI.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_exp",
-    "accent": "modern standard",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/0d0114f7bd0346ad8200d951340aa58b/voices/KXptrwcsEqqFSwRKJukF/lJmmSoNix3eXSEKAdnoI.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_hq",
-    "accent": "modern standard",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/0d0114f7bd0346ad8200d951340aa58b/voices/KXptrwcsEqqFSwRKJukF/lJmmSoNix3eXSEKAdnoI.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_post_trained",
-    "accent": "modern standard",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/0d0114f7bd0346ad8200d951340aa58b/voices/KXptrwcsEqqFSwRKJukF/lJmmSoNix3eXSEKAdnoI.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_turbo",
-    "accent": "modern standard",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/0d0114f7bd0346ad8200d951340aa58b/voices/KXptrwcsEqqFSwRKJukF/lJmmSoNix3eXSEKAdnoI.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_turbo_exp",
-    "accent": "modern standard",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/0d0114f7bd0346ad8200d951340aa58b/voices/KXptrwcsEqqFSwRKJukF/lJmmSoNix3eXSEKAdnoI.mp3"
-   },
-   {
-    "language": "el",
-    "model_id": "eleven_multilingual_v2",
-    "accent": "el-standard",
-    "locale": null,
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/KXptrwcsEqqFSwRKJukF/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImVsIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
-   },
-   {
-    "language": "el",
-    "model_id": "eleven_flash_v2_5",
-    "accent": "el-cypriot",
-    "locale": null,
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/KXptrwcsEqqFSwRKJukF/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImVsIiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
-   },
-   {
-    "language": "el",
-    "model_id": "eleven_turbo_v2_5",
-    "accent": "el-cypriot",
-    "locale": null,
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/KXptrwcsEqqFSwRKJukF/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImVsIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
-   },
-   {
-    "language": "it",
-    "model_id": "eleven_multilingual_v2",
-    "accent": "it-standard",
-    "locale": "it-IT",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/KXptrwcsEqqFSwRKJukF/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Iml0IiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
-   },
-   {
-    "language": "it",
-    "model_id": "eleven_flash_v2_5",
-    "accent": "it-standard",
-    "locale": "it-IT",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/KXptrwcsEqqFSwRKJukF/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Iml0IiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
-   },
-   {
-    "language": "id",
-    "model_id": "eleven_turbo_v2_5",
-    "accent": "id-standard",
-    "locale": "id-ID",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/KXptrwcsEqqFSwRKJukF/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImlkIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
-   },
-   {
-    "language": "ko",
-    "model_id": "eleven_flash_v2_5",
-    "accent": "ko-standard",
-    "locale": "ko-KR",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/KXptrwcsEqqFSwRKJukF/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImtvIiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
-   },
-   {
-    "language": "no",
-    "model_id": "eleven_multilingual_v2",
-    "accent": "no-sørlandsk",
-    "locale": null,
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/KXptrwcsEqqFSwRKJukF/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Im5vIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
-   },
-   {
-    "language": "no",
-    "model_id": "eleven_flash_v2_5",
-    "accent": "no-standard",
-    "locale": null,
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/KXptrwcsEqqFSwRKJukF/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Im5vIiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
-   },
-   {
-    "language": "no",
-    "model_id": "eleven_turbo_v2_5",
-    "accent": "no-standard",
-    "locale": null,
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/KXptrwcsEqqFSwRKJukF/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Im5vIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
-   },
-   {
-    "language": "es",
-    "model_id": "eleven_multilingual_v2",
-    "accent": "es-galician",
-    "locale": "es-ES",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/KXptrwcsEqqFSwRKJukF/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImVzIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
-   },
-   {
-    "language": "vi",
-    "model_id": "eleven_flash_v2_5",
-    "accent": "vi-northern",
-    "locale": null,
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/KXptrwcsEqqFSwRKJukF/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InZpIiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
-   },
-   {
-    "language": "vi",
-    "model_id": "eleven_turbo_v2_5",
-    "accent": "vi-northern",
-    "locale": null,
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/KXptrwcsEqqFSwRKJukF/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InZpIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
-   },
-   {
-    "language": "tr",
-    "model_id": "eleven_flash_v2_5",
-    "accent": "tr-standard",
-    "locale": "tr-TR",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/KXptrwcsEqqFSwRKJukF/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InRyIiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
-   },
-   {
-    "language": "tr",
-    "model_id": "eleven_turbo_v2_5",
-    "accent": "tr-standard",
-    "locale": "tr-TR",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/KXptrwcsEqqFSwRKJukF/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InRyIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
-   },
-   {
-    "language": "en",
-    "model_id": "eleven_turbo_v2_5",
-    "accent": "en-japanese",
-    "locale": "en-US",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/KXptrwcsEqqFSwRKJukF/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImVuIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
-   },
-   {
-    "language": "en",
-    "model_id": "eleven_flash_v2_5",
-    "accent": "en-japanese",
-    "locale": "en-US",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/KXptrwcsEqqFSwRKJukF/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImVuIiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
    }
   ]
  },
@@ -5990,425 +5990,6 @@
   ]
  },
  {
-  "name": "Mona - Saudi Arabic",
-  "voice_id": "o0oG1TnHDWDdKbAeBgCO",
-  "public_owner_id": "48882beb49e06728c74c55ab2f06213179d510ee2dfb39997c3291936cdfc646",
-  "gender": "female",
-  "age": "middle_aged",
-  "accent": "saudi",
-  "language": "ar",
-  "locale": "ar-SA",
-  "descriptive": "classy",
-  "use_case": "informative_educational",
-  "category": "professional",
-  "description": "A natural and clear Saudi female voice, characterized by warmth, calmness, and confidence, featuring precise pronunciation and clear articulation. It employs the \"White Saudi\" dialect—a neutral, widely understood Saudi style—with a natural accent and spontaneous delivery, while also offering the ability to speak Modern Standard Arabic with sophistication and gravitas. The voice demonstrates versatility in tone, pacing, and emotional expression. It is suitable for voiceovers, podcasts, storytelling, cultural and social content, advertisements, personal messages, and formal communications.\n",
-  "cloned_by_count": 10378,
-  "usage_character_count_1y": 18771507,
-  "free_users_allowed": true,
-  "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/a9b951cc33e945ad9c94b1cd45454096/voices/o0oG1TnHDWDdKbAeBgCO/lqS4F9GMvaxS4wpT5zRC.mp3",
-  "verified_languages": [
-   {
-    "language": "ar",
-    "model_id": "eleven_multilingual_v2",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/a9b951cc33e945ad9c94b1cd45454096/voices/o0oG1TnHDWDdKbAeBgCO/lqS4F9GMvaxS4wpT5zRC.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_multilingual_v2_exp",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/a9b951cc33e945ad9c94b1cd45454096/voices/o0oG1TnHDWDdKbAeBgCO/lqS4F9GMvaxS4wpT5zRC.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "test_m2",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/a9b951cc33e945ad9c94b1cd45454096/voices/o0oG1TnHDWDdKbAeBgCO/lqS4F9GMvaxS4wpT5zRC.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_turbo_v2_5",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/a9b951cc33e945ad9c94b1cd45454096/voices/o0oG1TnHDWDdKbAeBgCO/lqS4F9GMvaxS4wpT5zRC.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_flash_v2_5",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/a9b951cc33e945ad9c94b1cd45454096/voices/o0oG1TnHDWDdKbAeBgCO/lqS4F9GMvaxS4wpT5zRC.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_flash_v2_5_exp",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/a9b951cc33e945ad9c94b1cd45454096/voices/o0oG1TnHDWDdKbAeBgCO/lqS4F9GMvaxS4wpT5zRC.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_turbo_v2_5_exp",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/a9b951cc33e945ad9c94b1cd45454096/voices/o0oG1TnHDWDdKbAeBgCO/lqS4F9GMvaxS4wpT5zRC.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v2_5_flash",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/a9b951cc33e945ad9c94b1cd45454096/voices/o0oG1TnHDWDdKbAeBgCO/lqS4F9GMvaxS4wpT5zRC.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/a9b951cc33e945ad9c94b1cd45454096/voices/o0oG1TnHDWDdKbAeBgCO/lqS4F9GMvaxS4wpT5zRC.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_eval",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/a9b951cc33e945ad9c94b1cd45454096/voices/o0oG1TnHDWDdKbAeBgCO/lqS4F9GMvaxS4wpT5zRC.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_exp",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/a9b951cc33e945ad9c94b1cd45454096/voices/o0oG1TnHDWDdKbAeBgCO/lqS4F9GMvaxS4wpT5zRC.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_hq",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/a9b951cc33e945ad9c94b1cd45454096/voices/o0oG1TnHDWDdKbAeBgCO/lqS4F9GMvaxS4wpT5zRC.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_post_trained",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/a9b951cc33e945ad9c94b1cd45454096/voices/o0oG1TnHDWDdKbAeBgCO/lqS4F9GMvaxS4wpT5zRC.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_turbo",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/a9b951cc33e945ad9c94b1cd45454096/voices/o0oG1TnHDWDdKbAeBgCO/lqS4F9GMvaxS4wpT5zRC.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_turbo_exp",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/a9b951cc33e945ad9c94b1cd45454096/voices/o0oG1TnHDWDdKbAeBgCO/lqS4F9GMvaxS4wpT5zRC.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_multilingual_sts_v2",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/a9b951cc33e945ad9c94b1cd45454096/voices/o0oG1TnHDWDdKbAeBgCO/lqS4F9GMvaxS4wpT5zRC.mp3"
-   },
-   {
-    "language": "zh",
-    "model_id": "eleven_multilingual_v2",
-    "accent": "other",
-    "locale": null,
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InpoIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
-   },
-   {
-    "language": "id",
-    "model_id": "eleven_multilingual_v2",
-    "accent": "id-standard",
-    "locale": "id-ID",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImlkIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
-   },
-   {
-    "language": "id",
-    "model_id": "eleven_turbo_v2_5",
-    "accent": "id-standard",
-    "locale": "id-ID",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImlkIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
-   },
-   {
-    "language": "it",
-    "model_id": "eleven_flash_v2_5",
-    "accent": "it-standard",
-    "locale": "it-IT",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Iml0IiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
-   },
-   {
-    "language": "it",
-    "model_id": "eleven_turbo_v2_5",
-    "accent": "it-standard",
-    "locale": "it-IT",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Iml0IiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
-   },
-   {
-    "language": "ms",
-    "model_id": "eleven_multilingual_v2",
-    "accent": "ms-standard",
-    "locale": null,
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Im1zIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
-   },
-   {
-    "language": "ms",
-    "model_id": "eleven_flash_v2_5",
-    "accent": "ms-standard",
-    "locale": null,
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Im1zIiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
-   },
-   {
-    "language": "ms",
-    "model_id": "eleven_turbo_v2_5",
-    "accent": "ms-standard",
-    "locale": null,
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Im1zIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
-   },
-   {
-    "language": "pt",
-    "model_id": "eleven_multilingual_v2",
-    "accent": "pt-brazilian",
-    "locale": "pt-BR",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InB0IiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
-   },
-   {
-    "language": "uk",
-    "model_id": "eleven_multilingual_v2",
-    "accent": "uk-standard",
-    "locale": null,
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InVrIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
-   },
-   {
-    "language": "uk",
-    "model_id": "eleven_flash_v2_5",
-    "accent": "uk-standard",
-    "locale": null,
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InVrIiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
-   },
-   {
-    "language": "uk",
-    "model_id": "eleven_turbo_v2_5",
-    "accent": "uk-standard",
-    "locale": null,
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InVrIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
-   },
-   {
-    "language": "ko",
-    "model_id": "eleven_multilingual_v2",
-    "accent": "ko-standard",
-    "locale": "ko-KR",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImtvIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
-   },
-   {
-    "language": "ko",
-    "model_id": "eleven_flash_v2_5",
-    "accent": "ko-standard",
-    "locale": "ko-KR",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImtvIiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
-   },
-   {
-    "language": "ko",
-    "model_id": "eleven_turbo_v2_5",
-    "accent": "ko-standard",
-    "locale": "ko-KR",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImtvIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
-   },
-   {
-    "language": "es",
-    "model_id": "eleven_multilingual_v2",
-    "accent": "es-canary-islands",
-    "locale": "es-ES",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImVzIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
-   },
-   {
-    "language": "es",
-    "model_id": "eleven_flash_v2_5",
-    "accent": "es-canary-islands",
-    "locale": "es-ES",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImVzIiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
-   },
-   {
-    "language": "es",
-    "model_id": "eleven_turbo_v2_5",
-    "accent": "es-canary-islands",
-    "locale": "es-ES",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImVzIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_multilingual_v2",
-    "accent": "ar-modern-standard",
-    "locale": null,
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImFyIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_flash_v2_5",
-    "accent": "ar-gulf",
-    "locale": null,
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImFyIiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_turbo_v2_5",
-    "accent": "ar-gulf",
-    "locale": null,
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImFyIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
-   },
-   {
-    "language": "nl",
-    "model_id": "eleven_multilingual_v2",
-    "accent": "nl-standard",
-    "locale": "nl-NL",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Im5sIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
-   },
-   {
-    "language": "nl",
-    "model_id": "eleven_flash_v2_5",
-    "accent": "nl-standard",
-    "locale": "nl-NL",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Im5sIiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
-   },
-   {
-    "language": "nl",
-    "model_id": "eleven_turbo_v2_5",
-    "accent": "nl-standard",
-    "locale": "nl-NL",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Im5sIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
-   },
-   {
-    "language": "tr",
-    "model_id": "eleven_multilingual_v2",
-    "accent": "tr-standard",
-    "locale": "tr-TR",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InRyIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
-   },
-   {
-    "language": "tr",
-    "model_id": "eleven_flash_v2_5",
-    "accent": "tr-standard",
-    "locale": "tr-TR",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InRyIiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
-   },
-   {
-    "language": "tr",
-    "model_id": "eleven_turbo_v2_5",
-    "accent": "tr-standard",
-    "locale": "tr-TR",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InRyIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
-   },
-   {
-    "language": "ro",
-    "model_id": "eleven_multilingual_v2",
-    "accent": "ro-standard",
-    "locale": "ro-RO",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InJvIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
-   },
-   {
-    "language": "ro",
-    "model_id": "eleven_flash_v2_5",
-    "accent": "ro-standard",
-    "locale": "ro-RO",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InJvIiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
-   },
-   {
-    "language": "de",
-    "model_id": "eleven_multilingual_v2",
-    "accent": "de-standard",
-    "locale": "de-DE",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImRlIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
-   },
-   {
-    "language": "de",
-    "model_id": "eleven_flash_v2_5",
-    "accent": "de-standard",
-    "locale": "de-DE",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImRlIiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
-   },
-   {
-    "language": "de",
-    "model_id": "eleven_turbo_v2_5",
-    "accent": "de-standard",
-    "locale": "de-DE",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImRlIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
-   },
-   {
-    "language": "no",
-    "model_id": "eleven_multilingual_v2",
-    "accent": "no-sørlandsk",
-    "locale": null,
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Im5vIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
-   },
-   {
-    "language": "no",
-    "model_id": "eleven_flash_v2_5",
-    "accent": "no-standard",
-    "locale": null,
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Im5vIiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
-   },
-   {
-    "language": "no",
-    "model_id": "eleven_turbo_v2_5",
-    "accent": "no-standard",
-    "locale": null,
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Im5vIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
-   },
-   {
-    "language": "cs",
-    "model_id": "eleven_multilingual_v2",
-    "accent": "cs-standard",
-    "locale": null,
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImNzIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
-   },
-   {
-    "language": "cs",
-    "model_id": "eleven_flash_v2_5",
-    "accent": "cs-standard",
-    "locale": null,
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImNzIiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
-   },
-   {
-    "language": "pl",
-    "model_id": "eleven_flash_v2_5",
-    "accent": "pl-standard",
-    "locale": "pl-PL",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InBsIiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
-   },
-   {
-    "language": "pl",
-    "model_id": "eleven_turbo_v2_5",
-    "accent": "pl-standard",
-    "locale": "pl-PL",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InBsIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
-   },
-   {
-    "language": "sv",
-    "model_id": "eleven_multilingual_v2",
-    "accent": "other",
-    "locale": "sv-SE",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InN2IiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
-   },
-   {
-    "language": "sv",
-    "model_id": "eleven_turbo_v2_5",
-    "accent": "other",
-    "locale": "sv-SE",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InN2IiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
-   }
-  ]
- },
- {
   "name": "Jumana - Hijazi, Warm",
   "voice_id": "4uJbyDJGijiDphW2T3vP",
   "public_owner_id": "018ff425be0c0fac8c8976994aac8f384d6e11fcd02762a8be3efd3209de4127",
@@ -6782,131 +6363,6 @@
     "accent": "no-northern",
     "locale": null,
     "preview_url": "https://api.us.elevenlabs.io/v1/voices/4uJbyDJGijiDphW2T3vP/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Im5vIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
-   }
-  ]
- },
- {
-  "name": "Yara - Soft & Calm",
-  "voice_id": "JpgAFkHByDkdB64SHJSU",
-  "public_owner_id": "17078c7424c10d99d507993178287534a27715dae90a1c8cba2f7107effe41d3",
-  "gender": "female",
-  "age": "young",
-  "accent": "saudi",
-  "language": "ar",
-  "locale": "ar-SA",
-  "descriptive": "soft",
-  "use_case": "social_media",
-  "category": "professional",
-  "description": "Yara is a warm, soft, and expressive Khaleeji female voice with an authentic Saudi Gulf accent. Her voice is gentle, feminine, and soothing, with a natural Eastern Saudi dialect. She speaks with a smooth, relaxed rhythm and clear pronunciation, bringing warmth and emotion to every word. Her storytelling style is captivating, sincere, and effortlessly elegant, making her perfect for storytelling, poetry, narration, and lifestyle voiceovers.",
-  "cloned_by_count": 3433,
-  "usage_character_count_1y": 4429466,
-  "free_users_allowed": true,
-  "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/f98fa506d417485ba26cf0081d1eff75/voices/JpgAFkHByDkdB64SHJSU/VWGUAxSn1rgWy8tkNtkP.mp3",
-  "verified_languages": [
-   {
-    "language": "ar",
-    "model_id": "eleven_v4",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/f98fa506d417485ba26cf0081d1eff75/voices/JpgAFkHByDkdB64SHJSU/VWGUAxSn1rgWy8tkNtkP.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_eval",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/f98fa506d417485ba26cf0081d1eff75/voices/JpgAFkHByDkdB64SHJSU/VWGUAxSn1rgWy8tkNtkP.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_exp",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/f98fa506d417485ba26cf0081d1eff75/voices/JpgAFkHByDkdB64SHJSU/VWGUAxSn1rgWy8tkNtkP.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_hq",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/f98fa506d417485ba26cf0081d1eff75/voices/JpgAFkHByDkdB64SHJSU/VWGUAxSn1rgWy8tkNtkP.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_post_trained",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/f98fa506d417485ba26cf0081d1eff75/voices/JpgAFkHByDkdB64SHJSU/VWGUAxSn1rgWy8tkNtkP.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_turbo",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/f98fa506d417485ba26cf0081d1eff75/voices/JpgAFkHByDkdB64SHJSU/VWGUAxSn1rgWy8tkNtkP.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_turbo_exp",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/f98fa506d417485ba26cf0081d1eff75/voices/JpgAFkHByDkdB64SHJSU/VWGUAxSn1rgWy8tkNtkP.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_turbo_v2_5",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/f98fa506d417485ba26cf0081d1eff75/voices/JpgAFkHByDkdB64SHJSU/VWGUAxSn1rgWy8tkNtkP.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_flash_v2_5",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/f98fa506d417485ba26cf0081d1eff75/voices/JpgAFkHByDkdB64SHJSU/VWGUAxSn1rgWy8tkNtkP.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_flash_v2_5_exp",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/f98fa506d417485ba26cf0081d1eff75/voices/JpgAFkHByDkdB64SHJSU/VWGUAxSn1rgWy8tkNtkP.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_turbo_v2_5_exp",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/f98fa506d417485ba26cf0081d1eff75/voices/JpgAFkHByDkdB64SHJSU/VWGUAxSn1rgWy8tkNtkP.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v2_5_flash",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/f98fa506d417485ba26cf0081d1eff75/voices/JpgAFkHByDkdB64SHJSU/VWGUAxSn1rgWy8tkNtkP.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_multilingual_v2",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/f98fa506d417485ba26cf0081d1eff75/voices/JpgAFkHByDkdB64SHJSU/VWGUAxSn1rgWy8tkNtkP.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_multilingual_v2_exp",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/f98fa506d417485ba26cf0081d1eff75/voices/JpgAFkHByDkdB64SHJSU/VWGUAxSn1rgWy8tkNtkP.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_multilingual_sts_v2",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/f98fa506d417485ba26cf0081d1eff75/voices/JpgAFkHByDkdB64SHJSU/VWGUAxSn1rgWy8tkNtkP.mp3"
    }
   ]
  },
@@ -7548,6 +7004,425 @@
     "accent": "no-standard",
     "locale": null,
     "preview_url": "https://api.us.elevenlabs.io/v1/voices/h70PWrcfofaib4lRu0nf/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Im5vIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
+   }
+  ]
+ },
+ {
+  "name": "Mona - Saudi Arabic",
+  "voice_id": "o0oG1TnHDWDdKbAeBgCO",
+  "public_owner_id": "48882beb49e06728c74c55ab2f06213179d510ee2dfb39997c3291936cdfc646",
+  "gender": "female",
+  "age": "middle_aged",
+  "accent": "saudi",
+  "language": "ar",
+  "locale": "ar-SA",
+  "descriptive": "classy",
+  "use_case": "informative_educational",
+  "category": "professional",
+  "description": "A natural and clear Saudi female voice, characterized by warmth, calmness, and confidence, featuring precise pronunciation and clear articulation. It employs the \"White Saudi\" dialect—a neutral, widely understood Saudi style—with a natural accent and spontaneous delivery, while also offering the ability to speak Modern Standard Arabic with sophistication and gravitas. The voice demonstrates versatility in tone, pacing, and emotional expression. It is suitable for voiceovers, podcasts, storytelling, cultural and social content, advertisements, personal messages, and formal communications.\n",
+  "cloned_by_count": 10447,
+  "usage_character_count_1y": 19018637,
+  "free_users_allowed": true,
+  "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/a9b951cc33e945ad9c94b1cd45454096/voices/o0oG1TnHDWDdKbAeBgCO/lqS4F9GMvaxS4wpT5zRC.mp3",
+  "verified_languages": [
+   {
+    "language": "ar",
+    "model_id": "eleven_multilingual_v2",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/a9b951cc33e945ad9c94b1cd45454096/voices/o0oG1TnHDWDdKbAeBgCO/lqS4F9GMvaxS4wpT5zRC.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_multilingual_v2_exp",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/a9b951cc33e945ad9c94b1cd45454096/voices/o0oG1TnHDWDdKbAeBgCO/lqS4F9GMvaxS4wpT5zRC.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "test_m2",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/a9b951cc33e945ad9c94b1cd45454096/voices/o0oG1TnHDWDdKbAeBgCO/lqS4F9GMvaxS4wpT5zRC.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_turbo_v2_5",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/a9b951cc33e945ad9c94b1cd45454096/voices/o0oG1TnHDWDdKbAeBgCO/lqS4F9GMvaxS4wpT5zRC.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_flash_v2_5",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/a9b951cc33e945ad9c94b1cd45454096/voices/o0oG1TnHDWDdKbAeBgCO/lqS4F9GMvaxS4wpT5zRC.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_flash_v2_5_exp",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/a9b951cc33e945ad9c94b1cd45454096/voices/o0oG1TnHDWDdKbAeBgCO/lqS4F9GMvaxS4wpT5zRC.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_turbo_v2_5_exp",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/a9b951cc33e945ad9c94b1cd45454096/voices/o0oG1TnHDWDdKbAeBgCO/lqS4F9GMvaxS4wpT5zRC.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v2_5_flash",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/a9b951cc33e945ad9c94b1cd45454096/voices/o0oG1TnHDWDdKbAeBgCO/lqS4F9GMvaxS4wpT5zRC.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/a9b951cc33e945ad9c94b1cd45454096/voices/o0oG1TnHDWDdKbAeBgCO/lqS4F9GMvaxS4wpT5zRC.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_eval",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/a9b951cc33e945ad9c94b1cd45454096/voices/o0oG1TnHDWDdKbAeBgCO/lqS4F9GMvaxS4wpT5zRC.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_exp",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/a9b951cc33e945ad9c94b1cd45454096/voices/o0oG1TnHDWDdKbAeBgCO/lqS4F9GMvaxS4wpT5zRC.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_hq",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/a9b951cc33e945ad9c94b1cd45454096/voices/o0oG1TnHDWDdKbAeBgCO/lqS4F9GMvaxS4wpT5zRC.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_post_trained",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/a9b951cc33e945ad9c94b1cd45454096/voices/o0oG1TnHDWDdKbAeBgCO/lqS4F9GMvaxS4wpT5zRC.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_turbo",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/a9b951cc33e945ad9c94b1cd45454096/voices/o0oG1TnHDWDdKbAeBgCO/lqS4F9GMvaxS4wpT5zRC.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_turbo_exp",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/a9b951cc33e945ad9c94b1cd45454096/voices/o0oG1TnHDWDdKbAeBgCO/lqS4F9GMvaxS4wpT5zRC.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_multilingual_sts_v2",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/a9b951cc33e945ad9c94b1cd45454096/voices/o0oG1TnHDWDdKbAeBgCO/lqS4F9GMvaxS4wpT5zRC.mp3"
+   },
+   {
+    "language": "zh",
+    "model_id": "eleven_multilingual_v2",
+    "accent": "other",
+    "locale": null,
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InpoIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
+   },
+   {
+    "language": "id",
+    "model_id": "eleven_multilingual_v2",
+    "accent": "id-standard",
+    "locale": "id-ID",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImlkIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
+   },
+   {
+    "language": "id",
+    "model_id": "eleven_turbo_v2_5",
+    "accent": "id-standard",
+    "locale": "id-ID",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImlkIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
+   },
+   {
+    "language": "it",
+    "model_id": "eleven_flash_v2_5",
+    "accent": "it-standard",
+    "locale": "it-IT",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Iml0IiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
+   },
+   {
+    "language": "it",
+    "model_id": "eleven_turbo_v2_5",
+    "accent": "it-standard",
+    "locale": "it-IT",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Iml0IiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
+   },
+   {
+    "language": "ms",
+    "model_id": "eleven_multilingual_v2",
+    "accent": "ms-standard",
+    "locale": null,
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Im1zIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
+   },
+   {
+    "language": "ms",
+    "model_id": "eleven_flash_v2_5",
+    "accent": "ms-standard",
+    "locale": null,
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Im1zIiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
+   },
+   {
+    "language": "ms",
+    "model_id": "eleven_turbo_v2_5",
+    "accent": "ms-standard",
+    "locale": null,
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Im1zIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
+   },
+   {
+    "language": "pt",
+    "model_id": "eleven_multilingual_v2",
+    "accent": "pt-brazilian",
+    "locale": "pt-BR",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InB0IiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
+   },
+   {
+    "language": "uk",
+    "model_id": "eleven_multilingual_v2",
+    "accent": "uk-standard",
+    "locale": null,
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InVrIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
+   },
+   {
+    "language": "uk",
+    "model_id": "eleven_flash_v2_5",
+    "accent": "uk-standard",
+    "locale": null,
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InVrIiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
+   },
+   {
+    "language": "uk",
+    "model_id": "eleven_turbo_v2_5",
+    "accent": "uk-standard",
+    "locale": null,
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InVrIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
+   },
+   {
+    "language": "ko",
+    "model_id": "eleven_multilingual_v2",
+    "accent": "ko-standard",
+    "locale": "ko-KR",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImtvIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
+   },
+   {
+    "language": "ko",
+    "model_id": "eleven_flash_v2_5",
+    "accent": "ko-standard",
+    "locale": "ko-KR",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImtvIiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
+   },
+   {
+    "language": "ko",
+    "model_id": "eleven_turbo_v2_5",
+    "accent": "ko-standard",
+    "locale": "ko-KR",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImtvIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
+   },
+   {
+    "language": "es",
+    "model_id": "eleven_multilingual_v2",
+    "accent": "es-canary-islands",
+    "locale": "es-ES",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImVzIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
+   },
+   {
+    "language": "es",
+    "model_id": "eleven_flash_v2_5",
+    "accent": "es-canary-islands",
+    "locale": "es-ES",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImVzIiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
+   },
+   {
+    "language": "es",
+    "model_id": "eleven_turbo_v2_5",
+    "accent": "es-canary-islands",
+    "locale": "es-ES",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImVzIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_multilingual_v2",
+    "accent": "ar-modern-standard",
+    "locale": null,
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImFyIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_flash_v2_5",
+    "accent": "ar-gulf",
+    "locale": null,
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImFyIiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_turbo_v2_5",
+    "accent": "ar-gulf",
+    "locale": null,
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImFyIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
+   },
+   {
+    "language": "nl",
+    "model_id": "eleven_multilingual_v2",
+    "accent": "nl-standard",
+    "locale": "nl-NL",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Im5sIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
+   },
+   {
+    "language": "nl",
+    "model_id": "eleven_flash_v2_5",
+    "accent": "nl-standard",
+    "locale": "nl-NL",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Im5sIiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
+   },
+   {
+    "language": "nl",
+    "model_id": "eleven_turbo_v2_5",
+    "accent": "nl-standard",
+    "locale": "nl-NL",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Im5sIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
+   },
+   {
+    "language": "tr",
+    "model_id": "eleven_multilingual_v2",
+    "accent": "tr-standard",
+    "locale": "tr-TR",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InRyIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
+   },
+   {
+    "language": "tr",
+    "model_id": "eleven_flash_v2_5",
+    "accent": "tr-standard",
+    "locale": "tr-TR",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InRyIiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
+   },
+   {
+    "language": "tr",
+    "model_id": "eleven_turbo_v2_5",
+    "accent": "tr-standard",
+    "locale": "tr-TR",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InRyIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
+   },
+   {
+    "language": "ro",
+    "model_id": "eleven_multilingual_v2",
+    "accent": "ro-standard",
+    "locale": "ro-RO",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InJvIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
+   },
+   {
+    "language": "ro",
+    "model_id": "eleven_flash_v2_5",
+    "accent": "ro-standard",
+    "locale": "ro-RO",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InJvIiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
+   },
+   {
+    "language": "de",
+    "model_id": "eleven_multilingual_v2",
+    "accent": "de-standard",
+    "locale": "de-DE",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImRlIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
+   },
+   {
+    "language": "de",
+    "model_id": "eleven_flash_v2_5",
+    "accent": "de-standard",
+    "locale": "de-DE",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImRlIiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
+   },
+   {
+    "language": "de",
+    "model_id": "eleven_turbo_v2_5",
+    "accent": "de-standard",
+    "locale": "de-DE",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImRlIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
+   },
+   {
+    "language": "no",
+    "model_id": "eleven_multilingual_v2",
+    "accent": "no-sørlandsk",
+    "locale": null,
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Im5vIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
+   },
+   {
+    "language": "no",
+    "model_id": "eleven_flash_v2_5",
+    "accent": "no-standard",
+    "locale": null,
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Im5vIiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
+   },
+   {
+    "language": "no",
+    "model_id": "eleven_turbo_v2_5",
+    "accent": "no-standard",
+    "locale": null,
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Im5vIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
+   },
+   {
+    "language": "cs",
+    "model_id": "eleven_multilingual_v2",
+    "accent": "cs-standard",
+    "locale": null,
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImNzIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
+   },
+   {
+    "language": "cs",
+    "model_id": "eleven_flash_v2_5",
+    "accent": "cs-standard",
+    "locale": null,
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImNzIiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
+   },
+   {
+    "language": "pl",
+    "model_id": "eleven_flash_v2_5",
+    "accent": "pl-standard",
+    "locale": "pl-PL",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InBsIiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
+   },
+   {
+    "language": "pl",
+    "model_id": "eleven_turbo_v2_5",
+    "accent": "pl-standard",
+    "locale": "pl-PL",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InBsIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
+   },
+   {
+    "language": "sv",
+    "model_id": "eleven_multilingual_v2",
+    "accent": "other",
+    "locale": "sv-SE",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InN2IiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
+   },
+   {
+    "language": "sv",
+    "model_id": "eleven_turbo_v2_5",
+    "accent": "other",
+    "locale": "sv-SE",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/o0oG1TnHDWDdKbAeBgCO/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InN2IiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
    }
   ]
  },
@@ -15594,8 +15469,8 @@
   "use_case": "narrative_story",
   "category": "professional",
   "description": "A master of the Arabic language with 16+ years of vocal artistry. A deep, resonant, and mystical voice that breathes life into words, turning scripts into cinematic experiences. Perfect for documentaries, epic narrations, and high-end branding.",
-  "cloned_by_count": 2186,
-  "usage_character_count_1y": 15617501,
+  "cloned_by_count": 2195,
+  "usage_character_count_1y": 15661186,
   "free_users_allowed": false,
   "preview_url": "https://api.us.elevenlabs.io/v1/voices/beZRlJoDAXQuY5EaPgHK/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJjNDY0OWNhMzE2NDQ0ZWU1YWM4MDg5YWE1ZTA2OWNhYSIsImZpbGVuYW1lIjoibkI3VUFPMFpsSGdsblQ1UXJHQ1EubXAzIiwidGltZXN0YW1wIjoxNzk3NTQ0ODAwMDAwMDAwfQ%3D%3D",
   "verified_languages": [
@@ -17431,6 +17306,124 @@
     "accent": "modern standard",
     "locale": "ar-SA",
     "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/84bcba3208bd4f91820222f7a01b52d3/voices/vcx3AbQZz1IN5vQrqqfT/95b6b1d9-7f35-4938-a0e6-6c97f5a4d7dc.mp3"
+   }
+  ]
+ },
+ {
+  "name": "Mohammad - Casual",
+  "voice_id": "5hTA1B9Kr9v4X9BG549j",
+  "public_owner_id": "41d0580880b1900164e75604c373bd6da8f67ee08566915a5440196a8c453345",
+  "gender": "male",
+  "age": "middle-aged",
+  "accent": "egyptian",
+  "language": "ar",
+  "locale": "ar-EG",
+  "descriptive": "casual",
+  "use_case": "conversational",
+  "category": "professional",
+  "description": "An Egyptian voice.\n",
+  "cloned_by_count": 235,
+  "usage_character_count_1y": 126926,
+  "free_users_allowed": true,
+  "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/d0e9c1fa968c41739298a49c6cc14620/voices/5hTA1B9Kr9v4X9BG549j/a4309fd7-1a3d-45f6-bb4a-c1cc75557daf.mp3",
+  "verified_languages": [
+   {
+    "language": "ar",
+    "model_id": "eleven_v4",
+    "accent": "egyptian",
+    "locale": "ar-EG",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/d0e9c1fa968c41739298a49c6cc14620/voices/5hTA1B9Kr9v4X9BG549j/a4309fd7-1a3d-45f6-bb4a-c1cc75557daf.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_eval",
+    "accent": "egyptian",
+    "locale": "ar-EG",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/d0e9c1fa968c41739298a49c6cc14620/voices/5hTA1B9Kr9v4X9BG549j/a4309fd7-1a3d-45f6-bb4a-c1cc75557daf.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_exp",
+    "accent": "egyptian",
+    "locale": "ar-EG",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/d0e9c1fa968c41739298a49c6cc14620/voices/5hTA1B9Kr9v4X9BG549j/a4309fd7-1a3d-45f6-bb4a-c1cc75557daf.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_hq",
+    "accent": "egyptian",
+    "locale": "ar-EG",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/d0e9c1fa968c41739298a49c6cc14620/voices/5hTA1B9Kr9v4X9BG549j/a4309fd7-1a3d-45f6-bb4a-c1cc75557daf.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_post_trained",
+    "accent": "egyptian",
+    "locale": "ar-EG",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/d0e9c1fa968c41739298a49c6cc14620/voices/5hTA1B9Kr9v4X9BG549j/a4309fd7-1a3d-45f6-bb4a-c1cc75557daf.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_turbo",
+    "accent": "egyptian",
+    "locale": "ar-EG",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/d0e9c1fa968c41739298a49c6cc14620/voices/5hTA1B9Kr9v4X9BG549j/a4309fd7-1a3d-45f6-bb4a-c1cc75557daf.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_turbo_exp",
+    "accent": "egyptian",
+    "locale": "ar-EG",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/d0e9c1fa968c41739298a49c6cc14620/voices/5hTA1B9Kr9v4X9BG549j/a4309fd7-1a3d-45f6-bb4a-c1cc75557daf.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_multilingual_v2",
+    "accent": "egyptian",
+    "locale": "ar-EG",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/d0e9c1fa968c41739298a49c6cc14620/voices/5hTA1B9Kr9v4X9BG549j/a4309fd7-1a3d-45f6-bb4a-c1cc75557daf.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_multilingual_v2_exp",
+    "accent": "egyptian",
+    "locale": "ar-EG",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/d0e9c1fa968c41739298a49c6cc14620/voices/5hTA1B9Kr9v4X9BG549j/a4309fd7-1a3d-45f6-bb4a-c1cc75557daf.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_turbo_v2_5",
+    "accent": "egyptian",
+    "locale": "ar-EG",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/d0e9c1fa968c41739298a49c6cc14620/voices/5hTA1B9Kr9v4X9BG549j/a4309fd7-1a3d-45f6-bb4a-c1cc75557daf.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_flash_v2_5",
+    "accent": "egyptian",
+    "locale": "ar-EG",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/d0e9c1fa968c41739298a49c6cc14620/voices/5hTA1B9Kr9v4X9BG549j/a4309fd7-1a3d-45f6-bb4a-c1cc75557daf.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_flash_v2_5_exp",
+    "accent": "egyptian",
+    "locale": "ar-EG",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/d0e9c1fa968c41739298a49c6cc14620/voices/5hTA1B9Kr9v4X9BG549j/a4309fd7-1a3d-45f6-bb4a-c1cc75557daf.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_turbo_v2_5_exp",
+    "accent": "egyptian",
+    "locale": "ar-EG",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/d0e9c1fa968c41739298a49c6cc14620/voices/5hTA1B9Kr9v4X9BG549j/a4309fd7-1a3d-45f6-bb4a-c1cc75557daf.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v2_5_flash",
+    "accent": "egyptian",
+    "locale": "ar-EG",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/d0e9c1fa968c41739298a49c6cc14620/voices/5hTA1B9Kr9v4X9BG549j/a4309fd7-1a3d-45f6-bb4a-c1cc75557daf.mp3"
    }
   ]
  },
@@ -20670,250 +20663,6 @@
   ]
  },
  {
-  "name": "Hijazi - Professional, and Expressive",
-  "voice_id": "fkqevZRU7Xj52dY1CTkq",
-  "public_owner_id": "71d379dc6b3dbdc0a13b69ef9654aefb896627f40dc7f6ec9d34595edefdfd09",
-  "gender": "male",
-  "age": "middle_aged",
-  "accent": "modern standard",
-  "language": "ar",
-  "locale": "ar-SA",
-  "descriptive": "professional",
-  "use_case": "narrative_story",
-  "category": "high_quality",
-  "description": "Hijazi Voice – Fus-ha – Multilang is a professionally cloned voice built on high-quality recordings in Modern Standard Arabic (Fus-ha), designed to deliver clear, expressive, and natural speech. This voice is also compatible with ElevenLabs' multilingual model, allowing it to speak fluently in English and other supported languages while maintaining a smooth and consistent tone. Ideal for narration, educational content, voiceovers, and multilingual media projects.",
-  "cloned_by_count": 89794,
-  "usage_character_count_1y": 218365716,
-  "free_users_allowed": true,
-  "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiNVBzdlRZOGFrdFBTdDl0aXJKUlNNM25WTDNKMyIsImZpbGVuYW1lIjoiUWpmQ2VnVkpJa0kyeG1TZm1mQzgubXAzIiwidGltZXN0YW1wIjoxNzk3NTQ0ODAwMDAwMDAwfQ%3D%3D",
-  "verified_languages": [
-   {
-    "language": "ar",
-    "model_id": "eleven_turbo_v2_5",
-    "accent": "modern standard",
-    "locale": "ar-SA",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiNVBzdlRZOGFrdFBTdDl0aXJKUlNNM25WTDNKMyIsImZpbGVuYW1lIjoiUWpmQ2VnVkpJa0kyeG1TZm1mQzgubXAzIiwidGltZXN0YW1wIjoxNzk3NTQ0ODAwMDAwMDAwfQ%3D%3D"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v2_5_flash",
-    "accent": "modern standard",
-    "locale": "ar-SA",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiNVBzdlRZOGFrdFBTdDl0aXJKUlNNM25WTDNKMyIsImZpbGVuYW1lIjoiUWpmQ2VnVkpJa0kyeG1TZm1mQzgubXAzIiwidGltZXN0YW1wIjoxNzk3NTQ0ODAwMDAwMDAwfQ%3D%3D"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_flash_v2_5",
-    "accent": "modern standard",
-    "locale": "ar-SA",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiNVBzdlRZOGFrdFBTdDl0aXJKUlNNM25WTDNKMyIsImZpbGVuYW1lIjoiUWpmQ2VnVkpJa0kyeG1TZm1mQzgubXAzIiwidGltZXN0YW1wIjoxNzk3NTQ0ODAwMDAwMDAwfQ%3D%3D"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_multilingual_v2",
-    "accent": "modern standard",
-    "locale": "ar-SA",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiNVBzdlRZOGFrdFBTdDl0aXJKUlNNM25WTDNKMyIsImZpbGVuYW1lIjoiUWpmQ2VnVkpJa0kyeG1TZm1mQzgubXAzIiwidGltZXN0YW1wIjoxNzk3NTQ0ODAwMDAwMDAwfQ%3D%3D"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_multilingual_sts_v2",
-    "accent": "modern standard",
-    "locale": "ar-SA",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiNVBzdlRZOGFrdFBTdDl0aXJKUlNNM25WTDNKMyIsImZpbGVuYW1lIjoiUWpmQ2VnVkpJa0kyeG1TZm1mQzgubXAzIiwidGltZXN0YW1wIjoxNzk3NTQ0ODAwMDAwMDAwfQ%3D%3D"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4",
-    "accent": "modern standard",
-    "locale": "ar-SA",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiNVBzdlRZOGFrdFBTdDl0aXJKUlNNM25WTDNKMyIsImZpbGVuYW1lIjoiUWpmQ2VnVkpJa0kyeG1TZm1mQzgubXAzIiwidGltZXN0YW1wIjoxNzk3NTQ0ODAwMDAwMDAwfQ%3D%3D"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_eval",
-    "accent": "modern standard",
-    "locale": "ar-SA",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiNVBzdlRZOGFrdFBTdDl0aXJKUlNNM25WTDNKMyIsImZpbGVuYW1lIjoiUWpmQ2VnVkpJa0kyeG1TZm1mQzgubXAzIiwidGltZXN0YW1wIjoxNzk3NTQ0ODAwMDAwMDAwfQ%3D%3D"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_exp",
-    "accent": "modern standard",
-    "locale": "ar-SA",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiNVBzdlRZOGFrdFBTdDl0aXJKUlNNM25WTDNKMyIsImZpbGVuYW1lIjoiUWpmQ2VnVkpJa0kyeG1TZm1mQzgubXAzIiwidGltZXN0YW1wIjoxNzk3NTQ0ODAwMDAwMDAwfQ%3D%3D"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_hq",
-    "accent": "modern standard",
-    "locale": "ar-SA",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiNVBzdlRZOGFrdFBTdDl0aXJKUlNNM25WTDNKMyIsImZpbGVuYW1lIjoiUWpmQ2VnVkpJa0kyeG1TZm1mQzgubXAzIiwidGltZXN0YW1wIjoxNzk3NTQ0ODAwMDAwMDAwfQ%3D%3D"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_post_trained",
-    "accent": "modern standard",
-    "locale": "ar-SA",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiNVBzdlRZOGFrdFBTdDl0aXJKUlNNM25WTDNKMyIsImZpbGVuYW1lIjoiUWpmQ2VnVkpJa0kyeG1TZm1mQzgubXAzIiwidGltZXN0YW1wIjoxNzk3NTQ0ODAwMDAwMDAwfQ%3D%3D"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_turbo",
-    "accent": "modern standard",
-    "locale": "ar-SA",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiNVBzdlRZOGFrdFBTdDl0aXJKUlNNM25WTDNKMyIsImZpbGVuYW1lIjoiUWpmQ2VnVkpJa0kyeG1TZm1mQzgubXAzIiwidGltZXN0YW1wIjoxNzk3NTQ0ODAwMDAwMDAwfQ%3D%3D"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_turbo_exp",
-    "accent": "modern standard",
-    "locale": "ar-SA",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiNVBzdlRZOGFrdFBTdDl0aXJKUlNNM25WTDNKMyIsImZpbGVuYW1lIjoiUWpmQ2VnVkpJa0kyeG1TZm1mQzgubXAzIiwidGltZXN0YW1wIjoxNzk3NTQ0ODAwMDAwMDAwfQ%3D%3D"
-   },
-   {
-    "language": "no",
-    "model_id": "eleven_multilingual_v2",
-    "accent": "other",
-    "locale": null,
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Im5vIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
-   },
-   {
-    "language": "no",
-    "model_id": "eleven_turbo_v2_5",
-    "accent": "no-standard",
-    "locale": null,
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Im5vIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
-   },
-   {
-    "language": "hi",
-    "model_id": "eleven_multilingual_v2",
-    "accent": "hi-standard",
-    "locale": null,
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImhpIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
-   },
-   {
-    "language": "hi",
-    "model_id": "eleven_turbo_v2_5",
-    "accent": "hi-standard",
-    "locale": null,
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImhpIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
-   },
-   {
-    "language": "vi",
-    "model_id": "eleven_turbo_v2_5",
-    "accent": "vi-northern",
-    "locale": null,
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InZpIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
-   },
-   {
-    "language": "da",
-    "model_id": "eleven_turbo_v2_5",
-    "accent": "da-zealandic",
-    "locale": null,
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImRhIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
-   },
-   {
-    "language": "pl",
-    "model_id": "eleven_turbo_v2_5",
-    "accent": "pl-standard",
-    "locale": "pl-PL",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InBsIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
-   },
-   {
-    "language": "ro",
-    "model_id": "eleven_turbo_v2_5",
-    "accent": "ro-standard",
-    "locale": "ro-RO",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InJvIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
-   },
-   {
-    "language": "ms",
-    "model_id": "eleven_multilingual_v2",
-    "accent": "ms-standard",
-    "locale": null,
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Im1zIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
-   },
-   {
-    "language": "ms",
-    "model_id": "eleven_turbo_v2_5",
-    "accent": "ms-standard",
-    "locale": null,
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Im1zIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
-   },
-   {
-    "language": "tr",
-    "model_id": "eleven_multilingual_v2",
-    "accent": "tr-standard",
-    "locale": "tr-TR",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InRyIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
-   },
-   {
-    "language": "tr",
-    "model_id": "eleven_turbo_v2_5",
-    "accent": "tr-standard",
-    "locale": "tr-TR",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InRyIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_multilingual_v2",
-    "accent": "ar-gulf",
-    "locale": null,
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImFyIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
-   },
-   {
-    "language": "ko",
-    "model_id": "eleven_multilingual_v2",
-    "accent": "ko-standard",
-    "locale": "ko-KR",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImtvIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
-   },
-   {
-    "language": "ko",
-    "model_id": "eleven_turbo_v2_5",
-    "accent": "ko-standard",
-    "locale": "ko-KR",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImtvIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
-   },
-   {
-    "language": "es",
-    "model_id": "eleven_multilingual_v2",
-    "accent": "es-mexican",
-    "locale": "es-ES",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImVzIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
-   },
-   {
-    "language": "es",
-    "model_id": "eleven_turbo_v2_5",
-    "accent": "es-mexican",
-    "locale": "es-ES",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImVzIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
-   },
-   {
-    "language": "nl",
-    "model_id": "eleven_multilingual_v2",
-    "accent": "nl-flemish",
-    "locale": "nl-NL",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Im5sIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
-   },
-   {
-    "language": "nl",
-    "model_id": "eleven_turbo_v2_5",
-    "accent": "nl-flemish",
-    "locale": "nl-NL",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Im5sIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
-   },
-   {
-    "language": "de",
-    "model_id": "eleven_multilingual_v2",
-    "accent": "de-standard",
-    "locale": "de-DE",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImRlIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
-   }
-  ]
- },
- {
   "name": "Abdulrahman - Calm",
   "voice_id": "5kEGqBdVUpGVDIICbrQA",
   "public_owner_id": "c5c3183d661cbee800bae6c85b1313df5e7bb4b8e8d832aea0af8707948344b4",
@@ -21934,6 +21683,131 @@
     "accent": "ms-standard",
     "locale": null,
     "preview_url": "https://api.us.elevenlabs.io/v1/voices/K6EjAWq39CfwwPD4jafo/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Im1zIiwibW9kZWxfaWQiOiJlbGV2ZW5fZmxhc2hfdjJfNSJ9"
+   }
+  ]
+ },
+ {
+  "name": "Yara - Soft & Calm",
+  "voice_id": "JpgAFkHByDkdB64SHJSU",
+  "public_owner_id": "17078c7424c10d99d507993178287534a27715dae90a1c8cba2f7107effe41d3",
+  "gender": "female",
+  "age": "young",
+  "accent": "saudi",
+  "language": "ar",
+  "locale": "ar-SA",
+  "descriptive": "soft",
+  "use_case": "social_media",
+  "category": "professional",
+  "description": "Yara is a warm, soft, and expressive Khaleeji female voice with an authentic Saudi Gulf accent. Her voice is gentle, feminine, and soothing, with a natural Eastern Saudi dialect. She speaks with a smooth, relaxed rhythm and clear pronunciation, bringing warmth and emotion to every word. Her storytelling style is captivating, sincere, and effortlessly elegant, making her perfect for storytelling, poetry, narration, and lifestyle voiceovers.",
+  "cloned_by_count": 3496,
+  "usage_character_count_1y": 4495095,
+  "free_users_allowed": true,
+  "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/f98fa506d417485ba26cf0081d1eff75/voices/JpgAFkHByDkdB64SHJSU/VWGUAxSn1rgWy8tkNtkP.mp3",
+  "verified_languages": [
+   {
+    "language": "ar",
+    "model_id": "eleven_v4",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/f98fa506d417485ba26cf0081d1eff75/voices/JpgAFkHByDkdB64SHJSU/VWGUAxSn1rgWy8tkNtkP.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_eval",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/f98fa506d417485ba26cf0081d1eff75/voices/JpgAFkHByDkdB64SHJSU/VWGUAxSn1rgWy8tkNtkP.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_exp",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/f98fa506d417485ba26cf0081d1eff75/voices/JpgAFkHByDkdB64SHJSU/VWGUAxSn1rgWy8tkNtkP.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_hq",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/f98fa506d417485ba26cf0081d1eff75/voices/JpgAFkHByDkdB64SHJSU/VWGUAxSn1rgWy8tkNtkP.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_post_trained",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/f98fa506d417485ba26cf0081d1eff75/voices/JpgAFkHByDkdB64SHJSU/VWGUAxSn1rgWy8tkNtkP.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_turbo",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/f98fa506d417485ba26cf0081d1eff75/voices/JpgAFkHByDkdB64SHJSU/VWGUAxSn1rgWy8tkNtkP.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_turbo_exp",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/f98fa506d417485ba26cf0081d1eff75/voices/JpgAFkHByDkdB64SHJSU/VWGUAxSn1rgWy8tkNtkP.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_turbo_v2_5",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/f98fa506d417485ba26cf0081d1eff75/voices/JpgAFkHByDkdB64SHJSU/VWGUAxSn1rgWy8tkNtkP.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_flash_v2_5",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/f98fa506d417485ba26cf0081d1eff75/voices/JpgAFkHByDkdB64SHJSU/VWGUAxSn1rgWy8tkNtkP.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_flash_v2_5_exp",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/f98fa506d417485ba26cf0081d1eff75/voices/JpgAFkHByDkdB64SHJSU/VWGUAxSn1rgWy8tkNtkP.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_turbo_v2_5_exp",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/f98fa506d417485ba26cf0081d1eff75/voices/JpgAFkHByDkdB64SHJSU/VWGUAxSn1rgWy8tkNtkP.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v2_5_flash",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/f98fa506d417485ba26cf0081d1eff75/voices/JpgAFkHByDkdB64SHJSU/VWGUAxSn1rgWy8tkNtkP.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_multilingual_v2",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/f98fa506d417485ba26cf0081d1eff75/voices/JpgAFkHByDkdB64SHJSU/VWGUAxSn1rgWy8tkNtkP.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_multilingual_v2_exp",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/f98fa506d417485ba26cf0081d1eff75/voices/JpgAFkHByDkdB64SHJSU/VWGUAxSn1rgWy8tkNtkP.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_multilingual_sts_v2",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/f98fa506d417485ba26cf0081d1eff75/voices/JpgAFkHByDkdB64SHJSU/VWGUAxSn1rgWy8tkNtkP.mp3"
    }
   ]
  },
@@ -23828,6 +23702,250 @@
   ]
  },
  {
+  "name": "Hijazi - Professional, and Expressive",
+  "voice_id": "fkqevZRU7Xj52dY1CTkq",
+  "public_owner_id": "71d379dc6b3dbdc0a13b69ef9654aefb896627f40dc7f6ec9d34595edefdfd09",
+  "gender": "male",
+  "age": "middle_aged",
+  "accent": "modern standard",
+  "language": "ar",
+  "locale": "ar-SA",
+  "descriptive": "professional",
+  "use_case": "narrative_story",
+  "category": "high_quality",
+  "description": "Hijazi Voice – Fus-ha – Multilang is a professionally cloned voice built on high-quality recordings in Modern Standard Arabic (Fus-ha), designed to deliver clear, expressive, and natural speech. This voice is also compatible with ElevenLabs' multilingual model, allowing it to speak fluently in English and other supported languages while maintaining a smooth and consistent tone. Ideal for narration, educational content, voiceovers, and multilingual media projects.",
+  "cloned_by_count": 89842,
+  "usage_character_count_1y": 218519356,
+  "free_users_allowed": true,
+  "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiNVBzdlRZOGFrdFBTdDl0aXJKUlNNM25WTDNKMyIsImZpbGVuYW1lIjoiUWpmQ2VnVkpJa0kyeG1TZm1mQzgubXAzIiwidGltZXN0YW1wIjoxNzk3NTQ0ODAwMDAwMDAwfQ%3D%3D",
+  "verified_languages": [
+   {
+    "language": "ar",
+    "model_id": "eleven_turbo_v2_5",
+    "accent": "modern standard",
+    "locale": "ar-SA",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiNVBzdlRZOGFrdFBTdDl0aXJKUlNNM25WTDNKMyIsImZpbGVuYW1lIjoiUWpmQ2VnVkpJa0kyeG1TZm1mQzgubXAzIiwidGltZXN0YW1wIjoxNzk3NTQ0ODAwMDAwMDAwfQ%3D%3D"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v2_5_flash",
+    "accent": "modern standard",
+    "locale": "ar-SA",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiNVBzdlRZOGFrdFBTdDl0aXJKUlNNM25WTDNKMyIsImZpbGVuYW1lIjoiUWpmQ2VnVkpJa0kyeG1TZm1mQzgubXAzIiwidGltZXN0YW1wIjoxNzk3NTQ0ODAwMDAwMDAwfQ%3D%3D"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_flash_v2_5",
+    "accent": "modern standard",
+    "locale": "ar-SA",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiNVBzdlRZOGFrdFBTdDl0aXJKUlNNM25WTDNKMyIsImZpbGVuYW1lIjoiUWpmQ2VnVkpJa0kyeG1TZm1mQzgubXAzIiwidGltZXN0YW1wIjoxNzk3NTQ0ODAwMDAwMDAwfQ%3D%3D"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_multilingual_v2",
+    "accent": "modern standard",
+    "locale": "ar-SA",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiNVBzdlRZOGFrdFBTdDl0aXJKUlNNM25WTDNKMyIsImZpbGVuYW1lIjoiUWpmQ2VnVkpJa0kyeG1TZm1mQzgubXAzIiwidGltZXN0YW1wIjoxNzk3NTQ0ODAwMDAwMDAwfQ%3D%3D"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_multilingual_sts_v2",
+    "accent": "modern standard",
+    "locale": "ar-SA",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiNVBzdlRZOGFrdFBTdDl0aXJKUlNNM25WTDNKMyIsImZpbGVuYW1lIjoiUWpmQ2VnVkpJa0kyeG1TZm1mQzgubXAzIiwidGltZXN0YW1wIjoxNzk3NTQ0ODAwMDAwMDAwfQ%3D%3D"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4",
+    "accent": "modern standard",
+    "locale": "ar-SA",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiNVBzdlRZOGFrdFBTdDl0aXJKUlNNM25WTDNKMyIsImZpbGVuYW1lIjoiUWpmQ2VnVkpJa0kyeG1TZm1mQzgubXAzIiwidGltZXN0YW1wIjoxNzk3NTQ0ODAwMDAwMDAwfQ%3D%3D"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_eval",
+    "accent": "modern standard",
+    "locale": "ar-SA",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiNVBzdlRZOGFrdFBTdDl0aXJKUlNNM25WTDNKMyIsImZpbGVuYW1lIjoiUWpmQ2VnVkpJa0kyeG1TZm1mQzgubXAzIiwidGltZXN0YW1wIjoxNzk3NTQ0ODAwMDAwMDAwfQ%3D%3D"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_exp",
+    "accent": "modern standard",
+    "locale": "ar-SA",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiNVBzdlRZOGFrdFBTdDl0aXJKUlNNM25WTDNKMyIsImZpbGVuYW1lIjoiUWpmQ2VnVkpJa0kyeG1TZm1mQzgubXAzIiwidGltZXN0YW1wIjoxNzk3NTQ0ODAwMDAwMDAwfQ%3D%3D"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_hq",
+    "accent": "modern standard",
+    "locale": "ar-SA",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiNVBzdlRZOGFrdFBTdDl0aXJKUlNNM25WTDNKMyIsImZpbGVuYW1lIjoiUWpmQ2VnVkpJa0kyeG1TZm1mQzgubXAzIiwidGltZXN0YW1wIjoxNzk3NTQ0ODAwMDAwMDAwfQ%3D%3D"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_post_trained",
+    "accent": "modern standard",
+    "locale": "ar-SA",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiNVBzdlRZOGFrdFBTdDl0aXJKUlNNM25WTDNKMyIsImZpbGVuYW1lIjoiUWpmQ2VnVkpJa0kyeG1TZm1mQzgubXAzIiwidGltZXN0YW1wIjoxNzk3NTQ0ODAwMDAwMDAwfQ%3D%3D"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_turbo",
+    "accent": "modern standard",
+    "locale": "ar-SA",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiNVBzdlRZOGFrdFBTdDl0aXJKUlNNM25WTDNKMyIsImZpbGVuYW1lIjoiUWpmQ2VnVkpJa0kyeG1TZm1mQzgubXAzIiwidGltZXN0YW1wIjoxNzk3NTQ0ODAwMDAwMDAwfQ%3D%3D"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_turbo_exp",
+    "accent": "modern standard",
+    "locale": "ar-SA",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiNVBzdlRZOGFrdFBTdDl0aXJKUlNNM25WTDNKMyIsImZpbGVuYW1lIjoiUWpmQ2VnVkpJa0kyeG1TZm1mQzgubXAzIiwidGltZXN0YW1wIjoxNzk3NTQ0ODAwMDAwMDAwfQ%3D%3D"
+   },
+   {
+    "language": "no",
+    "model_id": "eleven_multilingual_v2",
+    "accent": "other",
+    "locale": null,
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Im5vIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
+   },
+   {
+    "language": "no",
+    "model_id": "eleven_turbo_v2_5",
+    "accent": "no-standard",
+    "locale": null,
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Im5vIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
+   },
+   {
+    "language": "hi",
+    "model_id": "eleven_multilingual_v2",
+    "accent": "hi-standard",
+    "locale": null,
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImhpIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
+   },
+   {
+    "language": "hi",
+    "model_id": "eleven_turbo_v2_5",
+    "accent": "hi-standard",
+    "locale": null,
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImhpIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
+   },
+   {
+    "language": "vi",
+    "model_id": "eleven_turbo_v2_5",
+    "accent": "vi-northern",
+    "locale": null,
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InZpIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
+   },
+   {
+    "language": "da",
+    "model_id": "eleven_turbo_v2_5",
+    "accent": "da-zealandic",
+    "locale": null,
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImRhIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
+   },
+   {
+    "language": "pl",
+    "model_id": "eleven_turbo_v2_5",
+    "accent": "pl-standard",
+    "locale": "pl-PL",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InBsIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
+   },
+   {
+    "language": "ro",
+    "model_id": "eleven_turbo_v2_5",
+    "accent": "ro-standard",
+    "locale": "ro-RO",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InJvIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
+   },
+   {
+    "language": "ms",
+    "model_id": "eleven_multilingual_v2",
+    "accent": "ms-standard",
+    "locale": null,
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Im1zIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
+   },
+   {
+    "language": "ms",
+    "model_id": "eleven_turbo_v2_5",
+    "accent": "ms-standard",
+    "locale": null,
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Im1zIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
+   },
+   {
+    "language": "tr",
+    "model_id": "eleven_multilingual_v2",
+    "accent": "tr-standard",
+    "locale": "tr-TR",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InRyIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
+   },
+   {
+    "language": "tr",
+    "model_id": "eleven_turbo_v2_5",
+    "accent": "tr-standard",
+    "locale": "tr-TR",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InRyIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_multilingual_v2",
+    "accent": "ar-gulf",
+    "locale": null,
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImFyIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
+   },
+   {
+    "language": "ko",
+    "model_id": "eleven_multilingual_v2",
+    "accent": "ko-standard",
+    "locale": "ko-KR",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImtvIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
+   },
+   {
+    "language": "ko",
+    "model_id": "eleven_turbo_v2_5",
+    "accent": "ko-standard",
+    "locale": "ko-KR",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImtvIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
+   },
+   {
+    "language": "es",
+    "model_id": "eleven_multilingual_v2",
+    "accent": "es-mexican",
+    "locale": "es-ES",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImVzIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
+   },
+   {
+    "language": "es",
+    "model_id": "eleven_turbo_v2_5",
+    "accent": "es-mexican",
+    "locale": "es-ES",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImVzIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
+   },
+   {
+    "language": "nl",
+    "model_id": "eleven_multilingual_v2",
+    "accent": "nl-flemish",
+    "locale": "nl-NL",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Im5sIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
+   },
+   {
+    "language": "nl",
+    "model_id": "eleven_turbo_v2_5",
+    "accent": "nl-flemish",
+    "locale": "nl-NL",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6Im5sIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
+   },
+   {
+    "language": "de",
+    "model_id": "eleven_multilingual_v2",
+    "accent": "de-standard",
+    "locale": "de-DE",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/fkqevZRU7Xj52dY1CTkq/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImRlIiwibW9kZWxfaWQiOiJlbGV2ZW5fbXVsdGlsaW5ndWFsX3YyIn0%3D"
+   }
+  ]
+ },
+ {
   "name": "Ilyass - Calm, Clear and Smooth",
   "voice_id": "jpofSqItAIlT4TLP5CrK",
   "public_owner_id": "d1cc3a9534338b86294088316ab2ce0053a52eb0adb957c07e2c66c1f5496229",
@@ -24124,110 +24242,6 @@
     "accent": "other",
     "locale": "es-ES",
     "preview_url": "https://api.us.elevenlabs.io/v1/voices/jpofSqItAIlT4TLP5CrK/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImVzIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
-   }
-  ]
- },
- {
-  "name": "Sahl - Moderate and Clear",
-  "voice_id": "TfevL8tqOhb9PBTrfU9u",
-  "public_owner_id": "355db0f5e4ff5e365a1ccbb95661ce52c3626292e99013c729d9c07740b75093",
-  "gender": "male",
-  "age": "middle_aged",
-  "accent": "gulf",
-  "language": "ar",
-  "locale": "ar-SA",
-  "descriptive": "deep",
-  "use_case": "conversational",
-  "category": "professional",
-  "description": "Arabic adult male voice.",
-  "cloned_by_count": 8820,
-  "usage_character_count_1y": 16215316,
-  "free_users_allowed": true,
-  "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/BKhN0SB63Ic5Kal2ou2GXEd0yCU2/voices/TfevL8tqOhb9PBTrfU9u/1144cc52-394d-4c78-8594-b81ddecfbeef.mp3",
-  "verified_languages": [
-   {
-    "language": "ar",
-    "model_id": "eleven_turbo_v2_5",
-    "accent": "gulf",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/BKhN0SB63Ic5Kal2ou2GXEd0yCU2/voices/TfevL8tqOhb9PBTrfU9u/1144cc52-394d-4c78-8594-b81ddecfbeef.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_multilingual_v2",
-    "accent": "gulf",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/BKhN0SB63Ic5Kal2ou2GXEd0yCU2/voices/TfevL8tqOhb9PBTrfU9u/1144cc52-394d-4c78-8594-b81ddecfbeef.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_multilingual_sts_v2",
-    "accent": "gulf",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/BKhN0SB63Ic5Kal2ou2GXEd0yCU2/voices/TfevL8tqOhb9PBTrfU9u/1144cc52-394d-4c78-8594-b81ddecfbeef.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_flash_v2_5",
-    "accent": "gulf",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/BKhN0SB63Ic5Kal2ou2GXEd0yCU2/voices/TfevL8tqOhb9PBTrfU9u/1144cc52-394d-4c78-8594-b81ddecfbeef.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v2_5_flash",
-    "accent": "gulf",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/BKhN0SB63Ic5Kal2ou2GXEd0yCU2/voices/TfevL8tqOhb9PBTrfU9u/1144cc52-394d-4c78-8594-b81ddecfbeef.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4",
-    "accent": "gulf",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/BKhN0SB63Ic5Kal2ou2GXEd0yCU2/voices/TfevL8tqOhb9PBTrfU9u/1144cc52-394d-4c78-8594-b81ddecfbeef.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_eval",
-    "accent": "gulf",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/BKhN0SB63Ic5Kal2ou2GXEd0yCU2/voices/TfevL8tqOhb9PBTrfU9u/1144cc52-394d-4c78-8594-b81ddecfbeef.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_exp",
-    "accent": "gulf",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/BKhN0SB63Ic5Kal2ou2GXEd0yCU2/voices/TfevL8tqOhb9PBTrfU9u/1144cc52-394d-4c78-8594-b81ddecfbeef.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_hq",
-    "accent": "gulf",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/BKhN0SB63Ic5Kal2ou2GXEd0yCU2/voices/TfevL8tqOhb9PBTrfU9u/1144cc52-394d-4c78-8594-b81ddecfbeef.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_post_trained",
-    "accent": "gulf",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/BKhN0SB63Ic5Kal2ou2GXEd0yCU2/voices/TfevL8tqOhb9PBTrfU9u/1144cc52-394d-4c78-8594-b81ddecfbeef.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_turbo",
-    "accent": "gulf",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/BKhN0SB63Ic5Kal2ou2GXEd0yCU2/voices/TfevL8tqOhb9PBTrfU9u/1144cc52-394d-4c78-8594-b81ddecfbeef.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_turbo_exp",
-    "accent": "gulf",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/BKhN0SB63Ic5Kal2ou2GXEd0yCU2/voices/TfevL8tqOhb9PBTrfU9u/1144cc52-394d-4c78-8594-b81ddecfbeef.mp3"
    }
   ]
  },
@@ -29731,8 +29745,8 @@
   "use_case": "narrative_story",
   "category": "professional",
   "description": "A professional male Arabic voice characterized by a calm, resonant, and steady tone. It features clear articulation and a balanced delivery, making it ideal for long-form narration, audiobooks, and professional voiceovers that require a touch of confidence and natural authority.",
-  "cloned_by_count": 40645,
-  "usage_character_count_1y": 91972977,
+  "cloned_by_count": 40700,
+  "usage_character_count_1y": 92113897,
   "free_users_allowed": true,
   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/434d9ad92d01425ebc6be92db4f77acf/voices/MI88rOZjXbH22N8KHXUo/tEDpNK5XPRbg9GycYuhT.mp3",
   "verified_languages": [
@@ -43170,8 +43184,8 @@
   "use_case": "narrative_story",
   "category": "professional",
   "description": "Egyptian Arabic male narrator with a clear, confident delivery and measured suspense. For documentaries, storytelling, news explainers, podcasts, and short-form voiceovers.",
-  "cloned_by_count": 4322,
-  "usage_character_count_1y": 6573472,
+  "cloned_by_count": 4364,
+  "usage_character_count_1y": 6659815,
   "free_users_allowed": true,
   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/9e5a9fff088c42f382c52cbc2b60955e/voices/OviI1qA8L4yZFsgWYXfC/7uLpLuzqt0Jo6xFoFwfI.mp3",
   "verified_languages": [
@@ -47118,8 +47132,8 @@
   "use_case": "narrative_story",
   "category": "professional",
   "description": "A warm, natural, and expressive Saudi female voice . Fluent in Modern Standard Arabic and conversational Saudi Arabic, with smooth emotional transitions. Ideal for storytelling, audiobooks, podcasts, educational content, social media videos, and engaging advertisements.",
-  "cloned_by_count": 805,
-  "usage_character_count_1y": 1521684,
+  "cloned_by_count": 810,
+  "usage_character_count_1y": 1530901,
   "free_users_allowed": false,
   "preview_url": "https://api.us.elevenlabs.io/v1/voices/4vnBc21AifKbktKYIRdd/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1ODM5OWMxZTdiZDQ0NGJkYTUyZTY3Y2QwMmJmYWE0OCIsImZpbGVuYW1lIjoiQm1qdklIZ0FZSGhERW93S3JrSVYubXAzIiwidGltZXN0YW1wIjoxNzk3NTQ0ODAwMDAwMDAwfQ%3D%3D",
   "verified_languages": [
@@ -50831,8 +50845,8 @@
   "use_case": "narrative_story",
   "category": "professional",
   "description": "A deep, warm, and authoritative male voice in crystal-clear Modern Standard Arabic (Fusha). Studio-treated for cinematic documentaries, psychological book summaries, long-form audiobooks, and executive institutional narration. Calm pacing with natural dramatic gravitas.",
-  "cloned_by_count": 4598,
-  "usage_character_count_1y": 9221151,
+  "cloned_by_count": 4610,
+  "usage_character_count_1y": 9249329,
   "free_users_allowed": true,
   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/bce8bba78e3148199d6fa567e9b1933e/voices/6cFz1T5FQxQS8Xk88qQi/b0a8e597-4100-4ce5-a7da-f4dc1fdb8d43.mp3",
   "verified_languages": [
@@ -54905,8 +54919,8 @@
   "use_case": "narrative_story",
   "category": "professional",
   "description": "Calm, illustrative, and persuasive.",
-  "cloned_by_count": 893,
-  "usage_character_count_1y": 620637,
+  "cloned_by_count": 895,
+  "usage_character_count_1y": 623015,
   "free_users_allowed": true,
   "preview_url": "https://api.us.elevenlabs.io/v1/voices/Xcfa7wGV8wlde4WeQpXJ/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJhMjRiZjIyOWIyMjc0ZmUxOTMwZDgyZTMxZjVlZTRhNCIsImZpbGVuYW1lIjoiMDEzYWQxZTEtOGRmNC00MzM2LWE2NTQtZmRkZjc2MTJiOTYwLm1wMyIsInRpbWVzdGFtcCI6MTc5NzU0NDgwMDAwMDAwMH0%3D",
   "verified_languages": [
@@ -55830,8 +55844,8 @@
   "use_case": "narrative_story",
   "category": "professional",
   "description": "A natural Saudi Arabic male voice with a warm, deep, and confident tone. Clear pronunciation, smooth delivery, and a friendly, authentic personality. Sounds relaxed and conversational, with a youthful Saudi accent. Ideal for Arabic storytelling, social media videos, narration, and everyday conversations.",
-  "cloned_by_count": 1343,
-  "usage_character_count_1y": 1104913,
+  "cloned_by_count": 1346,
+  "usage_character_count_1y": 1106973,
   "free_users_allowed": true,
   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/094ad1ce03c24a85942f119438e5c9ca/voices/2ihxUjDCpcIKZE1cz08X/46bfdf67-12e7-4ede-a3d9-f0686bc8d04c.mp3",
   "verified_languages": [
@@ -58051,8 +58065,8 @@
   "use_case": "informative_educational",
   "category": "professional",
   "description": "A young male voice with a warm, composed tone and clear, clean pronunciation. Well suited to storytelling, audiobooks, short videos, and cultural content. The voice has Live Moderation enabled, so it cannot be used for inappropriate content, which helps protect your content.",
-  "cloned_by_count": 193,
-  "usage_character_count_1y": 438476,
+  "cloned_by_count": 203,
+  "usage_character_count_1y": 449135,
   "free_users_allowed": false,
   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/d23200d91f484ec7a8f034aa8c50d378/voices/WQzrNwMBi8NchkQxgO8F/i7slzYhauD3B6MvjHJy7.mp3",
   "verified_languages": [
@@ -59689,8 +59703,8 @@
   "use_case": "informative_educational",
   "category": "professional",
   "description": "An Egyptian masculine Arabic voice, in the voice of Abu Hassan al-Azhari, suitable for reading classical Arabic texts, scientific and advocacy materials, and personal recordings. He is characterized by a calm and clear character, taking care of the integrity of pronunciation and observance of punctuation marks.",
-  "cloned_by_count": 1521,
-  "usage_character_count_1y": 2418769,
+  "cloned_by_count": 1525,
+  "usage_character_count_1y": 2423597,
   "free_users_allowed": true,
   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/aaf4531ef5b445b580a1fb4e167cfc29/voices/SHXfKgpWwouxyIJc3chp/m9ovlJezmy29nnfBq18G.mp3",
   "verified_languages": [
@@ -69797,8 +69811,8 @@
   "use_case": "informative_educational",
   "category": "professional",
   "description": "A clear, warm and natural voice that makes learning easy to follow. Made for education, e-learning, explainers, tutorials, training, documentaries, narration and audiobooks.",
-  "cloned_by_count": 592,
-  "usage_character_count_1y": 1420092,
+  "cloned_by_count": 643,
+  "usage_character_count_1y": 1559913,
   "free_users_allowed": true,
   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/4b6735ad7dc64a43a5963456f636dafd/voices/XwcbH4o4p2npvyrDrLFX/lArMwKj4f1jVLwa6kyYo.mp3",
   "verified_languages": [
@@ -78052,8 +78066,8 @@
   "use_case": "informative_educational",
   "category": "professional",
   "description": "Calm, narrative, and explanative.\n",
-  "cloned_by_count": 339,
-  "usage_character_count_1y": 500841,
+  "cloned_by_count": 346,
+  "usage_character_count_1y": 513944,
   "free_users_allowed": true,
   "preview_url": "https://api.us.elevenlabs.io/v1/voices/QK7soY8LmTGxlOaDfkK1/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI3Yzc1OTIxNDg2Nzg0YzMxYjhiMjRiZTU2MTc5ZDdhNCIsImZpbGVuYW1lIjoiNTlhNTA3YmYtY2U2MS00MmM4LWIwNjEtYTAxOWY1NTlmMGIzLm1wMyIsInRpbWVzdGFtcCI6MTc5NzU0NDgwMDAwMDAwMH0%3D",
   "verified_languages": [
@@ -78966,8 +78980,8 @@
   "use_case": "informative_educational",
   "category": "professional",
   "description": "A warm, mid-range male voice with a rich, slightly husky texture and natural, expressive intonation. Phu Quy explains like a trusted teacher: clear, patient and curious, turning facts about the heart, sleep or nutrition into something you want to hear. His steady pace keeps complex ideas easy to follow. Ideal for educational videos, health explainers, science content, e-learning and knowledge podcasts.",
-  "cloned_by_count": 494,
-  "usage_character_count_1y": 938821,
+  "cloned_by_count": 496,
+  "usage_character_count_1y": 947964,
   "free_users_allowed": true,
   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/cabd010730f24cd08ad5228822cbee73/voices/3sR8OYq4mdzOexywFVRU/dvzTYJShL1MakNLQNKZj.mp3",
   "verified_languages": [
@@ -86271,8 +86285,8 @@
   "use_case": "social_media",
   "category": "professional",
   "description": "A young adult Egyptian male voice with a warm, confident, and engaging tone. Natural Egyptian Arabic accent with clear articulation, expressive delivery, and conversational energy. Versatile and adaptable, capable of shifting between casual storytelling, energetic commercials, cinematic narration, and professional voiceovers. Authentic, charismatic, and emotionally expressive, with a natural human rhythm that never feels robotic or overly rehearsed.",
-  "cloned_by_count": 1354,
-  "usage_character_count_1y": 1364584,
+  "cloned_by_count": 1362,
+  "usage_character_count_1y": 1412699,
   "free_users_allowed": true,
   "preview_url": "https://api.us.elevenlabs.io/v1/voices/YVWzUKUr8v6AdgOcPJYr/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJkMjA4Y2ZhZTk1OTE0YjJhOGNiOTFhNmU5NzgwNTA2NyIsImZpbGVuYW1lIjoiY0t0cG9xNm0yM081UUhrWWMxU1cubXAzIiwidGltZXN0YW1wIjoxNzk3NTQ0ODAwMDAwMDAwfQ%3D%3D",
   "verified_languages": [
@@ -86498,124 +86512,6 @@
     "accent": "modern standard",
     "locale": "ar-SA",
     "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/68028849570c4fd583ff431789f2c60b/voices/LbSeXLm7ujlcCohjHDWI/lFZJ8soSfYXiZ40onrf3.mp3"
-   }
-  ]
- },
- {
-  "name": "Mohammad - Casual",
-  "voice_id": "5hTA1B9Kr9v4X9BG549j",
-  "public_owner_id": "41d0580880b1900164e75604c373bd6da8f67ee08566915a5440196a8c453345",
-  "gender": "male",
-  "age": "middle-aged",
-  "accent": "egyptian",
-  "language": "ar",
-  "locale": "ar-EG",
-  "descriptive": "casual",
-  "use_case": "conversational",
-  "category": "professional",
-  "description": "An Egyptian voice.\n",
-  "cloned_by_count": 226,
-  "usage_character_count_1y": 126302,
-  "free_users_allowed": true,
-  "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/d0e9c1fa968c41739298a49c6cc14620/voices/5hTA1B9Kr9v4X9BG549j/a4309fd7-1a3d-45f6-bb4a-c1cc75557daf.mp3",
-  "verified_languages": [
-   {
-    "language": "ar",
-    "model_id": "eleven_v4",
-    "accent": "egyptian",
-    "locale": "ar-EG",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/d0e9c1fa968c41739298a49c6cc14620/voices/5hTA1B9Kr9v4X9BG549j/a4309fd7-1a3d-45f6-bb4a-c1cc75557daf.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_eval",
-    "accent": "egyptian",
-    "locale": "ar-EG",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/d0e9c1fa968c41739298a49c6cc14620/voices/5hTA1B9Kr9v4X9BG549j/a4309fd7-1a3d-45f6-bb4a-c1cc75557daf.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_exp",
-    "accent": "egyptian",
-    "locale": "ar-EG",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/d0e9c1fa968c41739298a49c6cc14620/voices/5hTA1B9Kr9v4X9BG549j/a4309fd7-1a3d-45f6-bb4a-c1cc75557daf.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_hq",
-    "accent": "egyptian",
-    "locale": "ar-EG",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/d0e9c1fa968c41739298a49c6cc14620/voices/5hTA1B9Kr9v4X9BG549j/a4309fd7-1a3d-45f6-bb4a-c1cc75557daf.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_post_trained",
-    "accent": "egyptian",
-    "locale": "ar-EG",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/d0e9c1fa968c41739298a49c6cc14620/voices/5hTA1B9Kr9v4X9BG549j/a4309fd7-1a3d-45f6-bb4a-c1cc75557daf.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_turbo",
-    "accent": "egyptian",
-    "locale": "ar-EG",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/d0e9c1fa968c41739298a49c6cc14620/voices/5hTA1B9Kr9v4X9BG549j/a4309fd7-1a3d-45f6-bb4a-c1cc75557daf.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_turbo_exp",
-    "accent": "egyptian",
-    "locale": "ar-EG",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/d0e9c1fa968c41739298a49c6cc14620/voices/5hTA1B9Kr9v4X9BG549j/a4309fd7-1a3d-45f6-bb4a-c1cc75557daf.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_multilingual_v2",
-    "accent": "egyptian",
-    "locale": "ar-EG",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/d0e9c1fa968c41739298a49c6cc14620/voices/5hTA1B9Kr9v4X9BG549j/a4309fd7-1a3d-45f6-bb4a-c1cc75557daf.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_multilingual_v2_exp",
-    "accent": "egyptian",
-    "locale": "ar-EG",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/d0e9c1fa968c41739298a49c6cc14620/voices/5hTA1B9Kr9v4X9BG549j/a4309fd7-1a3d-45f6-bb4a-c1cc75557daf.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_turbo_v2_5",
-    "accent": "egyptian",
-    "locale": "ar-EG",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/d0e9c1fa968c41739298a49c6cc14620/voices/5hTA1B9Kr9v4X9BG549j/a4309fd7-1a3d-45f6-bb4a-c1cc75557daf.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_flash_v2_5",
-    "accent": "egyptian",
-    "locale": "ar-EG",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/d0e9c1fa968c41739298a49c6cc14620/voices/5hTA1B9Kr9v4X9BG549j/a4309fd7-1a3d-45f6-bb4a-c1cc75557daf.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_flash_v2_5_exp",
-    "accent": "egyptian",
-    "locale": "ar-EG",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/d0e9c1fa968c41739298a49c6cc14620/voices/5hTA1B9Kr9v4X9BG549j/a4309fd7-1a3d-45f6-bb4a-c1cc75557daf.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_turbo_v2_5_exp",
-    "accent": "egyptian",
-    "locale": "ar-EG",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/d0e9c1fa968c41739298a49c6cc14620/voices/5hTA1B9Kr9v4X9BG549j/a4309fd7-1a3d-45f6-bb4a-c1cc75557daf.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v2_5_flash",
-    "accent": "egyptian",
-    "locale": "ar-EG",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/d0e9c1fa968c41739298a49c6cc14620/voices/5hTA1B9Kr9v4X9BG549j/a4309fd7-1a3d-45f6-bb4a-c1cc75557daf.mp3"
    }
   ]
  },
