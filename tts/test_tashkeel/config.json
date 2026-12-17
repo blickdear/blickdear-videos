@@ -1,0 +1,15 @@
+{
+ "voices": {
+  "hijazi": "fkqevZRU7Xj52dY1CTkq"
+ },
+ "models": [
+  "eleven_v4"
+ ],
+ "language_code": "ar",
+ "voice_settings": {
+  "stability": 0.4,
+  "similarity_boost": 0.8,
+  "style": 0.3,
+  "use_speaker_boost": true
+ }
+}

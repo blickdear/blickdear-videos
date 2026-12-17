@@ -21,6 +21,10 @@ try:
     json.dump([{"model_id": x["model_id"], "name": x.get("name"), "languages": [l.get("language_id") for l in x.get("languages", [])][:80]} for x in m],
               open("tts/models.json", "w"), ensure_ascii=False, indent=1)
 except Exception as e: print("models list failed:", e)
+try:
+    sub = json.loads(api("/v1/user/subscription"))
+    json.dump({k: sub.get(k) for k in ("tier", "character_count", "character_limit", "next_character_count_reset_unix")}, open("tts/usage.json", "w"), indent=1)
+except Exception as e: print("usage failed:", e, getattr(e, "read", lambda: b"")()[:200])
 # Arabic voices from the shared Voice Library (native speakers) so Claude can compare more natural voices
 try:
     allv = []
