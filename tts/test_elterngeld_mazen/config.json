@@ -1,0 +1,19 @@
+{
+ "voices": {},
+ "shared": {
+  "mazen": [
+   "bd9e6abcee49d1f5d2719dc198adf98eb02d17cf1192574a670143c0bfb4997a",
+   "rPNcQ53R703tTmtue1AT"
+  ]
+ },
+ "models": [
+  "eleven_v4"
+ ],
+ "language_code": "ar",
+ "voice_settings": {
+  "stability": 0.4,
+  "similarity_boost": 0.8,
+  "style": 0.3,
+  "use_speaker_boost": true
+ }
+}
