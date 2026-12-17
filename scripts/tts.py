@@ -21,6 +21,26 @@ try:
     json.dump([{"model_id": x["model_id"], "name": x.get("name"), "languages": [l.get("language_id") for l in x.get("languages", [])][:80]} for x in m],
               open("tts/models.json", "w"), ensure_ascii=False, indent=1)
 except Exception as e: print("models list failed:", e)
+# Arabic voices from the shared Voice Library (native speakers) so Claude can compare more natural voices
+try:
+    allv = []
+    for q in ("language=ar&sort=trending", "language=ar&sort=cloned_by_count", "language=ar&use_cases=narrative_story", "language=ar&use_cases=informative_educational", "language=ar&category=professional"):
+        r = json.loads(api(f"/v1/shared-voices?page_size=100&{q}"))
+        for x in r.get("voices", []):
+            if x["voice_id"] not in {a["voice_id"] for a in allv}:
+                allv.append({k: x.get(k) for k in ("name", "voice_id", "public_owner_id", "gender", "age", "accent", "language", "locale", "descriptive", "use_case", "category", "description", "cloned_by_count", "usage_character_count_1y", "free_users_allowed", "preview_url", "verified_languages")})
+    json.dump(allv, open("tts/shared_voices_ar.json", "w"), ensure_ascii=False, indent=1); print("shared ar voices:", len(allv))
+except Exception as e: print("shared voices failed:", e, getattr(e, "read", lambda: b"")()[:300])
+def ensure_shared(cfg):
+    """config "shared": {name: [public_owner_id, voice_id]} -> add to My Voices once, use the new voice id"""
+    if not cfg.get("shared"): return
+    mine = {x["name"]: x["voice_id"] for x in json.loads(api("/v1/voices"))["voices"]}
+    for name, (owner, vid) in cfg["shared"].items():
+        nm = "bd_" + name
+        if nm not in mine:
+            try: mine[nm] = json.loads(api(f"/v1/voices/add/{owner}/{vid}", {"new_name": nm}))["voice_id"]; print("added", nm)
+            except Exception as e: print("add failed", nm, e, getattr(e, "read", lambda: b"")()[:300]); continue
+        cfg.setdefault("voices", {})[name] = mine[nm]
 default = {"voices": {"george": "JBFqnCBsd6RMkjVDRZzb"}, "models": ["eleven_multilingual_v2"]}
 def tts(vid, model, text, lang, settings, prev=None, nxt=None):
     body = {"text": text, "model_id": model, "voice_settings": settings}
@@ -43,6 +63,7 @@ default = {"voices": {"george": "JBFqnCBsd6RMkjVDRZzb"}, "models": ["eleven_mult
 for job in sorted(glob.glob("tts/*/")):
     cfgp = os.path.join(job, "config.json")
     cfg = json.load(open(cfgp)) if os.path.exists(cfgp) else default
+    ensure_shared(cfg)
     settings = cfg.get("voice_settings", {"stability": 0.45, "similarity_boost": 0.8, "style": 0.3, "use_speaker_boost": True})
     for txt in sorted(glob.glob(os.path.join(job, "*.txt"))):
         text = open(txt, encoding="utf-8").read().strip()
