@@ -39,7 +39,9 @@ def ensure_shared(cfg):
         nm = "bd_" + name
         if nm not in mine:
             try: mine[nm] = json.loads(api(f"/v1/voices/add/{owner}/{vid}", {"new_name": nm}))["voice_id"]; print("added", nm)
-            except Exception as e: print("add failed", nm, e, getattr(e, "read", lambda: b"")()[:300]); continue
+            except Exception as e:
+                print("add failed, trying the library voice id directly", nm, e)
+                cfg.setdefault("voices", {})[name] = vid; continue
         cfg.setdefault("voices", {})[name] = mine[nm]
 default = {"voices": {"george": "JBFqnCBsd6RMkjVDRZzb"}, "models": ["eleven_multilingual_v2"]}
 def tts(vid, model, text, lang, settings, prev=None, nxt=None):
