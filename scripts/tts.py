@@ -108,4 +108,25 @@ for job in sorted(glob.glob("tts/*/")):
                     msg = getattr(e, "read", lambda: b"")().decode(errors="ignore")
                     print("FAIL", out, e, msg[:300])
 
+# --- pronunciation check: transcribe each generated clip back with ElevenLabs Speech-to-Text (config "stt_check": true)
+def stt(path):
+    import uuid
+    b = "----bd" + uuid.uuid4().hex
+    data = open(path, "rb").read()
+    body = (f"--{b}\r\nContent-Disposition: form-data; name=\"model_id\"\r\n\r\nscribe_v1\r\n"
+            f"--{b}\r\nContent-Disposition: form-data; name=\"file\"; filename=\"a.mp3\"\r\nContent-Type: audio/mpeg\r\n\r\n").encode() + data + f"\r\n--{b}--\r\n".encode()
+    req = urllib.request.Request("https://api.elevenlabs.io/v1/speech-to-text", data=body,
+                                 headers={"xi-api-key": KEY, "Content-Type": f"multipart/form-data; boundary={b}"})
+    with urllib.request.urlopen(req, timeout=180) as r: return json.loads(r.read())
+for job in sorted(glob.glob("tts/*/")):
+    cfgp = os.path.join(job, "config.json")
+    if not os.path.exists(cfgp) or not json.load(open(cfgp)).get("stt_check"): continue
+    for mp3 in sorted(glob.glob(os.path.join(job, "*.mp3"))):
+        outp = mp3[:-4] + ".stt.txt"
+        if os.path.exists(outp): continue
+        try:
+            r = stt(mp3); open(outp, "w", encoding="utf-8").write(r.get("text", "")); print("stt ok", outp)
+        except Exception as e:
+            print("STT FAIL", mp3, e, getattr(e, "read", lambda: b"")()[:300])
+
 tts_de.check()
