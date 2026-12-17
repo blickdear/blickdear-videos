@@ -18,7 +18,7 @@ def cut(x, s, e):
     h = int(.01 * SR); env = np.array([np.sqrt((x[i:i + h] ** 2).mean()) for i in range(0, len(x) - h, h)]); q = env.max() * .012
     a, b = int(s * 100), int(e * 100)
     lo = a
-    for i in range(a + 3, max(0, a - 30), -1):
+    for i in range(a + 3, max(0, a - 60), -1):
         if i < len(env) and (env[max(0, i - 6):i] < q).all(): lo = i; break
     else: lo = max(0, a - 3)
     hi = None
