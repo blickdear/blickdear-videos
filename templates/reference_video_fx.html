@@ -210,6 +210,7 @@ window.render=function(t){
    cur.style.transform=`translate(${P[0]-6}px,${P[1]-4}px) scale(${pc})`;
    B.forEach((b,j)=>{const on=lt>=C[j];b.style.transform=`scale(${press(C[j])})`;b.textContent=on?b.dataset.on:b.dataset.off;
      b.style.background=on?b.dataset.c1:b.dataset.c0;b.style.color=on?b.dataset.t1:'#fff';b.style.border='3px solid '+(on?b.dataset.c1:'rgba(255,255,255,.35)');});}
+  /* ai-note-end: AI note only in the final scene */ document.getElementById('ai').style.opacity=clamp((t-S[S.length-1][0])/0.4);
   const bars=document.querySelectorAll('#prog span');
   bars.forEach((s,k)=>{const [a,b]=S[k+1];s.style.width=(clamp((t-a)/(b-a))*100)+'%';});
 };
