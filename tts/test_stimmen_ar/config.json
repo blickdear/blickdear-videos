@@ -1,0 +1,45 @@
+{
+ "voices": {
+  "brian": "nPczCjzI2devNBz1zQrb"
+ },
+ "shared": {
+  "mazen": [
+   "bd9e6abcee49d1f5d2719dc198adf98eb02d17cf1192574a670143c0bfb4997a",
+   "rPNcQ53R703tTmtue1AT"
+  ],
+  "anas": [
+   "2ac7f9ea6c747c974065f31afe052580bd3aef08f621902b8d040e7559e934c6",
+   "R6nda3uM038xEEKi7GFl"
+  ],
+  "chaouki": [
+   "9e62cc6ba57045dcdffe0ca6a132e08a915bd9618cf612c5fb4dc8cd043504f1",
+   "G1HOkzin3NMwRHSq60UI"
+  ],
+  "hijazi": [
+   "71d379dc6b3dbdc0a13b69ef9654aefb896627f40dc7f6ec9d34595edefdfd09",
+   "fkqevZRU7Xj52dY1CTkq"
+  ],
+  "khaled": [
+   "937339be96d573aadb75f1cc37f1fe851f7392043ea61779a67e6a38527356b8",
+   "drMurExmkWVIH5nW8snR"
+  ],
+  "hamid": [
+   "d74ce40e46c888fdd931f12f3539c38326bb9a5f1c97716e3567e22101914ea6",
+   "A9ATTqUUQ6GHu0coCz8t"
+  ],
+  "habibah": [
+   "052faa86288225b8df135ea4ae44db9c5975fbf4a3160f1fbb60e071a6ea88d5",
+   "w4LX7bK479eHGM1k15Em"
+  ]
+ },
+ "models": [
+  "eleven_v4"
+ ],
+ "language_code": "ar",
+ "voice_settings": {
+  "stability": 0.4,
+  "similarity_boost": 0.8,
+  "style": 0.3,
+  "use_speaker_boost": true
+ }
+}
