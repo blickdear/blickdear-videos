@@ -269,5 +269,101 @@
    "language": "en"
   },
   "category": "premade"
+ },
+ {
+  "name": "Mazen Lawand - Deep & Professional",
+  "voice_id": "rPNcQ53R703tTmtue1AT",
+  "labels": {
+   "gender": "male",
+   "accent": "modern standard",
+   "use_case": "advertisement",
+   "age": "middle_aged",
+   "language": "ar",
+   "descriptive": "confident"
+  },
+  "category": "professional"
+ },
+ {
+  "name": "Anas - Calm, Attractive and Clear",
+  "voice_id": "R6nda3uM038xEEKi7GFl",
+  "labels": {
+   "age": "middle_aged",
+   "accent": "modern standard",
+   "use_case": "narrative_story",
+   "descriptive": "gentle",
+   "gender": "male",
+   "language": "ar",
+   "locale": "ar-SA"
+  },
+  "category": "professional"
+ },
+ {
+  "name": "Chaouki - Deep, Clear and Engaging",
+  "voice_id": "G1HOkzin3NMwRHSq60UI",
+  "labels": {
+   "gender": "male",
+   "use_case": "informative_educational",
+   "age": "middle_aged",
+   "language": "ar",
+   "accent": "modern standard",
+   "descriptive": "confident",
+   "locale": "ar-SA"
+  },
+  "category": "professional"
+ },
+ {
+  "name": "Hijazi - Professional, and Expressive",
+  "voice_id": "fkqevZRU7Xj52dY1CTkq",
+  "labels": {
+   "use_case": "narrative_story",
+   "gender": "male",
+   "language": "ar",
+   "descriptive": "professional",
+   "age": "middle_aged",
+   "accent": "modern standard",
+   "locale": "ar-SA"
+  },
+  "category": "professional"
+ },
+ {
+  "name": "Khaled Alnajjar - Strong and Expressive",
+  "voice_id": "drMurExmkWVIH5nW8snR",
+  "labels": {
+   "gender": "male",
+   "accent": "palestinian",
+   "use_case": "social_media",
+   "descriptive": "deep",
+   "language": "ar",
+   "age": "middle_aged"
+  },
+  "category": "professional"
+ },
+ {
+  "name": "Hamid - Friendly, Natural and Positive",
+  "voice_id": "A9ATTqUUQ6GHu0coCz8t",
+  "labels": {
+   "accent": "moroccan",
+   "language": "ar",
+   "age": "young",
+   "gender": "male",
+   "use_case": "entertainment_tv",
+   "descriptive": "pleasant",
+   "locale": "ar-MA"
+  },
+  "category": "professional"
+ },
+ {
+  "name": "Habibah - Expressive, Clear and Warm",
+  "voice_id": "w4LX7bK479eHGM1k15Em",
+  "labels": {
+   "descriptive": "pleasant",
+   "use_case": "informative_educational",
+   "language": "ar",
+   "age": "young",
+   "gender": "female",
+   "accent": "modern standard",
+   "locale": "ar-SA"
+  },
+  "category": "professional"
  }
 ]
