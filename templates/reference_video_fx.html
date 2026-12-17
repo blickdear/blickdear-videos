@@ -148,15 +148,16 @@ body{font-family:C,sans-serif;color:#fff;position:relative}
 </div></div>
 
 <!-- 6 CTA -->
-<div class="scene" id="s6" data-sfx='[[5.0,"click"],[6.1,"click"],[6.2,"ding"]]'><div class="center">
+<div class="scene" id="s6" data-sfx='[[13.3,"click"],[14.1,"click"],[16.0,"click"],[16.1,"ding"]]'><div class="center">
   <div class="sub" style="font-size:74px">النظام الجديد<br>أفضل أم أسوأ لعائلتك؟</div>
   <div class="cta" style="margin-top:10px">ستربح أم ستخسر؟<br>اكتب لنا في التعليقات 👇</div>
   <div class="fixed">تابعنا على جميع المنصات<br>لتعرف حقوقك وكل جديد<br>في ألمانيا… <span style="color:#ffcc00">بالعربي</span></div>
   <div class="handle">@blickdear</div>
   <div class="plat">TikTok • Instagram • Facebook • YouTube</div>
-  <div id="sf" style="display:flex;gap:26px;justify-content:center;margin-top:26px;opacity:0">
-    <div class="btn" id="bsave" style="font-size:44px;font-weight:900;padding:10px 38px;border-radius:50px;background:rgba(255,255,255,.12);border:3px solid rgba(255,255,255,.35)">🔖 احفظ</div>
-    <div class="btn" id="bfol" style="font-size:44px;font-weight:900;padding:10px 38px;border-radius:50px;background:#dd1c1c;border:3px solid #dd1c1c">＋ تابِعنا</div>
+  <div id="sf" data-clicks="13.3,14.1,16.0" style="display:flex;gap:18px;justify-content:center;margin-top:26px;opacity:0">
+    <div class="btn" style="font-size:40px;font-weight:900;padding:10px 30px;border-radius:50px;" data-off="🔖 احفظ" data-on="✓ محفوظ" data-c0="rgba(255,255,255,.12)" data-c1="#ffcc00" data-t1="#0b1020">🔖 احفظ</div>
+    <div class="btn" style="font-size:40px;font-weight:900;padding:10px 30px;border-radius:50px;" data-off="📤 انشُره" data-on="✓ تم النشر" data-c0="rgba(255,255,255,.12)" data-c1="#2f7cf6" data-t1="#fff">📤 انشُره</div>
+    <div class="btn" style="font-size:40px;font-weight:900;padding:10px 30px;border-radius:50px;" data-off="＋ تابِعنا" data-on="✓ تتابعنا" data-c0="#dd1c1c" data-c1="#1fa863" data-t1="#fff">＋ تابِعنا</div>
   </div>
 </div></div>
 
@@ -196,17 +197,19 @@ window.render=function(t){
     c.style.textShadow=(p>0&&p<1)?'0 0 24px rgba(255,204,0,.55)':'none';
     const st0=(c.closest('.r')?1.5+0.35*[...sc.querySelectorAll('.r')].indexOf(c.closest('.r')):0.7)+1.4;const pe=lt-st0;
     c.style.display='inline-block';c.style.transform=(pe>0&&pe<0.35)?`scale(${1+0.22*Math.sin(Math.PI*pe/0.35)})`:'none';});
-  {const a=S[S.length-1][0],lt=t-a,sf=document.getElementById('sf'),cur=document.getElementById('cur'),bs=document.getElementById('bsave'),bf=document.getElementById('bfol');
-   sf.style.opacity=clamp((lt-3.5)/0.3);
-   const rs=bs.getBoundingClientRect(),rf=bf.getBoundingClientRect();
-   const P0=[880,1750],P1=[rs.left+rs.width*0.55,rs.top+rs.height*0.55],P2=[rf.left+rf.width*0.55,rf.top+rf.height*0.55];
-   let P=P0;if(lt<4.8)P=[P0[0]+(P1[0]-P0[0])*ease((lt-4.0)/0.8),P0[1]+(P1[1]-P0[1])*ease((lt-4.0)/0.8)];else if(lt<5.3)P=P1;else{const k=ease((lt-5.3)/0.7);P=[P1[0]+(P2[0]-P1[0])*k,P1[1]+(P2[1]-P1[1])*k];}
-   cur.style.opacity=lt>4.0?Math.min(clamp((lt-4.0)/0.2),clamp((9.5-lt)/0.3)):0;
-   const press=(x)=>(lt>x&&lt<x+0.15)?0.88:1;
-   cur.style.transform=`translate(${P[0]-6}px,${P[1]-4}px) scale(${press(5.0)*press(6.1)})`;
-   bs.style.transform=`scale(${press(5.0)})`;bf.style.transform=`scale(${press(6.1)})`;
-   if(lt>=5.0){bs.textContent='✓ محفوظ';bs.style.background='#ffcc00';bs.style.color='#0b1020';bs.style.borderColor='#ffcc00';}else{bs.textContent='🔖 احفظ';bs.style.background='rgba(255,255,255,.12)';bs.style.color='#fff';bs.style.borderColor='rgba(255,255,255,.35)';}
-   if(lt>=6.1){bf.textContent='✓ تتابعنا';bf.style.background='#1fa863';bf.style.borderColor='#1fa863';}else{bf.textContent='＋ تابِعنا';bf.style.background='#dd1c1c';bf.style.borderColor='#dd1c1c';}}
+  {const a=S[S.length-1][0],lt=t-a,sf=document.getElementById('sf'),cur=document.getElementById('cur');
+   const C=sf.dataset.clicks.split(',').map(Number),B=[...sf.querySelectorAll('.btn')];
+   sf.style.opacity=clamp((lt-(C[0]-1.6))/0.3);
+   const pts=B.map(b=>{const r=b.getBoundingClientRect();return [r.left+r.width*0.55,r.top+r.height*0.55];});
+   let P=[880,1750],t0=C[0]-1.2;
+   if(lt<C[0]-0.1){const k=ease((lt-t0)/0.9);P=[P[0]+(pts[0][0]-P[0])*k,P[1]+(pts[0][1]-P[1])*k];}
+   else{P=pts[0];for(let j=1;j<C.length;j++){const s0=C[j-1]+0.15,s1=C[j]-0.1;if(lt>=s0){const k=ease((lt-s0)/Math.max(0.2,s1-s0));P=[pts[j-1][0]+(pts[j][0]-pts[j-1][0])*k,pts[j-1][1]+(pts[j][1]-pts[j-1][1])*k];}}}
+   const last=C[C.length-1];
+   cur.style.opacity=lt>t0?Math.min(clamp((lt-t0)/0.2),clamp((last+2.5-lt)/0.3)):0;
+   const press=(x)=>(lt>x&&lt<x+0.15)?0.88:1;let pc=1;C.forEach(x=>pc*=press(x));
+   cur.style.transform=`translate(${P[0]-6}px,${P[1]-4}px) scale(${pc})`;
+   B.forEach((b,j)=>{const on=lt>=C[j];b.style.transform=`scale(${press(C[j])})`;b.textContent=on?b.dataset.on:b.dataset.off;
+     b.style.background=on?b.dataset.c1:b.dataset.c0;b.style.color=on?b.dataset.t1:'#fff';b.style.border='3px solid '+(on?b.dataset.c1:'rgba(255,255,255,.35)');});}
   const bars=document.querySelectorAll('#prog span');
   bars.forEach((s,k)=>{const [a,b]=S[k+1];s.style.width=(clamp((t-a)/(b-a))*100)+'%';});
 };
