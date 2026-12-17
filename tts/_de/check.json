@@ -12,5 +12,33 @@
   "p_de": 0.014,
   "sentence_heard": "Das Thema heute heißt Jobcenter. Danach geht es weiter.",
   "sentence_lang": "de"
+ },
+ "digitaler_führerschein__brian.wav": {
+  "word_heard": "Italer Führerschein",
+  "word_lang": "de",
+  "p_de": 0.863,
+  "sentence_heard": "Das Thema heute heißt digitaler Führerschein. Danach geht es weiter.",
+  "sentence_lang": "de"
+ },
+ "personalausweis__brian.wav": {
+  "word_heard": "Personalausweis",
+  "word_lang": "de",
+  "p_de": 0.923,
+  "sentence_heard": "Das Thema heute heißt Personalausweis. Danach geht es weiter.",
+  "sentence_lang": "de"
+ },
+ "aufenthaltstitel__brian.wav": {
+  "word_heard": "Aufenthaltstitel",
+  "word_lang": "de",
+  "p_de": 0.955,
+  "sentence_heard": "Das Thema heute heißt Aufenthaltstitel. Danach geht es weiter.",
+  "sentence_lang": "de"
+ },
+ "i_kfz__brian.wav": {
+  "word_heard": "IKFZ",
+  "word_lang": "de",
+  "p_de": 0.403,
+  "sentence_heard": "Das Thema heute heißt IKFZ. Danach geht es weiter.",
+  "sentence_lang": "de"
  }
 }
