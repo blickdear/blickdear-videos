@@ -4,11 +4,11 @@
   "voice_id": "CwhRBWXzGAHq8TQ4Fs17",
   "labels": {
    "descriptive": "classy",
-   "gender": "male",
-   "use_case": "conversational",
-   "accent": "american",
    "age": "middle_aged",
-   "language": "en"
+   "accent": "american",
+   "use_case": "conversational",
+   "language": "en",
+   "gender": "male"
   },
   "category": "premade"
  },
@@ -17,11 +17,11 @@
   "voice_id": "EXAVITQu4vr4xnSDxMaL",
   "labels": {
    "descriptive": "professional",
-   "gender": "female",
-   "use_case": "entertainment_tv",
-   "accent": "american",
    "age": "young",
-   "language": "en"
+   "accent": "american",
+   "use_case": "entertainment_tv",
+   "language": "en",
+   "gender": "female"
   },
   "category": "premade"
  },
@@ -30,11 +30,11 @@
   "voice_id": "FGY2WhTYpPnrIDTdsKH5",
   "labels": {
    "descriptive": "sassy",
-   "gender": "female",
-   "use_case": "social_media",
-   "accent": "american",
    "age": "young",
-   "language": "en"
+   "accent": "american",
+   "use_case": "social_media",
+   "language": "en",
+   "gender": "female"
   },
   "category": "premade"
  },
@@ -43,11 +43,11 @@
   "voice_id": "IKne3meq5aSn9XLyUdCD",
   "labels": {
    "descriptive": "hyped",
-   "gender": "male",
-   "use_case": "conversational",
-   "accent": "australian",
    "age": "young",
-   "language": "en"
+   "accent": "australian",
+   "use_case": "conversational",
+   "language": "en",
+   "gender": "male"
   },
   "category": "premade"
  },
@@ -56,11 +56,11 @@
   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
   "labels": {
    "descriptive": "mature",
-   "gender": "male",
-   "use_case": "narrative_story",
-   "accent": "british",
    "age": "middle_aged",
-   "language": "en"
+   "accent": "british",
+   "use_case": "narrative_story",
+   "language": "en",
+   "gender": "male"
   },
   "category": "premade"
  },
@@ -68,11 +68,11 @@
   "name": "Callum - Husky Trickster",
   "voice_id": "N2lVS1w4EtoT3dr4eOWO",
   "labels": {
-   "gender": "male",
-   "use_case": "characters_animation",
-   "accent": "american",
+   "language": "en",
    "age": "middle_aged",
-   "language": "en"
+   "accent": "american",
+   "use_case": "characters_animation",
+   "gender": "male"
   },
   "category": "premade"
  },
@@ -81,11 +81,11 @@
   "voice_id": "SAz9YHcvj6GT2YYXdXww",
   "labels": {
    "descriptive": "calm",
-   "gender": "neutral",
-   "use_case": "conversational",
-   "accent": "american",
    "age": "middle_aged",
-   "language": "en"
+   "accent": "american",
+   "use_case": "conversational",
+   "language": "en",
+   "gender": "neutral"
   },
   "category": "premade"
  },
@@ -94,11 +94,11 @@
   "voice_id": "SOYHLrjzK2X1ezoPC6cr",
   "labels": {
    "descriptive": "rough",
-   "gender": "male",
-   "use_case": "characters_animation",
-   "accent": "american",
    "age": "young",
-   "language": "en"
+   "accent": "american",
+   "use_case": "characters_animation",
+   "language": "en",
+   "gender": "male"
   },
   "category": "premade"
  },
@@ -107,11 +107,11 @@
   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
   "labels": {
    "descriptive": "confident",
-   "gender": "male",
-   "use_case": "social_media",
-   "accent": "american",
    "age": "young",
-   "language": "en"
+   "accent": "american",
+   "use_case": "social_media",
+   "language": "en",
+   "gender": "male"
   },
   "category": "premade"
  },
@@ -120,11 +120,11 @@
   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
   "labels": {
    "descriptive": "professional",
-   "gender": "female",
-   "use_case": "informative_educational",
-   "accent": "british",
    "age": "middle_aged",
-   "language": "en"
+   "accent": "british",
+   "use_case": "informative_educational",
+   "language": "en",
+   "gender": "female"
   },
   "category": "premade"
  },
@@ -133,11 +133,11 @@
   "voice_id": "XrExE9yKIg1WjnnlVkGX",
   "labels": {
    "descriptive": "upbeat",
-   "gender": "female",
-   "use_case": "informative_educational",
-   "accent": "american",
    "age": "middle_aged",
-   "language": "en"
+   "accent": "american",
+   "use_case": "informative_educational",
+   "language": "en",
+   "gender": "female"
   },
   "category": "premade"
  },
@@ -146,11 +146,11 @@
   "voice_id": "bIHbv24MWmeRgasZH58o",
   "labels": {
    "descriptive": "chill",
-   "gender": "male",
-   "use_case": "conversational",
-   "accent": "american",
    "age": "young",
-   "language": "en"
+   "accent": "american",
+   "use_case": "conversational",
+   "language": "en",
+   "gender": "male"
   },
   "category": "premade"
  },
@@ -159,11 +159,11 @@
   "voice_id": "cgSgspJ2msm6clMCkdW9",
   "labels": {
    "descriptive": "cute",
-   "gender": "female",
-   "use_case": "conversational",
-   "accent": "american",
    "age": "young",
-   "language": "en"
+   "accent": "american",
+   "use_case": "conversational",
+   "language": "en",
+   "gender": "female"
   },
   "category": "premade"
  },
@@ -172,11 +172,11 @@
   "voice_id": "cjVigY5qzO86Huf0OWal",
   "labels": {
    "descriptive": "classy",
-   "gender": "male",
-   "use_case": "conversational",
-   "accent": "american",
    "age": "middle_aged",
-   "language": "en"
+   "accent": "american",
+   "use_case": "conversational",
+   "language": "en",
+   "gender": "male"
   },
   "category": "premade"
  },
@@ -185,11 +185,11 @@
   "voice_id": "hpp4J3VqNfWAUOO0d1Us",
   "labels": {
    "descriptive": "professional",
-   "gender": "female",
-   "use_case": "informative_educational",
-   "accent": "american",
    "age": "middle_aged",
-   "language": "en"
+   "accent": "american",
+   "use_case": "informative_educational",
+   "language": "en",
+   "gender": "female"
   },
   "category": "premade"
  },
@@ -198,11 +198,11 @@
   "voice_id": "iP95p4xoKVk53GoZ742B",
   "labels": {
    "descriptive": "casual",
-   "gender": "male",
-   "use_case": "conversational",
-   "accent": "american",
    "age": "middle_aged",
-   "language": "en"
+   "accent": "american",
+   "use_case": "conversational",
+   "language": "en",
+   "gender": "male"
   },
   "category": "premade"
  },
@@ -211,11 +211,11 @@
   "voice_id": "nPczCjzI2devNBz1zQrb",
   "labels": {
    "descriptive": "classy",
-   "gender": "male",
-   "use_case": "social_media",
-   "accent": "american",
    "age": "middle_aged",
-   "language": "en"
+   "accent": "american",
+   "use_case": "social_media",
+   "language": "en",
+   "gender": "male"
   },
   "category": "premade"
  },
@@ -224,11 +224,11 @@
   "voice_id": "onwK4e9ZLuTAKqWW03F9",
   "labels": {
    "descriptive": "formal",
-   "gender": "male",
-   "use_case": "informative_educational",
-   "accent": "british",
    "age": "middle_aged",
-   "language": "en"
+   "accent": "british",
+   "use_case": "informative_educational",
+   "language": "en",
+   "gender": "male"
   },
   "category": "premade"
  },
@@ -237,11 +237,11 @@
   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
   "labels": {
    "descriptive": "confident",
-   "gender": "female",
-   "use_case": "informative_educational",
-   "accent": "british",
    "age": "middle_aged",
-   "language": "en"
+   "accent": "british",
+   "use_case": "informative_educational",
+   "language": "en",
+   "gender": "female"
   },
   "category": "premade"
  },
@@ -249,11 +249,11 @@
   "name": "Adam - Dominant, Firm",
   "voice_id": "pNInz6obpgDQGcFmaJgB",
   "labels": {
-   "gender": "male",
-   "use_case": "social_media",
-   "accent": "american",
+   "language": "en",
    "age": "middle_aged",
-   "language": "en"
+   "accent": "american",
+   "use_case": "social_media",
+   "gender": "male"
   },
   "category": "premade"
  },
@@ -262,24 +262,24 @@
   "voice_id": "pqHfZKP75CvOlQylNhV4",
   "labels": {
    "descriptive": "crisp",
-   "gender": "male",
-   "use_case": "advertisement",
-   "accent": "american",
    "age": "old",
-   "language": "en"
+   "accent": "american",
+   "use_case": "advertisement",
+   "language": "en",
+   "gender": "male"
   },
   "category": "premade"
  },
  {
-  "name": "Mazen Lawand - Deep & Professional",
-  "voice_id": "rPNcQ53R703tTmtue1AT",
+  "name": "Chaouki - Deep, Clear and Engaging",
+  "voice_id": "G1HOkzin3NMwRHSq60UI",
   "labels": {
-   "language": "ar",
    "accent": "modern standard",
-   "descriptive": "confident",
    "age": "middle_aged",
-   "use_case": "advertisement",
-   "gender": "male"
+   "language": "ar",
+   "gender": "male",
+   "use_case": "informative_educational",
+   "descriptive": "confident"
   },
   "category": "professional"
  },
@@ -287,64 +287,12 @@
   "name": "Anas - Calm, Attractive and Clear",
   "voice_id": "R6nda3uM038xEEKi7GFl",
   "labels": {
-   "language": "ar",
    "accent": "modern standard",
+   "age": "middle_aged",
+   "language": "ar",
+   "gender": "male",
    "descriptive": "gentle",
-   "age": "middle_aged",
-   "gender": "male",
    "use_case": "narrative_story"
-  },
-  "category": "professional"
- },
- {
-  "name": "Chaouki - Deep, Clear and Engaging",
-  "voice_id": "G1HOkzin3NMwRHSq60UI",
-  "labels": {
-   "language": "ar",
-   "accent": "modern standard",
-   "descriptive": "confident",
-   "age": "middle_aged",
-   "use_case": "informative_educational",
-   "gender": "male"
-  },
-  "category": "professional"
- },
- {
-  "name": "Hijazi - Professional, and Expressive",
-  "voice_id": "fkqevZRU7Xj52dY1CTkq",
-  "labels": {
-   "use_case": "narrative_story",
-   "gender": "male",
-   "descriptive": "professional",
-   "accent": "modern standard",
-   "language": "ar",
-   "age": "middle_aged"
-  },
-  "category": "professional"
- },
- {
-  "name": "Khaled Alnajjar - Strong and Expressive",
-  "voice_id": "drMurExmkWVIH5nW8snR",
-  "labels": {
-   "language": "ar",
-   "accent": "palestinian",
-   "descriptive": "deep",
-   "age": "middle_aged",
-   "gender": "male",
-   "use_case": "social_media"
-  },
-  "category": "professional"
- },
- {
-  "name": "Hamid - Friendly, Natural and Positive",
-  "voice_id": "A9ATTqUUQ6GHu0coCz8t",
-  "labels": {
-   "use_case": "entertainment_tv",
-   "gender": "male",
-   "descriptive": "pleasant",
-   "accent": "moroccan",
-   "language": "ar",
-   "age": "young"
   },
   "category": "professional"
  },
@@ -353,11 +301,63 @@
   "voice_id": "w4LX7bK479eHGM1k15Em",
   "labels": {
    "use_case": "informative_educational",
-   "gender": "female",
-   "descriptive": "pleasant",
-   "accent": "modern standard",
+   "age": "young",
    "language": "ar",
-   "age": "young"
+   "accent": "modern standard",
+   "descriptive": "pleasant",
+   "gender": "female"
+  },
+  "category": "professional"
+ },
+ {
+  "name": "Hamid - Friendly, Natural and Positive",
+  "voice_id": "A9ATTqUUQ6GHu0coCz8t",
+  "labels": {
+   "use_case": "entertainment_tv",
+   "age": "young",
+   "language": "ar",
+   "accent": "moroccan",
+   "descriptive": "pleasant",
+   "gender": "male"
+  },
+  "category": "professional"
+ },
+ {
+  "name": "Khaled Alnajjar - Strong and Expressive",
+  "voice_id": "drMurExmkWVIH5nW8snR",
+  "labels": {
+   "accent": "palestinian",
+   "age": "middle_aged",
+   "language": "ar",
+   "gender": "male",
+   "descriptive": "deep",
+   "use_case": "social_media"
+  },
+  "category": "professional"
+ },
+ {
+  "name": "Hijazi - Professional, and Expressive",
+  "voice_id": "fkqevZRU7Xj52dY1CTkq",
+  "labels": {
+   "accent": "modern standard",
+   "age": "middle_aged",
+   "language": "ar",
+   "gender": "male",
+   "descriptive": "professional",
+   "use_case": "narrative_story"
+  },
+  "category": "professional"
+ },
+ {
+  "name": "Mazen Lawand - Deep & Professional",
+  "voice_id": "rPNcQ53R703tTmtue1AT",
+  "labels": {
+   "gender": "male",
+   "age": "middle_aged",
+   "language": "ar",
+   "accent": "modern standard",
+   "descriptive": "confident",
+   "use_case": "advertisement"
   },
   "category": "professional"
  }
