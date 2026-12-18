@@ -72,6 +72,7 @@ for job in sorted(glob.glob("tts/*/")):
     ensure_shared(cfg)
     settings = cfg.get("voice_settings", {"stability": 0.45, "similarity_boost": 0.8, "style": 0.3, "use_speaker_boost": True})
     for txt in sorted(glob.glob(os.path.join(job, "*.txt"))):
+        if "__" in os.path.basename(txt): continue  # generated files (e.g. *.stt.txt transcripts) are not narration
         text = open(txt, encoding="utf-8").read().strip()
         base = txt[:-4]
         for vname, vid in cfg["voices"].items():
