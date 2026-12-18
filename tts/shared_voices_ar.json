@@ -51556,8 +51556,8 @@
   "use_case": "narrative_story",
   "category": "professional",
   "description": "A natural, mature male Arabic voice speaking clear, accessible Modern Standard Arabic (MSA). Warm, authentic, and composed, with balanced pacing, clear articulation, and expressive yet natural intonation. Ideal for documentaries, education, storytelling, scientific explanations, and audiobooks. Its neutral, engaging, versatile delivery adapts to different topics and emotions without exaggerated drama or artificial expression.",
-  "cloned_by_count": 887,
-  "usage_character_count_1y": 1760580,
+  "cloned_by_count": 891,
+  "usage_character_count_1y": 1789850,
   "free_users_allowed": true,
   "preview_url": "https://api.us.elevenlabs.io/v1/voices/S7CPkcJPABvw8oef8idX/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI0MWMxZmFmOWJhYmI0ZTU0YjZiODA0NDQ2MjdkODhmZCIsImZpbGVuYW1lIjoiRnZvbWZEYndBT25GeUhqQTlqOGMubXAzIiwidGltZXN0YW1wIjoxNzk3NjA5NjAwMDAwMDAwfQ%3D%3D",
   "verified_languages": [
@@ -68780,8 +68780,8 @@
   "use_case": "informative_educational",
   "category": "professional",
   "description": "A warm, confident, and professional male voice with an authentic Mexican accent. It features clear pronunciation, natural intonation, and an excellent ability to convey information in an engaging and easy-to-understand way. The style combines expressive narration and an approachable tone with a mature, intelligent persona. Ideal for educational videos, documentaries, content on science, technology, or history, as well as informative explanations and long-form narration.\n",
-  "cloned_by_count": 1034,
-  "usage_character_count_1y": 1902288,
+  "cloned_by_count": 1068,
+  "usage_character_count_1y": 1985101,
   "free_users_allowed": true,
   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/e56591dca906452294bdf83d1ecf0ef7/voices/xfoBmYaZivSvS4EfpjP9/114a60f5-e018-4577-a3cb-a8b7ad6446fc.mp3",
   "verified_languages": [
@@ -69199,8 +69199,8 @@
   "use_case": "informative_educational",
   "category": "professional",
   "description": "Manabu draws you in with a question, gives you a moment to think, then explains the answer. A warm, conversational Japanese male voice for explainer videos, online lessons and workplace training. ",
-  "cloned_by_count": 75,
-  "usage_character_count_1y": 73314,
+  "cloned_by_count": 77,
+  "usage_character_count_1y": 74326,
   "free_users_allowed": false,
   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/adcad2a6d37b40aba22167fc24799af8/voices/IjAXWiEooWroj0iMqRKz/tTYQjWPZWwjoN1q9LT0m.mp3",
   "verified_languages": [
