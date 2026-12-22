@@ -3,12 +3,12 @@
   "name": "Roger - Laid-Back, Casual, Resonant",
   "voice_id": "CwhRBWXzGAHq8TQ4Fs17",
   "labels": {
+   "age": "middle_aged",
+   "accent": "american",
    "use_case": "conversational",
    "gender": "male",
-   "age": "middle_aged",
-   "descriptive": "classy",
    "language": "en",
-   "accent": "american"
+   "descriptive": "classy"
   },
   "category": "premade"
  },
@@ -16,12 +16,12 @@
   "name": "Sarah - Mature, Reassuring, Confident",
   "voice_id": "EXAVITQu4vr4xnSDxMaL",
   "labels": {
+   "age": "young",
+   "accent": "american",
    "use_case": "entertainment_tv",
    "gender": "female",
-   "age": "young",
-   "descriptive": "professional",
    "language": "en",
-   "accent": "american"
+   "descriptive": "professional"
   },
   "category": "premade"
  },
@@ -29,12 +29,12 @@
   "name": "Laura - Enthusiast, Quirky Attitude",
   "voice_id": "FGY2WhTYpPnrIDTdsKH5",
   "labels": {
+   "age": "young",
+   "accent": "american",
    "use_case": "social_media",
    "gender": "female",
-   "age": "young",
-   "descriptive": "sassy",
    "language": "en",
-   "accent": "american"
+   "descriptive": "sassy"
   },
   "category": "premade"
  },
@@ -42,12 +42,12 @@
   "name": "Charlie - Deep, Confident, Energetic",
   "voice_id": "IKne3meq5aSn9XLyUdCD",
   "labels": {
+   "age": "young",
+   "accent": "australian",
    "use_case": "conversational",
    "gender": "male",
-   "age": "young",
-   "descriptive": "hyped",
    "language": "en",
-   "accent": "australian"
+   "descriptive": "hyped"
   },
   "category": "premade"
  },
@@ -55,12 +55,12 @@
   "name": "George - Warm, Captivating Storyteller",
   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
   "labels": {
+   "age": "middle_aged",
+   "accent": "british",
    "use_case": "narrative_story",
    "gender": "male",
-   "age": "middle_aged",
-   "descriptive": "mature",
    "language": "en",
-   "accent": "british"
+   "descriptive": "mature"
   },
   "category": "premade"
  },
@@ -68,9 +68,9 @@
   "name": "Callum - Husky Trickster",
   "voice_id": "N2lVS1w4EtoT3dr4eOWO",
   "labels": {
+   "age": "middle_aged",
    "use_case": "characters_animation",
    "gender": "male",
-   "age": "middle_aged",
    "language": "en",
    "accent": "american"
   },
@@ -80,12 +80,12 @@
   "name": "River - Relaxed, Neutral, Informative",
   "voice_id": "SAz9YHcvj6GT2YYXdXww",
   "labels": {
+   "age": "middle_aged",
+   "accent": "american",
    "use_case": "conversational",
    "gender": "neutral",
-   "age": "middle_aged",
-   "descriptive": "calm",
    "language": "en",
-   "accent": "american"
+   "descriptive": "calm"
   },
   "category": "premade"
  },
@@ -93,12 +93,12 @@
   "name": "Harry - Fierce Warrior",
   "voice_id": "SOYHLrjzK2X1ezoPC6cr",
   "labels": {
+   "age": "young",
+   "accent": "american",
    "use_case": "characters_animation",
    "gender": "male",
-   "age": "young",
-   "descriptive": "rough",
    "language": "en",
-   "accent": "american"
+   "descriptive": "rough"
   },
   "category": "premade"
  },
@@ -106,12 +106,12 @@
   "name": "Liam - Energetic, Social Media Creator",
   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
   "labels": {
+   "age": "young",
+   "accent": "american",
    "use_case": "social_media",
    "gender": "male",
-   "age": "young",
-   "descriptive": "confident",
    "language": "en",
-   "accent": "american"
+   "descriptive": "confident"
   },
   "category": "premade"
  },
@@ -119,12 +119,12 @@
   "name": "Alice - Clear, Engaging Educator",
   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
   "labels": {
+   "age": "middle_aged",
+   "accent": "british",
    "use_case": "informative_educational",
    "gender": "female",
-   "age": "middle_aged",
-   "descriptive": "professional",
    "language": "en",
-   "accent": "british"
+   "descriptive": "professional"
   },
   "category": "premade"
  },
@@ -132,12 +132,12 @@
   "name": "Matilda - Knowledgable, Professional",
   "voice_id": "XrExE9yKIg1WjnnlVkGX",
   "labels": {
+   "age": "middle_aged",
+   "accent": "american",
    "use_case": "informative_educational",
    "gender": "female",
-   "age": "middle_aged",
-   "descriptive": "upbeat",
    "language": "en",
-   "accent": "american"
+   "descriptive": "upbeat"
   },
   "category": "premade"
  },
@@ -145,12 +145,12 @@
   "name": "Will - Relaxed Optimist",
   "voice_id": "bIHbv24MWmeRgasZH58o",
   "labels": {
+   "age": "young",
+   "accent": "american",
    "use_case": "conversational",
    "gender": "male",
-   "age": "young",
-   "descriptive": "chill",
    "language": "en",
-   "accent": "american"
+   "descriptive": "chill"
   },
   "category": "premade"
  },
@@ -158,12 +158,12 @@
   "name": "Jessica - Playful, Bright, Warm",
   "voice_id": "cgSgspJ2msm6clMCkdW9",
   "labels": {
+   "age": "young",
+   "accent": "american",
    "use_case": "conversational",
    "gender": "female",
-   "age": "young",
-   "descriptive": "cute",
    "language": "en",
-   "accent": "american"
+   "descriptive": "cute"
   },
   "category": "premade"
  },
@@ -171,12 +171,12 @@
   "name": "Eric - Smooth, Trustworthy",
   "voice_id": "cjVigY5qzO86Huf0OWal",
   "labels": {
+   "age": "middle_aged",
+   "accent": "american",
    "use_case": "conversational",
    "gender": "male",
-   "age": "middle_aged",
-   "descriptive": "classy",
    "language": "en",
-   "accent": "american"
+   "descriptive": "classy"
   },
   "category": "premade"
  },
@@ -184,12 +184,12 @@
   "name": "Bella - Professional, Bright, Warm",
   "voice_id": "hpp4J3VqNfWAUOO0d1Us",
   "labels": {
+   "age": "middle_aged",
+   "accent": "american",
    "use_case": "informative_educational",
    "gender": "female",
-   "age": "middle_aged",
-   "descriptive": "professional",
    "language": "en",
-   "accent": "american"
+   "descriptive": "professional"
   },
   "category": "premade"
  },
@@ -197,12 +197,12 @@
   "name": "Chris - Charming, Down-to-Earth",
   "voice_id": "iP95p4xoKVk53GoZ742B",
   "labels": {
+   "age": "middle_aged",
+   "accent": "american",
    "use_case": "conversational",
    "gender": "male",
-   "age": "middle_aged",
-   "descriptive": "casual",
    "language": "en",
-   "accent": "american"
+   "descriptive": "casual"
   },
   "category": "premade"
  },
@@ -210,12 +210,12 @@
   "name": "Brian - Deep, Resonant and Comforting",
   "voice_id": "nPczCjzI2devNBz1zQrb",
   "labels": {
+   "age": "middle_aged",
+   "accent": "american",
    "use_case": "social_media",
    "gender": "male",
-   "age": "middle_aged",
-   "descriptive": "classy",
    "language": "en",
-   "accent": "american"
+   "descriptive": "classy"
   },
   "category": "premade"
  },
@@ -223,12 +223,12 @@
   "name": "Daniel - Steady Broadcaster",
   "voice_id": "onwK4e9ZLuTAKqWW03F9",
   "labels": {
+   "age": "middle_aged",
+   "accent": "british",
    "use_case": "informative_educational",
    "gender": "male",
-   "age": "middle_aged",
-   "descriptive": "formal",
    "language": "en",
-   "accent": "british"
+   "descriptive": "formal"
   },
   "category": "premade"
  },
@@ -236,12 +236,12 @@
   "name": "Lily - Velvety Actress",
   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
   "labels": {
+   "age": "middle_aged",
+   "accent": "british",
    "use_case": "informative_educational",
    "gender": "female",
-   "age": "middle_aged",
-   "descriptive": "confident",
    "language": "en",
-   "accent": "british"
+   "descriptive": "confident"
   },
   "category": "premade"
  },
@@ -249,9 +249,9 @@
   "name": "Adam - Dominant, Firm",
   "voice_id": "pNInz6obpgDQGcFmaJgB",
   "labels": {
+   "age": "middle_aged",
    "use_case": "social_media",
    "gender": "male",
-   "age": "middle_aged",
    "language": "en",
    "accent": "american"
   },
@@ -261,12 +261,12 @@
   "name": "Bill - Wise, Mature, Balanced",
   "voice_id": "pqHfZKP75CvOlQylNhV4",
   "labels": {
+   "age": "old",
+   "accent": "american",
    "use_case": "advertisement",
    "gender": "male",
-   "age": "old",
-   "descriptive": "crisp",
    "language": "en",
-   "accent": "american"
+   "descriptive": "crisp"
   },
   "category": "premade"
  },
@@ -275,11 +275,11 @@
   "voice_id": "R6nda3uM038xEEKi7GFl",
   "labels": {
    "age": "middle_aged",
-   "accent": "modern standard",
-   "gender": "male",
-   "language": "ar",
    "use_case": "narrative_story",
-   "descriptive": "gentle"
+   "gender": "male",
+   "descriptive": "gentle",
+   "language": "ar",
+   "accent": "modern standard"
   },
   "category": "professional"
  },
@@ -287,12 +287,12 @@
   "name": "Habibah - Expressive, Clear and Warm",
   "voice_id": "w4LX7bK479eHGM1k15Em",
   "labels": {
-   "accent": "modern standard",
    "age": "young",
+   "accent": "modern standard",
    "gender": "female",
    "language": "ar",
-   "use_case": "informative_educational",
-   "descriptive": "pleasant"
+   "descriptive": "pleasant",
+   "use_case": "informative_educational"
   },
   "category": "professional"
  },
@@ -300,38 +300,12 @@
   "name": "Khaled Alnajjar - Strong and Expressive",
   "voice_id": "drMurExmkWVIH5nW8snR",
   "labels": {
-   "descriptive": "deep",
-   "accent": "palestinian",
-   "gender": "male",
-   "language": "ar",
+   "age": "middle_aged",
    "use_case": "social_media",
-   "age": "middle_aged"
-  },
-  "category": "professional"
- },
- {
-  "name": "Hijazi - Professional, and Expressive",
-  "voice_id": "fkqevZRU7Xj52dY1CTkq",
-  "labels": {
-   "accent": "modern standard",
-   "age": "middle_aged",
    "gender": "male",
+   "descriptive": "deep",
    "language": "ar",
-   "use_case": "narrative_story",
-   "descriptive": "professional"
-  },
-  "category": "professional"
- },
- {
-  "name": "Mazen Lawand - Deep & Professional",
-  "voice_id": "rPNcQ53R703tTmtue1AT",
-  "labels": {
-   "age": "middle_aged",
-   "accent": "modern standard",
-   "gender": "male",
-   "language": "ar",
-   "use_case": "advertisement",
-   "descriptive": "confident"
+   "accent": "palestinian"
   },
   "category": "professional"
  },
@@ -340,11 +314,11 @@
   "voice_id": "G1HOkzin3NMwRHSq60UI",
   "labels": {
    "age": "middle_aged",
-   "accent": "modern standard",
-   "gender": "male",
-   "language": "ar",
    "use_case": "informative_educational",
-   "descriptive": "confident"
+   "gender": "male",
+   "descriptive": "confident",
+   "accent": "modern standard",
+   "language": "ar"
   },
   "category": "professional"
  },
@@ -352,12 +326,38 @@
   "name": "Hamid - Friendly, Natural and Positive",
   "voice_id": "A9ATTqUUQ6GHu0coCz8t",
   "labels": {
-   "descriptive": "pleasant",
    "age": "young",
+   "accent": "moroccan",
    "gender": "male",
+   "descriptive": "pleasant",
    "language": "ar",
-   "use_case": "entertainment_tv",
-   "accent": "moroccan"
+   "use_case": "entertainment_tv"
+  },
+  "category": "professional"
+ },
+ {
+  "name": "Mazen Lawand - Deep & Professional",
+  "voice_id": "rPNcQ53R703tTmtue1AT",
+  "labels": {
+   "age": "middle_aged",
+   "use_case": "advertisement",
+   "gender": "male",
+   "descriptive": "confident",
+   "language": "ar",
+   "accent": "modern standard"
+  },
+  "category": "professional"
+ },
+ {
+  "name": "Hijazi - Professional, and Expressive",
+  "voice_id": "fkqevZRU7Xj52dY1CTkq",
+  "labels": {
+   "age": "middle_aged",
+   "use_case": "narrative_story",
+   "gender": "male",
+   "descriptive": "professional",
+   "language": "ar",
+   "accent": "modern standard"
   },
   "category": "professional"
  }
