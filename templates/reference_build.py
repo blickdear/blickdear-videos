@@ -5,11 +5,27 @@ def prep(name):
     src=f"{J}/{name}__{VOICE}__eleven_v4.mp3"; dst=f"vx_{name}.wav"
     subprocess.run(["ffmpeg","-nostdin","-loglevel","error","-y","-i",src,"-af",(f"atempo={TEMPO}" if TEMPO!=1 else "anull"),"-ar","44100",dst],check=True)
     return dst, float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",dst]))
-clips={str(i):prep(str(i)) for i in range(N)}; clips['m']=prep('m')
+# HOOK (approved 23.12.2026): scene 0 may be split into 0a (question to the viewer), 0b (key number), 0c (promise of what follows).
+# They are joined with 0.2 s gaps into one clip; the voice starts at 0.05 s; H = sub-phase ends for the hook HTML.
+H=None
+if os.path.exists(f"{J}/0a__{VOICE}__eleven_v4.mp3"):
+    parts=[prep(k) for k in ("0a","0b","0c") if os.path.exists(f"{J}/{k}__{VOICE}__eleven_v4.mp3")]
+    ins=[];fl=[]
+    for k,(pp,dd) in enumerate(parts): ins+=["-i",pp]; fl.append(f"[{k}]apad=pad_dur=0.2[p{k}]")
+    fl.append("".join(f"[p{k}]" for k in range(len(parts)))+f"concat=n={len(parts)}:v=0:a=1[a]")
+    subprocess.run(["ffmpeg","-nostdin","-loglevel","error","-y",*ins,"-filter_complex",";".join(fl),"-map","[a]","vx_0.wav"],check=True)
+    d0=float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0","vx_0.wav"]))
+    H=[];acc=0.05
+    for pp,dd in parts: acc+=dd+0.2; H.append(round(acc-0.1,2))
+    clips={"0":("vx_0.wav",d0)}
+    clips.update({str(i):prep(str(i)) for i in range(1,N)})
+else:
+    clips={str(i):prep(str(i)) for i in range(N)}
+clips['m']=prep('m')
 lead,tail,gap=0.25,0.5,0.35
 S=[];place=[];t=0;MB=[0,0]
 for i in range(N):
-    p,d=clips[str(i)]; L=lead+d+tail; place.append((p,t+lead))
+    p,d=clips[str(i)]; ld=0.05 if (i==0 and H) else lead; L=ld+d+tail; place.append((p,t+ld))
     if i==mid_after:
         mp,md=clips['m']; ms=t+lead+d+gap; place.append((mp,ms)); MB=[ms-0.1,ms+md+0.4]; L=lead+d+gap+md+tail
     if i==N-1: L=max(L,9)
@@ -17,6 +33,7 @@ for i in range(N):
 total=round(t,2)
 h=open(html_src).read()
 h=re.sub(r"const S=\[\[.*?\]\];","const S="+json.dumps(S)+";",h); h=h.replace("let MB=[0,0];",f"let MB={json.dumps([round(x,2) for x in MB])};")
+if H: h=re.sub(r"const H=\[.*?\];","const H="+json.dumps(H)+";",h)
 open("build3.html","w").write(h)
 from playwright.async_api import async_playwright
 FPS=30

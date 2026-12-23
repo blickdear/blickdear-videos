@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<!-- REFERENCE HOOK (approved by Sultan 23.12.2026, test: Kindesunterhalt). Why: TikTok retention 19.12 = 24% gone at 0:01, ~50% by 3 s,
+     because the old scene 0 was a static, text-heavy title card for 10 s. New hook = scene 0 in three quick phases:
+     A (frame 0 → end of clip 0a): direct question to the viewer, 1 short line + 2 big answer chips (e.g. 💸 تدفع / 📥 تستلم), visible at t=0, no fade-in.
+     B (clip 0b): the key change as ONE huge counting number (300px, counter + zoom punch + cash sound when the voice says the number), date pill on top.
+     C (clip 0c): compact title card (kicker, title + year, German search term small, 2–3 question rows = what the video answers, sources line).
+     Voice starts at 0.05 s, no silence/intro sound before it; whoosh at each phase change; whole hook ≤ ~12 s, phases A+B ≤ ~8 s.
+     In the daily build: put these three blocks INSIDE #s0 of reference_video_fx.html (ids sA/sB/sC as sub-blocks), and drive them with
+     const H=[end of A, end of B] (reference_build.py writes H when tts has 0a/0b/0c). Times inside a phase (second chip, number landing)
+     = phase start + (character index of the word ÷ characters of the clip text) × clip duration. -->
+<meta charset="utf-8">
+<style>
+@font-face{font-family:C;font-weight:600;src:url(../fonts/fontsource-cairo-5.3.0/files/cairo-arabic-600-normal.woff2);unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F;}
+@font-face{font-family:C;font-weight:600;src:url(../fonts/fontsource-cairo-5.3.0/files/cairo-latin-600-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2192;}
+@font-face{font-family:C;font-weight:900;src:url(../fonts/fontsource-cairo-5.3.0/files/cairo-arabic-900-normal.woff2);unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F;}
+@font-face{font-family:C;font-weight:900;src:url(../fonts/fontsource-cairo-5.3.0/files/cairo-latin-900-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2192;}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0b1020}
+body{font-family:C,sans-serif;color:#fff;position:relative}
+#bg{position:absolute;inset:0;background:radial-gradient(1200px 900px at 80% 10%,#1c2a55 0%,rgba(11,16,32,0) 60%),radial-gradient(900px 900px at 10% 95%,#3a1420 0%,rgba(11,16,32,0) 60%),#0b1020}
+#grid{position:absolute;inset:-200px;background-image:linear-gradient(rgba(255,255,255,.04) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.04) 2px,transparent 2px);background-size:90px 90px}
+.flag{position:absolute;left:0;right:0;height:14px;display:flex;direction:ltr}
+.flag i{flex:1}
+.flag i:nth-child(1){background:#111}.flag i:nth-child(2){background:#dd1c1c}.flag i:nth-child(3){background:#ffcc00}
+#brand{position:absolute;top:230px;right:170px;left:80px;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:40px;color:#c9d2ea}
+#brand b{font-weight:900;color:#fff;font-size:46px}
+#brand .h{direction:ltr;color:#ffcc00}
+#prog{position:absolute;top:320px;right:170px;left:80px;display:flex;gap:16px}
+#prog div{flex:1;height:10px;border-radius:6px;background:rgba(255,255,255,.15)}
+.scene{position:absolute;inset:0;opacity:0}
+.center{position:absolute;left:70px;right:160px;top:370px;bottom:450px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.lt{direction:ltr;unicode-bidi:isolate}
+.q{font-size:104px;font-weight:900;line-height:1.25}
+.q2{font-size:66px;font-weight:600;color:#c9d2ea;margin-top:10px}
+.pair{display:flex;gap:36px;margin-top:60px}
+.pc{white-space:nowrap;font-size:76px;font-weight:900;padding:26px 54px;border-radius:40px;display:inline-block}
+.pc.pay{background:#dd1c1c}
+.pc.get{background:#2ecc71;color:#0b1020}
+.kicker{font-size:54px;font-weight:600;color:#ffcc00}
+.date{display:inline-block;font-size:60px;font-weight:900;background:#ffcc00;color:#0b1020;border-radius:30px;padding:10px 40px}
+.lbl{font-size:76px;font-weight:900;margin-top:34px}
+.big{direction:ltr;font-size:300px;font-weight:900;color:#ffcc00;line-height:1.05;display:inline-block;margin-top:6px}
+.big small{font-size:110px}
+.mon{font-size:70px;font-weight:900;color:#fff;margin-top:-6px}
+.note{font-size:40px;font-weight:600;color:#9fb0d8;margin-top:24px}
+.title{font-size:96px;font-weight:900;line-height:1.2}
+.de{font-size:42px;font-weight:600;color:#9fb0d8;direction:ltr;margin-top:8px}
+.qs{display:flex;flex-direction:column;gap:26px;margin-top:50px;width:100%}
+.qq{font-size:60px;font-weight:900;background:rgba(255,255,255,.08);border:3px solid rgba(255,255,255,.18);border-radius:34px;padding:18px 36px;text-align:right}
+#src{position:absolute;bottom:360px;left:80px;right:170px;text-align:center;font-size:30px;font-weight:600;color:#7f8bab}
+</style>
+</head>
+<body>
+<div id="bg"></div><div id="grid"></div>
+<div class="flag" style="top:0"><i></i><i></i><i></i></div>
+<div id="brand"><span><b>عين على ألمانيا</b></span><span class="h">@blickdear</span></div>
+<div id="prog"><div></div><div></div><div></div><div></div><div></div></div>
+
+<!-- A: direkte Frage ab Frame 0 -->
+<div class="scene" id="sA"><div class="center">
+  <div class="q">تدفع نفقة<br>لأطفالك…</div>
+  <div class="q2" id="a2">أو تستلمها؟</div>
+  <div class="pair"><span class="pc pay" id="pay">💸 تدفع</span><span class="pc get" id="get">📥 تستلم</span></div>
+</div></div>
+
+<!-- B: die Zahl -->
+<div class="scene" id="sB"><div class="center">
+  <div class="date">📅 من <span class="lt">1.1.2027</span></div>
+  <div class="lbl" id="b1">النفقة ترتفع حتى</div>
+  <div class="big" id="num">+16<small>€</small></div>
+  <div class="mon" id="b2">شهرياً لكل طفل</div>
+  <div class="note" id="b3">الحد الأدنى · <span class="lt">Düsseldorfer Tabelle 2027</span></div>
+</div></div>
+
+<!-- C: Versprechen -->
+<div class="scene" id="sC"><div class="center">
+  <div class="kicker">👨‍👧 للأهل المنفصلين</div>
+  <div class="title">نفقة الأطفال <span class="lt" style="color:#ffcc00">2027</span></div>
+  <div class="de">Kindesunterhalt · Düsseldorfer Tabelle</div>
+  <div class="qs">
+    <div class="qq" id="c1">💶 كم حسب عمر الطفل؟</div>
+    <div class="qq" id="c2">👤 من يدفع؟</div>
+    <div class="qq" id="c3">⚠️ وإذا لم يدفع الآخر؟</div>
+  </div>
+</div></div>
+<div id="src">المصادر: <span class="lt">BGBl. 2026 I Nr. 376 · familienportal · finanz.de · Maiwald</span></div>
+<div class="flag" style="bottom:0"><i></i><i></i><i></i></div>
+
+<script>
+const H=[3.2,8.1]; const END=12.0; const T={A:[0,H[0]],B:[H[0],H[1]],C:[H[1],END]}, GRID0=0;
+const TA2=2.0, TNUM0=3.4, TNUM1=6.3, TC2=8.15, TC3=9.25;
+const ease=x=>x<0?0:x>1?1:1-Math.pow(1-x,3);
+const clamp=x=>Math.max(0,Math.min(1,x));
+const pop=(el,lt,d=0.35)=>{const p=ease(lt/d);el.style.opacity=clamp(lt/0.12);el.style.transform=`scale(${0.6+0.4*p+0.12*Math.sin(Math.PI*clamp(lt/d))})`;};
+window.render=function(t){
+  document.getElementById('grid').style.transform=`translateY(${-((t+GRID0)*12)%90}px)`;
+  for(const k in T){const [a,b]=T[k],el=document.getElementById('s'+k),lt=t-a;
+    let op=0; if(t>=a&&t<b){op=k=='A'?clamp((b-t)/0.2):Math.min(clamp(lt/0.2),clamp((b-t)/(k=='C'?0.3:0.2)));}
+    el.style.opacity=op; el.style.transform=`scale(${k=='A'?1+0.05*ease(t/3):1.08-0.08*ease(lt/0.35)})`;}
+  // A
+  const a2=document.getElementById('a2'); a2.style.opacity=clamp((t-TA2)/0.2); a2.style.transform=`translateY(${(1-ease((t-TA2)/0.3))*30}px)`;
+  pop(document.getElementById('pay'),t-0.0); if(t<0.0001){document.getElementById('pay').style.opacity=1;document.getElementById('pay').style.transform='scale(1)';}
+  const g=document.getElementById('get'); if(t>=TA2) pop(g,t-TA2); else {g.style.opacity=0.25;g.style.transform='scale(0.9)';}
+  // B
+  const n=document.getElementById('num'),ln=t-TNUM0;
+  if(ln<0){n.style.opacity=0;} else {const p=ease(ln/(TNUM1-TNUM0));n.style.opacity=clamp(ln/0.15);
+    n.innerHTML='+'+Math.round(16*p)+'<small>€</small>';const pe=t-TNUM1;
+    n.style.transform=(pe>0&&pe<0.4)?`scale(${1+0.25*Math.sin(Math.PI*pe/0.4)})`:'scale(1)';
+    n.style.textShadow=(p<1)?'0 0 40px rgba(255,204,0,.6)':'none';}
+  const b1=document.getElementById('b1'); b1.style.opacity=clamp((t-3.3)/0.25);
+  ['b2','b3'].forEach((id,j)=>{const e=document.getElementById(id);e.style.opacity=clamp((t-TNUM1-0.2-0.3*j)/0.25);});
+  // C
+  [['c1',T.C[0]+0.05],['c2',TC2+0.1],['c3',TC3]].forEach(([id,s])=>{const e=document.getElementById(id),p=ease((t-s)/0.35);e.style.opacity=clamp((t-s)/0.2);e.style.transform=`translateX(${(1-p)*-80}px)`;});
+  document.getElementById('src').style.opacity=clamp((t-T.C[0])/0.3);
+};
+render(0);
+</script>
+</body>
+</html>
