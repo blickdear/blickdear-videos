@@ -276,10 +276,10 @@
   "labels": {
    "age": "middle_aged",
    "use_case": "narrative_story",
+   "accent": "modern standard",
    "gender": "male",
-   "descriptive": "gentle",
    "language": "ar",
-   "accent": "modern standard"
+   "descriptive": "gentle"
   },
   "category": "professional"
  },
@@ -288,11 +288,11 @@
   "voice_id": "w4LX7bK479eHGM1k15Em",
   "labels": {
    "age": "young",
+   "use_case": "informative_educational",
    "accent": "modern standard",
    "gender": "female",
    "language": "ar",
-   "descriptive": "pleasant",
-   "use_case": "informative_educational"
+   "descriptive": "pleasant"
   },
   "category": "professional"
  },
@@ -302,10 +302,10 @@
   "labels": {
    "age": "middle_aged",
    "use_case": "social_media",
+   "accent": "palestinian",
    "gender": "male",
-   "descriptive": "deep",
    "language": "ar",
-   "accent": "palestinian"
+   "descriptive": "deep"
   },
   "category": "professional"
  },
@@ -315,36 +315,10 @@
   "labels": {
    "age": "middle_aged",
    "use_case": "informative_educational",
-   "gender": "male",
-   "descriptive": "confident",
    "accent": "modern standard",
-   "language": "ar"
-  },
-  "category": "professional"
- },
- {
-  "name": "Hamid - Friendly, Natural and Positive",
-  "voice_id": "A9ATTqUUQ6GHu0coCz8t",
-  "labels": {
-   "age": "young",
-   "accent": "moroccan",
    "gender": "male",
-   "descriptive": "pleasant",
    "language": "ar",
-   "use_case": "entertainment_tv"
-  },
-  "category": "professional"
- },
- {
-  "name": "Mazen Lawand - Deep & Professional",
-  "voice_id": "rPNcQ53R703tTmtue1AT",
-  "labels": {
-   "age": "middle_aged",
-   "use_case": "advertisement",
-   "gender": "male",
-   "descriptive": "confident",
-   "language": "ar",
-   "accent": "modern standard"
+   "descriptive": "confident"
   },
   "category": "professional"
  },
@@ -354,10 +328,36 @@
   "labels": {
    "age": "middle_aged",
    "use_case": "narrative_story",
+   "accent": "modern standard",
    "gender": "male",
-   "descriptive": "professional",
    "language": "ar",
-   "accent": "modern standard"
+   "descriptive": "professional"
+  },
+  "category": "professional"
+ },
+ {
+  "name": "Hamid - Friendly, Natural and Positive",
+  "voice_id": "A9ATTqUUQ6GHu0coCz8t",
+  "labels": {
+   "age": "young",
+   "use_case": "entertainment_tv",
+   "accent": "moroccan",
+   "gender": "male",
+   "language": "ar",
+   "descriptive": "pleasant"
+  },
+  "category": "professional"
+ },
+ {
+  "name": "Mazen Lawand - Deep & Professional",
+  "voice_id": "rPNcQ53R703tTmtue1AT",
+  "labels": {
+   "age": "middle_aged",
+   "use_case": "advertisement",
+   "accent": "modern standard",
+   "gender": "male",
+   "language": "ar",
+   "descriptive": "confident"
   },
   "category": "professional"
  }
