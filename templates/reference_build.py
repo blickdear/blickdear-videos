@@ -77,6 +77,8 @@ for i in range(1,N):
     mm=re.search(r"data-sfx='([^']*)'",html_txt[html_txt.index(f'id="s{i}"')-200:html_txt.index(f'id="s{i}"')+200])
     if mm: ev+=[[S[i][0]+dt,k] for dt,k in json.loads(mm.group(1))]
 if MB[0]>0: ev.append([MB[0]+0.1,"pop"])
+if H:  # hook sounds: pop on chip 1 (t=0) and chip 2 (~64% of clip 0a), whoosh at each phase change, cash when the big number lands
+    ev+=[[0.02,"pop"],[0.05+0.64*(H[0]-0.15),"pop"],[H[0],"whoosh"],[H[0]+0.8,"cash"]]+([[H[1],"whoosh"]] if len(H)>1 else [])
 subprocess.run(["python3","sfx.py",str(total),json.dumps(ev),"ww_sfx.wav"],check=True)
 if MUSIC:
     subprocess.run(["python3","music_gen.py",str(total),json.dumps([s[0] for s in S[1:]]),"ww_music.wav"],check=True)
