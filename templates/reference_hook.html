@@ -6,6 +6,8 @@
      A (frame 0 → end of clip 0a): direct question to the viewer, 1 short line + 2 big answer chips (e.g. 💸 تدفع / 📥 تستلم), visible at t=0, no fade-in.
      B (clip 0b): the key change as ONE huge counting number (300px, counter + zoom punch + cash sound when the voice says the number), date pill on top.
      C (clip 0c): compact title card (kicker, title + year, German search term small, 2–3 question rows = what the video answers, sources line).
+     QUESTION INTONATION (Sultan 23.12.2026: «السؤال بنبرة سؤال وليس خبر»): 0a always starts with a question word (هل/كم/متى/ماذا/مَن),
+     either/or as «هل … ؟ أم … ؟» — e.g. «هل أنتَ مَن يدفعُ النفقة؟ أم مَن يستلمُها؟»; its .stt.txt must end with «؟», otherwise rephrase + regenerate.
      Voice starts at 0.05 s, no silence/intro sound before it; whoosh at each phase change; whole hook ≤ ~12 s, phases A+B ≤ ~8 s.
      In the daily build: put these three blocks INSIDE #s0 of reference_video_fx.html (ids sA/sB/sC as sub-blocks), and drive them with
      const H=[end of A, end of B] (reference_build.py writes H when tts has 0a/0b/0c). Times inside a phase (second chip, number landing)
@@ -60,8 +62,8 @@ body{font-family:C,sans-serif;color:#fff;position:relative}
 
 <!-- A: direkte Frage ab Frame 0 -->
 <div class="scene" id="sA"><div class="center">
-  <div class="q">تدفع نفقة<br>لأطفالك…</div>
-  <div class="q2" id="a2">أو تستلمها؟</div>
+  <div class="q">هل أنت من<br>يدفع النفقة؟</div>
+  <div class="q2" id="a2">أم من يستلمها؟</div>
   <div class="pair"><span class="pc pay" id="pay">💸 تدفع</span><span class="pc get" id="get">📥 تستلم</span></div>
 </div></div>
 
