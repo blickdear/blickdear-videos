@@ -18,4 +18,4 @@ jobs:
           git config user.name blickdear
           git config user.email blick.de.ar@gmail.com
           git add tts
-          git diff --cached --quiet || (git commit -m "tts audio" && git push)
+          git diff --cached --quiet || (git commit -m "tts audio" && for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep 5; done)
