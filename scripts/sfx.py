@@ -60,6 +60,12 @@ def shutter():
         out[s:s + m] += rng.standard_normal(m) * np.exp(-t * 120) * 0.7
     return out, 0.0
 
+def lowpop():
+    n = int(0.35 * sr); t = np.arange(n) / sr
+    f = 180 - 90 * (t / t[-1])
+    x = np.sin(2 * np.pi * np.cumsum(f) / sr) * np.exp(-t * 14)
+    return x * env(n, 0.003, 0) * 0.55, 0.0
+
 def riser():
     n = int(1.4 * sr); t = np.arange(n) / sr
     f = 200 + 1600 * (t / t[-1]) ** 2
