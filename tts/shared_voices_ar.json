@@ -13995,6 +13995,110 @@
   ]
  },
  {
+  "name": "Ali - Saudi Arabic ",
+  "voice_id": "Hvlnv5DwiIO2CQ6oYMZ3",
+  "public_owner_id": "7a8972513ae4b3ff43b7986229e2b25ace21839a73ac1f2fff9c0df10371ffca",
+  "gender": "male",
+  "age": "middle_aged",
+  "accent": "saudi",
+  "language": "ar",
+  "locale": "ar-SA",
+  "descriptive": "casual",
+  "use_case": "conversational",
+  "category": "professional",
+  "description": "Professional Saudi Arabic voice with a warm, confident, and expressive tone. Suitable for storytelling, business presentations, conversational content, and emotional delivery. The voice naturally shifts between energetic, thoughtful, humorous, and serious moments, with clear pronunciation and authentic human emotion. Ideal for AI assistants, podcasts, commercials, cinematic narration, and premium Arabic content creation.",
+  "cloned_by_count": 15123,
+  "usage_character_count_1y": 30185215,
+  "free_users_allowed": true,
+  "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/3ac30f84d0bc4df788cd4eb1935fd02a/voices/Hvlnv5DwiIO2CQ6oYMZ3/b5522d28-85f8-404e-a0c5-adfed2f30a4b.mp3",
+  "verified_languages": [
+   {
+    "language": "ar",
+    "model_id": "eleven_multilingual_v2",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/3ac30f84d0bc4df788cd4eb1935fd02a/voices/Hvlnv5DwiIO2CQ6oYMZ3/b5522d28-85f8-404e-a0c5-adfed2f30a4b.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_turbo_v2_5",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/3ac30f84d0bc4df788cd4eb1935fd02a/voices/Hvlnv5DwiIO2CQ6oYMZ3/b5522d28-85f8-404e-a0c5-adfed2f30a4b.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v2_5_flash",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/3ac30f84d0bc4df788cd4eb1935fd02a/voices/Hvlnv5DwiIO2CQ6oYMZ3/b5522d28-85f8-404e-a0c5-adfed2f30a4b.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_flash_v2_5",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/3ac30f84d0bc4df788cd4eb1935fd02a/voices/Hvlnv5DwiIO2CQ6oYMZ3/b5522d28-85f8-404e-a0c5-adfed2f30a4b.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_multilingual_sts_v2",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/3ac30f84d0bc4df788cd4eb1935fd02a/voices/Hvlnv5DwiIO2CQ6oYMZ3/b5522d28-85f8-404e-a0c5-adfed2f30a4b.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/3ac30f84d0bc4df788cd4eb1935fd02a/voices/Hvlnv5DwiIO2CQ6oYMZ3/b5522d28-85f8-404e-a0c5-adfed2f30a4b.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_eval",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/3ac30f84d0bc4df788cd4eb1935fd02a/voices/Hvlnv5DwiIO2CQ6oYMZ3/b5522d28-85f8-404e-a0c5-adfed2f30a4b.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_exp",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/3ac30f84d0bc4df788cd4eb1935fd02a/voices/Hvlnv5DwiIO2CQ6oYMZ3/b5522d28-85f8-404e-a0c5-adfed2f30a4b.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_hq",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/3ac30f84d0bc4df788cd4eb1935fd02a/voices/Hvlnv5DwiIO2CQ6oYMZ3/b5522d28-85f8-404e-a0c5-adfed2f30a4b.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_post_trained",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/3ac30f84d0bc4df788cd4eb1935fd02a/voices/Hvlnv5DwiIO2CQ6oYMZ3/b5522d28-85f8-404e-a0c5-adfed2f30a4b.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_turbo",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/3ac30f84d0bc4df788cd4eb1935fd02a/voices/Hvlnv5DwiIO2CQ6oYMZ3/b5522d28-85f8-404e-a0c5-adfed2f30a4b.mp3"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_turbo_exp",
+    "accent": "saudi",
+    "locale": "ar-SA",
+    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/3ac30f84d0bc4df788cd4eb1935fd02a/voices/Hvlnv5DwiIO2CQ6oYMZ3/b5522d28-85f8-404e-a0c5-adfed2f30a4b.mp3"
+   }
+  ]
+ },
+ {
   "name": "Kuwther Salman - Calm, Expressive & Soft",
   "voice_id": "dmb2jqzuX7Ncu83SYakP",
   "public_owner_id": "c432ca527d4c44ea9559a7b103ab3a670c7538b181bd92c690d2897f9b8fe492",
@@ -25118,138 +25222,6 @@
     "accent": "de-standard",
     "locale": "de-DE",
     "preview_url": "https://api.us.elevenlabs.io/v1/voices/rPNcQ53R703tTmtue1AT/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6ImRlIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
-   }
-  ]
- },
- {
-  "name": "Anas - Natural Levantine Arabic",
-  "voice_id": "G1S5GeMHqTltMO57mRYa",
-  "public_owner_id": "83b49427d420c9fffb6cc0b139f3937c3e32e3b9b5e0715dcee4c24eb1235c01",
-  "gender": "male",
-  "age": "middle_aged",
-  "accent": "syrian",
-  "language": "ar",
-  "locale": null,
-  "descriptive": "professional",
-  "use_case": "advertisement",
-  "category": "professional",
-  "description": "A clear, warm male voice speaking natural Levantine Arabic. Conversational and steady, with a friendly tone. Suitable for narration, explainers, and everyday dialogue.",
-  "cloned_by_count": 2601,
-  "usage_character_count_1y": 3149528,
-  "free_users_allowed": true,
-  "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/7097f6f03dd242078ee87989353cf214/voices/G1S5GeMHqTltMO57mRYa/fa9a3869-187f-4441-9eb1-607850d1b62a.mp3",
-  "verified_languages": [
-   {
-    "language": "ar",
-    "model_id": "eleven_v4",
-    "accent": "syrian",
-    "locale": null,
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/7097f6f03dd242078ee87989353cf214/voices/G1S5GeMHqTltMO57mRYa/fa9a3869-187f-4441-9eb1-607850d1b62a.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_eval",
-    "accent": "syrian",
-    "locale": null,
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/7097f6f03dd242078ee87989353cf214/voices/G1S5GeMHqTltMO57mRYa/fa9a3869-187f-4441-9eb1-607850d1b62a.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_exp",
-    "accent": "syrian",
-    "locale": null,
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/7097f6f03dd242078ee87989353cf214/voices/G1S5GeMHqTltMO57mRYa/fa9a3869-187f-4441-9eb1-607850d1b62a.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_hq",
-    "accent": "syrian",
-    "locale": null,
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/7097f6f03dd242078ee87989353cf214/voices/G1S5GeMHqTltMO57mRYa/fa9a3869-187f-4441-9eb1-607850d1b62a.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_post_trained",
-    "accent": "syrian",
-    "locale": null,
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/7097f6f03dd242078ee87989353cf214/voices/G1S5GeMHqTltMO57mRYa/fa9a3869-187f-4441-9eb1-607850d1b62a.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_turbo",
-    "accent": "syrian",
-    "locale": null,
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/7097f6f03dd242078ee87989353cf214/voices/G1S5GeMHqTltMO57mRYa/fa9a3869-187f-4441-9eb1-607850d1b62a.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_turbo_exp",
-    "accent": "syrian",
-    "locale": null,
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/7097f6f03dd242078ee87989353cf214/voices/G1S5GeMHqTltMO57mRYa/fa9a3869-187f-4441-9eb1-607850d1b62a.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_turbo_v2_5",
-    "accent": "syrian",
-    "locale": null,
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/7097f6f03dd242078ee87989353cf214/voices/G1S5GeMHqTltMO57mRYa/fa9a3869-187f-4441-9eb1-607850d1b62a.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_flash_v2_5",
-    "accent": "syrian",
-    "locale": null,
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/7097f6f03dd242078ee87989353cf214/voices/G1S5GeMHqTltMO57mRYa/fa9a3869-187f-4441-9eb1-607850d1b62a.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_flash_v2_5_exp",
-    "accent": "syrian",
-    "locale": null,
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/7097f6f03dd242078ee87989353cf214/voices/G1S5GeMHqTltMO57mRYa/fa9a3869-187f-4441-9eb1-607850d1b62a.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_turbo_v2_5_exp",
-    "accent": "syrian",
-    "locale": null,
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/7097f6f03dd242078ee87989353cf214/voices/G1S5GeMHqTltMO57mRYa/fa9a3869-187f-4441-9eb1-607850d1b62a.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v2_5_flash",
-    "accent": "syrian",
-    "locale": null,
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/7097f6f03dd242078ee87989353cf214/voices/G1S5GeMHqTltMO57mRYa/fa9a3869-187f-4441-9eb1-607850d1b62a.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_multilingual_v2",
-    "accent": "syrian",
-    "locale": null,
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/7097f6f03dd242078ee87989353cf214/voices/G1S5GeMHqTltMO57mRYa/fa9a3869-187f-4441-9eb1-607850d1b62a.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_multilingual_v2_exp",
-    "accent": "syrian",
-    "locale": null,
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/7097f6f03dd242078ee87989353cf214/voices/G1S5GeMHqTltMO57mRYa/fa9a3869-187f-4441-9eb1-607850d1b62a.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_storytel_v2",
-    "accent": "syrian",
-    "locale": null,
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/7097f6f03dd242078ee87989353cf214/voices/G1S5GeMHqTltMO57mRYa/fa9a3869-187f-4441-9eb1-607850d1b62a.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_multilingual_sts_v2",
-    "accent": "syrian",
-    "locale": null,
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/7097f6f03dd242078ee87989353cf214/voices/G1S5GeMHqTltMO57mRYa/fa9a3869-187f-4441-9eb1-607850d1b62a.mp3"
    }
   ]
  },
@@ -41354,110 +41326,6 @@
     "accent": "vi-northern",
     "locale": null,
     "preview_url": "https://api.us.elevenlabs.io/v1/voices/BrKeRgI6Ivb2zWjD6qte/previews/audio?payload=eyJraW5kIjoidmVyaWZpZWRfbGFuZ3VhZ2UiLCJsYW5ndWFnZSI6InZpIiwibW9kZWxfaWQiOiJlbGV2ZW5fdHVyYm9fdjJfNSJ9"
-   }
-  ]
- },
- {
-  "name": "Ali - Saudi Arabic ",
-  "voice_id": "Hvlnv5DwiIO2CQ6oYMZ3",
-  "public_owner_id": "7a8972513ae4b3ff43b7986229e2b25ace21839a73ac1f2fff9c0df10371ffca",
-  "gender": "male",
-  "age": "middle_aged",
-  "accent": "saudi",
-  "language": "ar",
-  "locale": "ar-SA",
-  "descriptive": "casual",
-  "use_case": "conversational",
-  "category": "professional",
-  "description": "Professional Saudi Arabic voice with a warm, confident, and expressive tone. Suitable for storytelling, business presentations, conversational content, and emotional delivery. The voice naturally shifts between energetic, thoughtful, humorous, and serious moments, with clear pronunciation and authentic human emotion. Ideal for AI assistants, podcasts, commercials, cinematic narration, and premium Arabic content creation.",
-  "cloned_by_count": 15094,
-  "usage_character_count_1y": 30094892,
-  "free_users_allowed": true,
-  "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/3ac30f84d0bc4df788cd4eb1935fd02a/voices/Hvlnv5DwiIO2CQ6oYMZ3/b5522d28-85f8-404e-a0c5-adfed2f30a4b.mp3",
-  "verified_languages": [
-   {
-    "language": "ar",
-    "model_id": "eleven_multilingual_v2",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/3ac30f84d0bc4df788cd4eb1935fd02a/voices/Hvlnv5DwiIO2CQ6oYMZ3/b5522d28-85f8-404e-a0c5-adfed2f30a4b.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_turbo_v2_5",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/3ac30f84d0bc4df788cd4eb1935fd02a/voices/Hvlnv5DwiIO2CQ6oYMZ3/b5522d28-85f8-404e-a0c5-adfed2f30a4b.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v2_5_flash",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/3ac30f84d0bc4df788cd4eb1935fd02a/voices/Hvlnv5DwiIO2CQ6oYMZ3/b5522d28-85f8-404e-a0c5-adfed2f30a4b.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_flash_v2_5",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/3ac30f84d0bc4df788cd4eb1935fd02a/voices/Hvlnv5DwiIO2CQ6oYMZ3/b5522d28-85f8-404e-a0c5-adfed2f30a4b.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_multilingual_sts_v2",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/3ac30f84d0bc4df788cd4eb1935fd02a/voices/Hvlnv5DwiIO2CQ6oYMZ3/b5522d28-85f8-404e-a0c5-adfed2f30a4b.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/3ac30f84d0bc4df788cd4eb1935fd02a/voices/Hvlnv5DwiIO2CQ6oYMZ3/b5522d28-85f8-404e-a0c5-adfed2f30a4b.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_eval",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/3ac30f84d0bc4df788cd4eb1935fd02a/voices/Hvlnv5DwiIO2CQ6oYMZ3/b5522d28-85f8-404e-a0c5-adfed2f30a4b.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_exp",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/3ac30f84d0bc4df788cd4eb1935fd02a/voices/Hvlnv5DwiIO2CQ6oYMZ3/b5522d28-85f8-404e-a0c5-adfed2f30a4b.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_hq",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/3ac30f84d0bc4df788cd4eb1935fd02a/voices/Hvlnv5DwiIO2CQ6oYMZ3/b5522d28-85f8-404e-a0c5-adfed2f30a4b.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_post_trained",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/3ac30f84d0bc4df788cd4eb1935fd02a/voices/Hvlnv5DwiIO2CQ6oYMZ3/b5522d28-85f8-404e-a0c5-adfed2f30a4b.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_turbo",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/3ac30f84d0bc4df788cd4eb1935fd02a/voices/Hvlnv5DwiIO2CQ6oYMZ3/b5522d28-85f8-404e-a0c5-adfed2f30a4b.mp3"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_turbo_exp",
-    "accent": "saudi",
-    "locale": "ar-SA",
-    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/3ac30f84d0bc4df788cd4eb1935fd02a/voices/Hvlnv5DwiIO2CQ6oYMZ3/b5522d28-85f8-404e-a0c5-adfed2f30a4b.mp3"
    }
   ]
  },
@@ -64986,8 +64854,8 @@
   "use_case": "informative_educational",
   "category": "professional",
   "description": "Ideal for Informative and educational content.",
-  "cloned_by_count": 1399,
-  "usage_character_count_1y": 4253800,
+  "cloned_by_count": 1407,
+  "usage_character_count_1y": 4261957,
   "free_users_allowed": true,
   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/18e714bcc41d41ce9365796591c4218b/voices/kIybghJkLIe04WclQHIw/9cb78b65-3aea-4fad-be69-a7b1bf63ccb1.mp3",
   "verified_languages": [
@@ -85466,8 +85334,8 @@
   "use_case": "social_media",
   "category": "high_quality",
   "description": "Professionally recorded. Confident, friendly Saudi voice with a clear, modern delivery. It stays natural at conversational pace and moves smoothly between upbeat and serious. Good for ads, explainers, apps and customer servic etc…",
-  "cloned_by_count": 5604,
-  "usage_character_count_1y": 8450884,
+  "cloned_by_count": 5640,
+  "usage_character_count_1y": 8522361,
   "free_users_allowed": true,
   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/eeb28178710e448b866338c2043b434a/voices/A1VLsOu7q0yD5h6JNUAt/IDIvabwAFRG6t0pmI9lU.mp3",
   "verified_languages": [
