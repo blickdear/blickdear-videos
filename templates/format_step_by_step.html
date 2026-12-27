@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<!-- FORMAT step_by_step («خطوة بخطوة»), approved by Sultan 27.12.2026 (video 2026-12-27_brueckentage-2027). Build with templates/reference_build.py adapted: J = local job copy, auto row clicks removed (all clicks/pops/dings in data-sfx), hook cash at H[0]+3.65 (when the voice says the number), 2nd hook chip pop at TA2V. Each info scene: .steps tracker (done ✓ green, .st.cur yellow → turns ✓ at the scene data-tick, ding there), German term title + Arabic meaning, calendar cells .c (we/fe/ur = weekend/holiday/vacation) popping in at data-at, chip formula .fx, cards .card, sections .sec.g/.sec.rd. data-at times from silencedetect of each clip (+0.25 s lead-in). -->
+<meta charset="utf-8">
+<style>
+@font-face{font-family:C;font-weight:600;src:url(../fonts/fontsource-cairo-5.3.0/files/cairo-arabic-600-normal.woff2);unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F;}
+@font-face{font-family:C;font-weight:600;src:url(../fonts/fontsource-cairo-5.3.0/files/cairo-latin-600-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2192;}
+@font-face{font-family:C;font-weight:900;src:url(../fonts/fontsource-cairo-5.3.0/files/cairo-arabic-900-normal.woff2);unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F;}
+@font-face{font-family:C;font-weight:900;src:url(../fonts/fontsource-cairo-5.3.0/files/cairo-latin-900-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2192;}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0b1020}
+body{font-family:C,sans-serif;color:#fff;position:relative}
+#bg{position:absolute;inset:0;background:radial-gradient(1200px 900px at 80% 10%,#1c2a55 0%,rgba(11,16,32,0) 60%),radial-gradient(900px 900px at 10% 95%,#3a1420 0%,rgba(11,16,32,0) 60%),#0b1020}
+#grid{position:absolute;inset:-200px;background-image:linear-gradient(rgba(255,255,255,.04) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.04) 2px,transparent 2px);background-size:90px 90px}
+.flag{position:absolute;left:0;right:0;height:14px;display:flex;direction:ltr}
+.flag i{flex:1}
+.flag i:nth-child(1){background:#111}.flag i:nth-child(2){background:#dd1c1c}.flag i:nth-child(3){background:#ffcc00}
+#top{top:0}
+#brand{position:absolute;top:230px;right:170px;left:80px;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:40px;color:#c9d2ea}
+#brand b{font-weight:900;color:#fff;font-size:46px}
+#brand .h{direction:ltr;color:#ffcc00}
+#prog{position:absolute;top:320px;right:170px;left:80px;display:flex;gap:16px}
+#prog div{flex:1;height:10px;border-radius:6px;background:rgba(255,255,255,.15);overflow:hidden}
+#prog div span{display:block;height:100%;width:0;background:#ffcc00}
+.scene{position:absolute;inset:0;opacity:0}
+.center{position:absolute;left:70px;right:160px;top:370px;bottom:450px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.kicker{font-size:50px;font-weight:600;color:#ffcc00}
+.sub{font-size:84px;font-weight:900;line-height:1.3}
+.title{font-size:82px;font-weight:900;line-height:1.2}
+.de{font-size:42px;font-weight:600;color:#9fb0d8;direction:ltr;margin-top:6px}
+.chips{display:flex;gap:18px;direction:ltr;margin:34px 0 10px;flex-wrap:wrap;justify-content:center}
+.chips span{font-size:46px;font-weight:900;padding:8px 30px;border-radius:22px;background:rgba(255,255,255,.08);border:3px solid rgba(255,255,255,.18)}
+.alarm{display:inline-block;margin-top:30px;background:#dd1c1c;border-radius:26px;padding:12px 36px;font-size:50px;font-weight:900;white-space:nowrap}
+.list{margin-top:36px;width:100%;background:rgba(255,255,255,.06);border:3px solid rgba(255,255,255,.12);border-radius:40px;padding:14px 34px}
+.r{display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:2px solid rgba(255,255,255,.1)}
+.r:last-child{border-bottom:0}
+.r .n{font-size:52px;font-weight:900;text-align:right;line-height:1.2}
+.r .n small{display:block;font-size:34px;font-weight:600;color:#9fb0d8}
+.lt{direction:ltr;unicode-bidi:isolate}
+.d{direction:ltr;font-size:60px;font-weight:900;color:#ffcc00;white-space:nowrap}
+.d small{font-size:34px;color:#c9d2ea;font-weight:600}
+.d.red{color:#ff5a5a}
+/* RULE (Sultan 20.12.2026): .d is direction:ltr for formulas/numbers only. Any value that contains Arabic words MUST get class "ar" (rtl) so the reading order is right: "حتى 14:00" (حتى first), "3 أرباع سنة" (3 first). Wrap Latin/number parts in .lt. Same rule for stories and all other images. */
+.d.ar{direction:rtl}
+.d.gone{color:#8d97b3;text-decoration:line-through;text-decoration-color:#dd1c1c;text-decoration-thickness:8px}
+.status{margin-top:36px;font-size:44px;font-weight:600;padding:14px 40px;border-radius:60px;display:inline-flex;align-items:center;gap:18px;line-height:1.3}
+.status.ok{background:rgba(46,204,113,.16);color:#5fe39a;border:3px solid rgba(95,227,154,.5)}
+.status.wait{background:rgba(255,204,0,.12);color:#ffd84d;border:3px solid rgba(255,216,77,.5)}
+.status.bad{background:rgba(221,28,28,.16);color:#ff7b7b;border:3px solid rgba(255,107,107,.5)}
+.dot{width:22px;height:22px;border-radius:11px;background:currentColor;flex:none}
+.tip{display:flex;align-items:center;gap:30px;text-align:right;padding:28px 0;border-bottom:2px solid rgba(255,255,255,.1)}
+.tip:last-child{border-bottom:0}
+.tip .i{flex:none;width:96px;height:96px;border-radius:48px;background:#ffcc00;color:#0b1020;font-size:56px;font-weight:900;display:flex;align-items:center;justify-content:center}
+.tip .t{font-size:46px;font-weight:900;line-height:1.35}
+.tip .t small{display:block;font-size:34px;font-weight:600;color:#9fb0d8}
+#src{position:absolute;bottom:360px;left:80px;right:170px;text-align:center;font-size:30px;font-weight:600;color:#7f8bab}
+#ai{position:absolute;bottom:310px;left:80px;right:170px;text-align:center;font-size:30px;font-weight:600;color:#5d678a}
+.handle{direction:ltr;font-size:96px;font-weight:900;color:#ffcc00;margin:18px 0}
+.cta{font-size:56px;font-weight:600;color:#c9d2ea;line-height:1.5}
+.fixed{font-size:60px;font-weight:900;line-height:1.45;margin-top:46px}
+.plat{direction:ltr;font-size:44px;font-weight:600;color:#c9d2ea}
+
+.hk{position:absolute;inset:0}
+.q{font-size:100px;font-weight:900;line-height:1.25}
+.q2{font-size:66px;font-weight:600;color:#c9d2ea;margin-top:10px}
+.pair{display:flex;gap:30px;margin-top:60px}
+.pc{white-space:nowrap;font-size:64px;font-weight:900;padding:24px 44px;border-radius:40px;display:inline-block}
+.pc.pay{background:#dd1c1c}.pc.get{background:#2ecc71;color:#0b1020}
+.date{display:inline-block;font-size:60px;font-weight:900;background:#ffcc00;color:#0b1020;border-radius:30px;padding:10px 40px}
+.big{direction:ltr;font-size:340px;font-weight:900;color:#ffcc00;line-height:1.05;display:inline-block}
+.lbl{font-size:80px;font-weight:900;line-height:1.25}
+.qs{display:flex;flex-direction:column;gap:24px;margin-top:44px;width:100%}
+.qq{font-size:58px;font-weight:900;background:rgba(255,255,255,.08);border:3px solid rgba(255,255,255,.18);border-radius:34px;padding:16px 36px;text-align:right}
+</style>
+<style>
+/* step_by_step format («خطوة بخطوة»), BlickDeAr 27.12.2026: step tracker per scene (done ✓ green, current yellow, tick + ding at data-tick), calendar cells (.cal .c) that pop in at data-at, chips formula, rows with data-at. All clicks/dings come from data-sfx. */
+#s1 .center,#s2 .center,#s3 .center,#s4 .center{justify-content:flex-start;top:385px}
+#src{font-size:28px;white-space:nowrap}
+.steps{display:flex;gap:14px;justify-content:center;align-items:center;margin-bottom:8px}
+.st{width:64px;height:64px;border-radius:32px;font-size:36px;font-weight:900;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.08);border:3px solid rgba(255,255,255,.2);color:#8d97b3}
+.st.done{background:#2ecc71;border-color:#2ecc71;color:#0b1020}
+.st.cur{background:#ffcc00;border-color:#ffcc00;color:#0b1020}
+.stl{width:34px;height:4px;background:rgba(255,255,255,.18);border-radius:2px}
+.cal{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;width:100%;margin-top:26px}
+.c{width:98px;height:104px;border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:rgba(255,255,255,.07);border:3px solid rgba(255,255,255,.14)}
+.c b{font-size:24px;font-weight:600;color:#9fb0d8;line-height:1.1}
+.c i{font-style:normal;font-size:38px;font-weight:900;direction:ltr;line-height:1.15}
+.c.we{background:rgba(120,140,190,.18);border-color:rgba(160,180,230,.35)}
+.c.fe{background:#dd1c1c;border-color:#ff6b6b}.c.fe b{color:#ffd0d0}
+.c.ur{background:#ffcc00;border-color:#ffe066;color:#0b1020}.c.ur b{color:#3a3000}
+.leg{display:flex;gap:26px;justify-content:center;margin-top:16px;font-size:32px;font-weight:600;color:#c9d2ea}
+.leg span:before{content:"";display:inline-block;width:26px;height:26px;border-radius:7px;margin-left:10px;vertical-align:-4px;background:var(--k)}
+.fx{display:flex;gap:12px;align-items:center;justify-content:center;margin-top:24px;flex-wrap:nowrap}
+.fx .k{font-size:38px;font-weight:900;padding:8px 20px;border-radius:20px;background:rgba(255,255,255,.08);border:3px solid rgba(255,255,255,.18);white-space:nowrap}
+.fx .op{font-size:44px;font-weight:900;color:#9fb0d8}
+.fx .res{background:#ffcc00;color:#0b1020;border-color:#ffcc00;font-size:46px}
+.res2{margin-top:22px;display:inline-flex;align-items:center;gap:22px;font-size:54px;font-weight:900;background:rgba(255,204,0,.12);border:4px solid rgba(255,204,0,.6);border-radius:34px;padding:10px 38px;white-space:nowrap}
+.res2 .y{color:#ffcc00}
+.card{width:100%;margin-top:20px;background:rgba(255,255,255,.06);border:3px solid rgba(255,255,255,.14);border-radius:36px;padding:14px 24px 16px}
+.card .hd{display:flex;justify-content:space-between;align-items:center}
+.card .nm{text-align:right}
+.card .nm .g{font-size:60px;font-weight:900;color:#ffcc00;direction:ltr;unicode-bidi:isolate;display:block;line-height:1.1}
+.card .nm small{font-size:31px;font-weight:600;color:#c9d2ea;white-space:nowrap}
+.card .dl{font-size:46px;font-weight:900;white-space:nowrap}
+.card .dl .y{color:#ffcc00}
+.card .cal{margin-top:10px;gap:5px;flex-wrap:nowrap}
+.card .c{width:78px;height:80px;border-radius:12px}
+.card .c b{font-size:20px}.card .c i{font-size:30px}
+.sec{width:100%;margin-top:24px;border-radius:32px;padding:14px 28px 18px;text-align:right}
+.sec.g{background:rgba(46,204,113,.10);border:3px solid rgba(95,227,154,.45)}
+.sec.rd{background:rgba(221,28,28,.12);border:3px solid rgba(255,107,107,.5)}
+.sec .h{font-size:42px;font-weight:900}
+.sec.g .h{color:#5fe39a}.sec.rd .h{color:#ff7b7b}
+.sec .row{display:flex;justify-content:space-between;align-items:center;margin-top:8px}
+.sec .row .n{font-size:44px;font-weight:900;line-height:1.2}
+.sec .row .n small{display:block;white-space:nowrap;font-size:30px;font-weight:600;color:#9fb0d8}
+.chip{font-size:34px;font-weight:900;padding:6px 18px;border-radius:18px;background:rgba(255,255,255,.1);white-space:nowrap}
+.chs{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.chs .chip.x{font-size:31px;padding:6px 14px;background:rgba(221,28,28,.25);border:2px solid rgba(255,107,107,.6)}
+.ex{display:inline-block;background:#ffcc00;color:#0b1020;font-size:32px;font-weight:900;padding:0 18px;border-radius:14px;margin-left:10px;vertical-align:middle}
+.r .n{font-size:46px}
+.d{font-size:56px}
+.pc.yes{background:#2ecc71;color:#0b1020}.pc.no{background:#ffcc00;color:#0b1020}
+</style>
+</head>
+<body>
+<div id="bg"></div><div id="grid"></div>
+<div class="flag" id="top"><i></i><i></i><i></i></div>
+<div id="brand"><span><b>عين على ألمانيا</b></span><span class="h">@blickdear</span></div>
+<div id="prog"><div><span></span></div><div><span></span></div><div><span></span></div><div><span></span></div><div><span></span></div></div>
+
+<!-- 0 hook: A question / B big number / C title card -->
+<div class="scene" id="s0">
+ <div class="hk" id="hA"><div class="center">
+  <div class="q">هل خطّطتَ<br>لإجازاتك في <span class="lt">2027</span>؟</div>
+  <div class="q2" id="a2">أم ليس بعد؟</div>
+  <div class="pair"><span class="pc yes" id="pay">✅ نعم</span><span class="pc no" id="get">⏳ ليس بعد</span></div>
+ </div></div>
+ <div class="hk" id="hB"><div class="center">
+  <div class="date" style="white-space:nowrap">🐣 <span class="lt">Ostern 2027</span></div>
+  <div class="big" id="num">8</div>
+  <div style="position:relative;width:100%;height:220px">
+   <div class="lbl" id="b0" style="position:absolute;left:0;right:0;top:0">أيام إجازة فقط…</div>
+   <div class="lbl" id="b1" style="position:absolute;left:0;right:0;top:0">يوماً من العطلة<br><span style="color:#ffcc00;font-size:64px">مقابل <span class="lt">8</span> أيام إجازة فقط</span></div>
+  </div>
+ </div></div>
+ <div class="hk" id="hC"><div class="center">
+  <div class="kicker">🗓️ إجازات <span class="lt">2027</span> · خطوة بخطوة</div>
+  <div class="title lt" style="font-size:124px;color:#ffcc00;margin-top:6px">Brückentage</div>
+  <div class="title" style="font-size:84px">أيام الجسر <span class="lt" style="color:#ffcc00">2027</span></div>
+  <div class="de">Ostern · Pfingsten · Feiertage · Urlaubsantrag</div>
+  <div class="qs">
+    <div class="qq" id="c1">🐣 <span class="lt">16</span> يوماً مقابل <span class="lt">8</span>؟</div>
+    <div class="qq" id="c2">🌸 أفضل أيام مايو؟</div>
+    <div class="qq" id="c3" style="border-color:#dd1c1c">📝 متى تقدّم طلب الإجازة؟</div>
+  </div>
+ </div></div>
+</div>
+
+<!-- 1 Ostern -->
+<div class="scene" id="s1" data-tick="15.9" data-sfx='[[3.9,"click"],[6.1,"pop"],[9.6,"click"],[13.4,"pop"],[15.9,"ding"]]'><div class="center">
+  <div class="steps"><div class="st cur">1</div><i class="stl"></i><div class="st">2</div><i class="stl"></i><div class="st">3</div><i class="stl"></i><div class="st">4</div></div>
+  <div class="kicker">الخطوة الأولى · وهي الأقوى</div>
+  <div class="title lt" style="font-size:112px;color:#ffcc00;line-height:1.1">Ostern</div>
+  <div class="sub" style="font-size:56px">عيد الفصح</div>
+  <div class="cal" id="cal1">
+   <div class="c we" data-at="3.90"><b>سبت</b><i>20.3</i></div><div class="c we" data-at="3.96"><b>أحد</b><i>21.3</i></div><div class="c ur" data-at="9.60"><b>اثنين</b><i>22.3</i></div><div class="c ur" data-at="9.66"><b>ثلاثاء</b><i>23.3</i></div><div class="c ur" data-at="9.72"><b>أربعاء</b><i>24.3</i></div><div class="c ur" data-at="9.78"><b>خميس</b><i>25.3</i></div><div class="c fe" data-at="6.10"><b>جمعة</b><i>26.3</i></div><div class="c we" data-at="4.02"><b>سبت</b><i>27.3</i></div>
+   <div class="c we" data-at="4.08"><b>أحد</b><i>28.3</i></div><div class="c fe" data-at="6.16"><b>اثنين</b><i>29.3</i></div><div class="c ur" data-at="9.84"><b>ثلاثاء</b><i>30.3</i></div><div class="c ur" data-at="9.90"><b>أربعاء</b><i>31.3</i></div><div class="c ur" data-at="9.96"><b>خميس</b><i>1.4</i></div><div class="c ur" data-at="10.02"><b>جمعة</b><i>2.4</i></div><div class="c we" data-at="4.14"><b>سبت</b><i>3.4</i></div><div class="c we" data-at="4.20"><b>أحد</b><i>4.4</i></div>
+  </div>
+  <div class="leg" data-at="6.10"><span style="--k:#dd1c1c">عيد رسمي</span><span style="--k:#ffcc00">إجازة</span><span style="--k:rgba(160,180,230,.55)">سبت وأحد</span></div>
+  <div class="fx" data-at="13.40">
+   <span class="k"><span class="lt">8</span> إجازة</span><span class="op">+</span><span class="k"><span class="lt">2</span> عيد</span><span class="op">+</span><span class="k"><span class="lt">6</span> سبت وأحد</span><span class="op">=</span><span class="k res"><span class="cu" data-from="0" data-to="16" data-suf="">16</span> يوماً</span>
+  </div>
+  <div class="de" data-at="13.40" style="font-size:36px;margin-top:14px">20.3. – 4.4.2027 · Karfreitag · Ostermontag</div>
+</div></div>
+
+<!-- 2 Mai: Christi Himmelfahrt + Pfingsten -->
+<div class="scene" id="s2" data-tick="14.0" data-sfx='[[2.9,"click"],[7.3,"pop"],[9.5,"click"],[14.0,"ding"]]'><div class="center">
+  <div class="steps"><div class="st done">✓</div><i class="stl"></i><div class="st cur">2</div><i class="stl"></i><div class="st">3</div><i class="stl"></i><div class="st">4</div></div>
+  <div class="kicker">الخطوة الثانية · شهر مايو</div>
+  <div class="title lt" style="font-size:100px;color:#ffcc00;line-height:1.1">Mai 2027</div>
+  <div class="sub" style="font-size:52px">عيدان… وعطلتان طويلتان</div>
+  <div class="card" data-at="2.9">
+   <div class="hd"><div class="nm"><span class="g">Christi Himmelfahrt</span><small>عيد الصعود · الخميس <span class="lt">6.5.</span></small></div></div>
+   <div style="display:flex;align-items:center;justify-content:space-between;margin-top:10px"><div class="cal" style="width:auto;margin-top:0"><div class="c fe"><b>خميس</b><i>6.5</i></div><div class="c ur"><b>جمعة</b><i>7.5</i></div><div class="c we"><b>سبت</b><i>8.5</i></div><div class="c we"><b>أحد</b><i>9.5</i></div></div><div class="res2" data-at="7.3" style="font-size:40px;margin-top:0;padding:8px 26px">يوم إجازة واحد ⬅ <span class="y"><span class="cu" data-from="0" data-to="4" data-suf="">4</span> أيام</span></div></div>
+  </div>
+  <div class="card" data-at="9.5">
+   <div class="hd"><div class="nm"><span class="g">Pfingsten</span><small>عيد العنصرة · الاثنين <span class="lt">17.5.</span></small></div><div class="res2" data-at="13.3" style="font-size:38px;margin-top:0;padding:8px 26px"><span class="lt">4</span> أيام إجازة ⬅ <span class="y"><span class="cu" data-from="0" data-to="9" data-suf="">9</span> أيام</span></div></div>
+   <div class="cal"><div class="c we"><b>سبت</b><i>15.5</i></div><div class="c we"><b>أحد</b><i>16.5</i></div><div class="c fe"><b>اثنين</b><i>17.5</i></div><div class="c ur"><b>ثلاثاء</b><i>18.5</i></div><div class="c ur"><b>أربعاء</b><i>19.5</i></div><div class="c ur"><b>خميس</b><i>20.5</i></div><div class="c ur"><b>جمعة</b><i>21.5</i></div><div class="c we"><b>سبت</b><i>22.5</i></div><div class="c we"><b>أحد</b><i>23.5</i></div></div>
+  </div>
+</div></div>
+
+<!-- 3 Feiertage -->
+<div class="scene" id="s3" data-tick="25.6" data-sfx='[[6.85,"click"],[15.3,"click"],[17.1,"lowpop"],[18.25,"click"],[23.3,"pop"],[25.6,"ding"]]'><div class="center">
+  <div class="steps"><div class="st done">✓</div><i class="stl"></i><div class="st done">✓</div><i class="stl"></i><div class="st cur">3</div><i class="stl"></i><div class="st">4</div></div>
+  <div class="kicker">الخطوة الثالثة · ولايتك</div>
+  <div class="title lt" style="font-size:108px;color:#ffcc00;line-height:1.1">Feiertage</div>
+  <div class="sub" style="font-size:52px">الأعياد الرسمية في ولايتك</div>
+  <div class="sec g" data-at="6.85">
+   <div class="h">👍 من يحصل على أكثر؟ الجنوب والغرب</div>
+   <div class="row"><span class="n"><span class="ex">مثال</span><span class="lt">Fronleichnam</span><small>عيد القربان · يوم إجازة واحد ⬅ <span class="lt">4</span> أيام</small></span><span class="d ar">الخميس <span class="lt">27.5.</span></span></div>
+   <div class="chs" style="direction:ltr;justify-content:flex-end"><span class="chip">BW</span><span class="chip">BY</span><span class="chip">HE</span><span class="chip">NRW</span><span class="chip">RP</span><span class="chip">SL</span></div>
+  </div>
+  <div class="sec rd" data-at="15.3">
+   <div class="h">👎 ومن يحصل على أقل؟ الجميع</div>
+   <div class="chs" data-at="18.25"><span class="chip x">سبت <span class="lt">1.5.</span></span><span class="chip x">أحد <span class="lt">3.10.</span></span><span class="chip x">سبت <span class="lt">25.12.</span></span><span class="chip x">أحد <span class="lt">26.12.</span></span></div>
+   <div class="row" data-at="23.3" style="margin-top:12px"><span class="n">❌ لا يوم بديل في ألمانيا<small>أيام العمل في <span class="lt">2027</span>: الأعلى منذ <span class="lt">2004</span></small></span><span class="d"><span class="cu" data-from="240" data-to="251.8" data-dec="1" data-suf="">251,8</span></span></div>
+  </div>
+</div></div>
+
+<!-- 4 Urlaubsantrag -->
+<div class="scene" id="s4" data-tick="16.9" data-sfx='[[5.6,"click"],[7.5,"click"],[13.2,"click"],[16.9,"ding"]]'><div class="center">
+  <div class="steps"><div class="st done">✓</div><i class="stl"></i><div class="st done">✓</div><i class="stl"></i><div class="st done">✓</div><i class="stl"></i><div class="st cur">4</div></div>
+  <div class="kicker">الخطوة الأخيرة · الآن</div>
+  <div class="title lt" style="font-size:104px;color:#ffcc00;line-height:1.1">Urlaubsantrag</div>
+  <div class="sub" style="font-size:54px">طلب الإجازة</div>
+  <div class="list">
+    <div class="r" data-at="5.6"><span class="n">📝 قدّمه الآن</span><span class="d ar">قبل زملائك</span></div>
+    <div class="r" data-at="7.5"><span class="n">الحد الأدنى بالقانون<small><span class="lt">BUrlG</span> · عند <span class="lt">5</span> أيام عمل في الأسبوع</small></span><span class="d ar"><span class="cu" data-from="0" data-to="20" data-suf="">20</span> يوماً</span></div>
+    <div class="r" data-at="13.2"><span class="n">المدير يراعي رغبتك<small><span class="lt">§ 7 BUrlG</span></small></span><span class="d ar" style="font-size:44px">إلا لأسباب مهمة</span></div>
+  </div>
+</div></div>
+
+<!-- 5 CTA -->
+<div class="scene" id="s5" data-sfx='[[13.05,"click"],[13.89,"click"],[15.15,"click"],[15.25,"ding"]]'><div class="center">
+  <div class="sub" style="font-size:60px">هل تأخذ إجازتك الكبيرة<br>في الصيف؟</div>
+  <div class="cta" style="margin-top:10px">أم في عيد الفصح؟<br>اكتب لنا في التعليقات 👇</div>
+  <div class="fixed" style="margin-top:30px">تابعنا على جميع المنصات<br>لتعرف حقوقك وكل جديد<br>في ألمانيا… <span style="color:#ffcc00">بالعربي</span></div>
+  <div class="handle">@blickdear</div>
+  <div class="plat">TikTok • Instagram • Facebook • YouTube</div>
+  <div id="sf" data-clicks="13.05,13.89,15.15" style="display:flex;gap:18px;justify-content:center;margin-top:26px;opacity:0">
+    <div class="btn" style="font-size:40px;font-weight:900;padding:10px 30px;border-radius:50px;" data-off="🔖 احفظ" data-on="✓ محفوظ" data-c0="rgba(255,255,255,.12)" data-c1="#ffcc00" data-t1="#0b1020">🔖 احفظ</div>
+    <div class="btn" style="font-size:40px;font-weight:900;padding:10px 30px;border-radius:50px;" data-off="📤 انشُره" data-on="✓ تم النشر" data-c0="rgba(255,255,255,.12)" data-c1="#2f7cf6" data-t1="#fff">📤 انشُره</div>
+    <div class="btn" style="font-size:40px;font-weight:900;padding:10px 30px;border-radius:50px;" data-off="＋ تابِعنا" data-on="✓ تتابعنا" data-c0="#dd1c1c" data-c1="#1fa863" data-t1="#fff">＋ تابِعنا</div>
+  </div>
+</div></div>
+
+<div id="follow" style="position:absolute;left:0;right:160px;top:1340px;display:flex;justify-content:center;opacity:0"><div style="background:#fe2c55;color:#fff;font-weight:900;font-size:54px;padding:14px 46px;border-radius:60px;box-shadow:0 10px 40px rgba(254,44,85,.45)">＋ تابِعنا <span class="lt">@blickdear</span></div></div>
+
+<svg id="cur" width="70" height="90" viewBox="0 0 24 30" style="position:absolute;left:0;top:0;opacity:0;z-index:50;filter:drop-shadow(0 4px 8px rgba(0,0,0,.6))"><path d="M2 2 L2 24 L8 18 L12 28 L16 26 L12 17 L20 17 Z" fill="#fff" stroke="#0b1020" stroke-width="1.6"/></svg>
+<div id="src">المصادر: <span class="lt">ADAC · Destatis · Karrierebibel · BUrlG</span></div>
+<div id="ai">محتوى مُعدّ بمساعدة الذكاء الاصطناعي</div>
+<div class="flag" style="bottom:0"><i></i><i></i><i></i></div>
+
+<script>
+let MB=[0,0];
+const H=[4.8, 8.0, 14.0];
+const S=[[0,14.5],[14.5,40],[40,58],[58,82],[82,102],[102,120]];
+const ease=x=>x<0?0:x>1?1:1-Math.pow(1-x,3);
+const clamp=x=>Math.max(0,Math.min(1,x));
+const TA2V=2.75;
+
+function hook(t){
+  const A=document.getElementById('hA'),B=document.getElementById('hB'),C=document.getElementById('hC');
+  const pA=t<H[0]?clamp((H[0]-t)/0.15):0, pB=(t>=H[0]&&t<H[1])?Math.min(clamp((t-H[0])/0.15),clamp((H[1]-t)/0.15)):0, pC=t>=H[1]?clamp((t-H[1])/0.15):0;
+  A.style.opacity=t<0.001?1:pA; B.style.opacity=pB; C.style.opacity=pC;
+  A.style.transform=`scale(${1+0.04*ease(t/H[0])})`;
+  B.style.transform=`scale(${1.08-0.08*ease((t-H[0])/0.3)})`; C.style.transform=`scale(${1.06-0.06*ease((t-H[1])/0.3)})`;
+  const TA2=TA2V;
+  const a2=document.getElementById('a2');a2.style.opacity=t<0.001?1:Math.max(0.35,clamp((t-TA2)/0.2));
+  const pop=(e,lt)=>{if(lt<0){e.style.opacity=0.25;e.style.transform='scale(0.92)';return;}const p=ease(lt/0.35);e.style.opacity=Math.max(0.25,clamp(lt/0.12));e.style.transform=`scale(${0.92+0.08*p+0.12*Math.sin(Math.PI*clamp(lt/0.35))})`;};
+  const py=document.getElementById('pay'); if(t<0.001){py.style.opacity=1;py.style.transform='none';} else pop(py,t);
+  pop(document.getElementById('get'),t-TA2);
+  const n=document.getElementById('num'),T0=H[0]+0.1,TC=H[0]+2.95,T1=H[0]+3.65,ln=t-T0;
+  n.style.opacity=clamp(ln/0.1); const pc=ease((t-TC)/(T1-TC)); n.textContent=t<TC?8:Math.round(8+8*pc);
+  n.style.color=t<TC?'#ffffff':'#ffcc00';
+  const pe=t-T1; n.style.transform=(pe>0&&pe<0.4)?`scale(${1+0.25*Math.sin(Math.PI*pe/0.4)})`:'none';
+  n.style.textShadow=(t>TC&&pe<0)?'0 0 40px rgba(255,204,0,.6)':'none';
+  document.getElementById('b0').style.opacity=clamp((t-T0-0.2)/0.25)*clamp(1-(t-TC)/0.2);
+  document.getElementById('src').style.opacity=t<H[1]?0:clamp((t-H[1])/0.3);
+  document.getElementById('b1').style.opacity=clamp((t-T1-0.1)/0.25);
+  const d0c=(S[0][1]-0.5)-(H[1]+0.1);
+  [['c1',H[1]+0.15],['c2',H[1]+0.1+0.36*d0c],['c3',H[1]+0.1+0.64*d0c]].forEach(([id,st])=>{const e=document.getElementById(id),p=ease((t-st)/0.35);e.style.opacity=clamp((t-st)/0.2);e.style.transform=`translateX(${(1-p)*-80}px)`;});
+}
+function cuStart(c){const r=c.closest('[data-at]');return r?+r.dataset.at+0.25:0.7;}
+window.render=function(t){
+  document.getElementById('grid').style.transform=`translateY(${-(t*12)%90}px)`;
+  S.forEach(([a,b],i)=>{
+    const el=document.getElementById('s'+i);
+    const lt=t-a;
+    let op=0;
+    if(t>=a&&t<b){op=Math.min(clamp(lt/0.35),clamp((b-t)/0.3)); if(i==0)op=clamp((b-t)/0.3); if(i==S.length-1)op=clamp(lt/0.35);}
+    el.style.opacity=op;
+    if(i>0){const z=clamp(lt/0.45);el.style.transform=`scale(${1.07-0.07*ease(z)})`;}
+    if(i==0){hook(t);return;}
+    const kids=[...el.querySelectorAll('.center > *')];
+    let j=0;
+    kids.forEach(k=>{
+      if(k.dataset.at!==undefined)return;
+      const p=ease((lt-0.12*j)/0.5);j++;k.style.transform=`translateY(${(1-p)*60}px)`;k.style.opacity=p;});
+    el.querySelectorAll('[data-at]').forEach(r=>{const d=lt-(+r.dataset.at);
+      if(r.classList.contains('c')){const p=ease(d/0.3);r.style.opacity=clamp(d/0.15);r.style.transform=`scale(${d<0?0.6:0.6+0.4*p+0.15*Math.sin(Math.PI*clamp(d/0.3))})`;return;}
+      const p=ease(d/0.45);r.style.opacity=p;r.style.transform=`translateX(${(1-p)*-80}px)`;});
+    /* step tracker: current step turns into a green ✓ at data-tick */
+    if(el.dataset.tick){const tk=+el.dataset.tick,cur=el.querySelector('.st.cur');const d=lt-tk;
+      if(d>=0){cur.textContent='✓';cur.style.background='#2ecc71';cur.style.borderColor='#2ecc71';cur.style.transform=`scale(${1+0.35*Math.sin(Math.PI*clamp(d/0.35))})`;}
+      else{cur.textContent=cur.dataset.n||(cur.dataset.n=cur.textContent);cur.style.background='';cur.style.borderColor='';cur.style.transform=`scale(${1+0.06*Math.sin(lt*6)})`;}}
+  });
+  const fl=document.getElementById('follow');const fp=Math.min(clamp((t-MB[0])/0.3),clamp((MB[1]-t)/0.3));fl.style.opacity=fp;fl.style.transform=`scale(${0.9+0.1*fp+0.03*Math.sin(t*8)*fp})`;
+  {const de=document.querySelector('#s1 .de');if(de&&fp>0)de.style.opacity=Math.min(parseFloat(de.style.opacity||1),1-fp);}
+  document.querySelectorAll('.cu').forEach(c=>{const sc=c.closest('.scene');const i=+sc.id.slice(1);if(i==0)return;const lt=t-S[i][0];const s0=cuStart(c);
+    const p=ease((lt-s0)/1.0);const f=+c.dataset.from,to=+c.dataset.to,dec=+(c.dataset.dec||0);const v0=f+(to-f)*p;const v=dec?v0:Math.round(v0);
+    const s=dec?Math.abs(v).toFixed(dec).replace('.',','):Math.abs(v).toString().replace(/\B(?=(\d{3})+(?!\d))/g,'.');
+    c.textContent=(c.dataset.sign?(v<0?'−':'+'):(v<0?'−':''))+s+c.dataset.suf;
+    c.style.textShadow=(p>0&&p<1)?'0 0 24px rgba(255,204,0,.55)':'none';
+    const pe=lt-(s0+1.0);
+    c.style.display='inline-block';c.style.direction='ltr';c.style.transform=(pe>0&&pe<0.35)?`scale(${1+0.22*Math.sin(Math.PI*pe/0.35)})`:'none';});
+  {const a=S[S.length-1][0],lt=t-a,sf=document.getElementById('sf'),cur=document.getElementById('cur');
+   const C=sf.dataset.clicks.split(',').map(Number),B=[...sf.querySelectorAll('.btn')];
+   sf.style.opacity=clamp((lt-(C[0]-1.6))/0.3);
+   const pts=B.map(b=>{const r=b.getBoundingClientRect();return [r.left+r.width*0.55,r.top+r.height*0.55];});
+   let P=[880,1750],t0=C[0]-1.2;
+   if(lt<C[0]-0.1){const k=ease((lt-t0)/0.9);P=[P[0]+(pts[0][0]-P[0])*k,P[1]+(pts[0][1]-P[1])*k];}
+   else{P=pts[0];for(let j=1;j<C.length;j++){const s0=C[j-1]+0.15,s1=C[j]-0.1;if(lt>=s0){const k=ease((lt-s0)/Math.max(0.2,s1-s0));P=[pts[j-1][0]+(pts[j][0]-pts[j-1][0])*k,pts[j-1][1]+(pts[j][1]-pts[j-1][1])*k];}}}
+   const last=C[C.length-1];
+   cur.style.opacity=lt>t0?Math.min(clamp((lt-t0)/0.2),clamp((last+2.5-lt)/0.3)):0;
+   const press=(x)=>(lt>x&&lt<x+0.15)?0.88:1;let pc=1;C.forEach(x=>pc*=press(x));
+   cur.style.transform=`translate(${P[0]-6}px,${P[1]-4}px) scale(${pc})`;
+   B.forEach((b,j)=>{const on=lt>=C[j];b.style.transform=`scale(${press(C[j])})`;b.textContent=on?b.dataset.on:b.dataset.off;
+     b.style.background=on?b.dataset.c1:b.dataset.c0;b.style.color=on?b.dataset.t1:'#fff';b.style.border='3px solid '+(on?b.dataset.c1:'rgba(255,255,255,.35)');});}
+  /* ai-note-end: AI note only in the final scene */ document.getElementById('ai').style.opacity=clamp((t-S[S.length-1][0])/0.4); if(t>=S[0][1]) document.getElementById('src').style.opacity=1-clamp((t-S[S.length-1][0])/0.4);
+  const bars=document.querySelectorAll('#prog span');
+  bars.forEach((s,k)=>{const [a,b]=S[k+1];s.style.width=(clamp((t-a)/(b-a))*100)+'%';});
+};
+render(0);
+</script>
+</body>
+</html>
