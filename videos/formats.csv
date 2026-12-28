@@ -27,3 +27,4 @@ date,slug,format,voice,seconds,notes
 2026-12-25,umtausch-weihnachten,classic_card_hook3,yes,156,
 2026-12-26,krankmeldung-mythen,myth_fact,yes,149,first myth_fact video (4 claims); hook3
 2026-12-27,brueckentage-2027,step_by_step,yes,121,first step_by_step video (4 steps, calendar cells); hook3; CTA tail reused from 26.12 clip to save credits
+2026-12-28,tabaksteuer-2027,breaking_news,yes,69,first breaking_news video (2 info scenes, عاجل label + ticker); statement hook (hook test week); CTA tail reused from 26.12 clip
