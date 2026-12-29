@@ -1,6 +1,7 @@
-# Recurring case_story characters (fictional) – 3D style, approved by Sultan 29.12.2026
+# Recurring case_story characters (fictional) – 3D style, FINALLY APPROVED by Sultan 29.12.2026 18:25 («اعتمد هذه الشخصيات»)
 Source: Sultan generated the 3D sheet himself (sheet_3d_original.webp, 1472x1616) from our flat sheet; cut out with rembg (u2net_human_seg).
-Files: <name>.png (cut-out, ~230x270) and <name>@2x.png (LANCZOS upscale for 1080x1920 video). For sharper results ask Sultan for single high-res images of a character.
+Files: <name>@2x.png = cut-out for the 1080x1920 video, <name>.png = half size. HIGH-RES (cut from Sultan's single images original_<name>.jpg, ~680x800, may be shown up to ~700 px high): abu_ahmad, umm_ahmad, ahmad, lin, samer, mona. umm_khaled is still the small cut from the sheet (upscaled ~470x530) — show her max ~420 px high until Sultan sends a single image.
+NEW CHARACTERS: never draw or generate one yourself. Send Sultan an English image prompt in the same style ("3D animated movie character, soft lighting, friendly, half body, facing the camera, plain light grey background, high detail, same art style as the BlickDeAr family" + age, hair, clothes colour) and wait for his image; then cut it out (rembg u2net_human_seg) and add it here.
 | file | name | age | role | typical topics | colours |
 |---|---|---|---|---|---|
 | abu_ahmad | أبو أحمد (خالد) | 45 | father, works full time | Lohn, Mindestlohn, Steuern, Kündigung | blue V-neck |
