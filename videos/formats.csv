@@ -29,3 +29,4 @@ date,slug,format,voice,seconds,notes
 2026-12-27,brueckentage-2027,step_by_step,yes,121,first step_by_step video (4 steps, calendar cells); hook3; CTA tail reused from 26.12 clip to save credits
 2026-12-28,tabaksteuer-2027,breaking_news,yes,69,first breaking_news video (2 info scenes, عاجل label + ticker); statement hook (hook test week); CTA tail reused from 26.12 clip
 2026-12-29,entlastungsbetrag-2027,before_after,yes,100,first before_after video (3 info scenes; قبل right/بعد left with arrow ←); statement hook (hook test week); CTA tail reused from 26.12 clip; scene 1 clip trimmed (last sentence cut) to reach ~100 s
+2026-12-30,silvester-feuerwerk,myth_fact,yes,116,2nd myth_fact (3 claims; «غير صحيح» instead of «خرافة» per Sultan 30.12.2026); statement hook (hook test week); CTA tail reused from 26.12 clip (without «نحن نقرأ كل تعليق»); hook 0c and «غير صحيح»/«في مدينتك» spliced as short clips
