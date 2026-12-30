@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<!-- FORMAT myth_fact («حقيقة أم خرافة؟»), approved by Sultan 26.12.2026 (video 2026-12-26_krankmeldung-mythen). Build with templates/reference_build.py adapted: rows/answers use data-at (seconds into scene, from silencedetect of the clip), .claim has data-ask (time of «هل هذا صحيح؟») and data-stamp (time of «خرافة/حقيقة»), stamp sounds in data-sfx (ding for ✅, lowpop for ❌ — lowpop added to the local sfx.py), TA2V = time of the 2nd hook chip, data-out fades an element out (swap container). Remove the auto row clicks from the build (all clicks are in data-sfx). -->
+<!-- FORMAT myth_fact, approved by Sultan 26.12.2026. WORDING RULE (Sultan 30.12.2026, general): NEVER use «خرافة» – say «غير صحيح» (stamp «❌ غير صحيح», narration «هل هذا صحيح؟ … غيرُ صحيح!», question chip «صحيح أم لا؟»); the true stamp stays «✅ حقيقة». (video 2026-12-26_krankmeldung-mythen). Build with templates/reference_build.py adapted: rows/answers use data-at (seconds into scene, from silencedetect of the clip), .claim has data-ask (time of «هل هذا صحيح؟») and data-stamp (time of «خرافة/حقيقة»), stamp sounds in data-sfx (ding for ✅, lowpop for ❌ — lowpop added to the local sfx.py), TA2V = time of the 2nd hook chip, data-out fades an element out (swap container). Remove the auto row clicks from the build (all clicks are in data-sfx). -->
 <meta charset="utf-8">
 <style>
 @font-face{font-family:C;font-weight:600;src:url(../fonts/fontsource-cairo-5.3.0/files/cairo-arabic-600-normal.woff2);unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F;}
@@ -112,11 +112,11 @@ body{font-family:C,sans-serif;color:#fff;position:relative}
 <div class="scene" id="s0">
  <div class="hk" id="hA"><div class="center">
   <div class="q" style="font-size:96px">هل تنتهي الإجازة<br>المرضية بالهاتف؟</div>
-  <div class="q2" id="a2">في يناير… أم هذه خرافة؟</div>
-  <div class="pair"><span class="pc yes" id="pay">✅ حقيقة</span><span class="pc no" id="get">❌ خرافة</span></div>
+  <div class="q2" id="a2">في يناير… أم هذا غير صحيح؟</div>
+  <div class="pair"><span class="pc yes" id="pay">✅ حقيقة</span><span class="pc no" id="get">❌ غير صحيح</span></div>
  </div></div>
  <div class="hk" id="hB"><div class="center">
-  <div class="date" style="font-size:50px;white-space:nowrap"><span class="lt">Krankmeldung</span> · حقيقة أم خرافة؟</div>
+  <div class="date" style="font-size:50px;white-space:nowrap"><span class="lt">Krankmeldung</span> · صحيح أم لا؟</div>
   <div class="big" id="num">4</div>
   <div class="lbl" id="b1">أقوال يصدّقها كثيرون</div>
  </div></div>
@@ -135,14 +135,14 @@ body{font-family:C,sans-serif;color:#fff;position:relative}
 
 <!-- 1 telefonische Krankschreibung -->
 <div class="scene" id="s1" data-sfx='[[9.3,"lowpop"],[14.3,"ding"],[17.45,"click"],[19.8,"click"]]'><div class="center">
-  <div class="kicker">1 من 4 · حقيقة أم خرافة؟</div>
+  <div class="kicker">1 من 4 · صحيح أم لا؟</div>
   <div class="title lt" style="font-size:80px;color:#ffcc00;line-height:1.08">telefonische<br>Krankschreibung</div>
   <div class="sub" style="font-size:54px">الإجازة المرضية بالهاتف</div>
   <div class="claim" data-ask="7.93" data-stamp="9.3"><span class="qm">”</span>
     <div class="who">يقولون:</div>
     <div class="txt">تنتهي في يناير <span class="lt">2027</span></div>
-    <div class="askw"><div class="ask">🤔 حقيقة أم خرافة؟</div><div class="ans" data-at="14.3">✅ القواعد الحالية مستمرة</div></div>
-    <div class="stamp no">❌ خرافة</div>
+    <div class="askw"><div class="ask">🤔 صحيح أم لا؟</div><div class="ans" data-at="14.3">✅ القواعد الحالية مستمرة</div></div>
+    <div class="stamp no">❌ غير صحيح</div>
   </div>
   <div class="chipz" data-at="17.45">
     <div class="cz" data-at="17.45">📞 بالهاتف حتى <span class="cu" data-from="0" data-to="5" data-suf="">5</span> أيام</div>
@@ -152,14 +152,14 @@ body{font-family:C,sans-serif;color:#fff;position:relative}
 
 <!-- 2 Attest -->
 <div class="scene" id="s2" data-sfx='[[9.3,"lowpop"],[10.45,"click"],[13.7,"ding"],[20.05,"click"]]'><div class="center">
-  <div class="kicker">2 من 4 · حقيقة أم خرافة؟</div>
+  <div class="kicker">2 من 4 · صحيح أم لا؟</div>
   <div class="title lt" style="font-size:110px;color:#ffcc00">Attest</div>
   <div class="sub" style="font-size:54px">تقرير الطبيب</div>
   <div class="claim" data-ask="7.9" data-stamp="9.3"><span class="qm">”</span>
     <div class="who">يقولون:</div>
     <div class="txt">المدير لا يحق له أن يطلبه<br>من اليوم الأول</div>
-    <div class="askw"><div class="ask">🤔 حقيقة أم خرافة؟</div><div class="ans" data-at="13.7">✅ يحق له من اليوم الأول · بلا سبب</div></div>
-    <div class="stamp no">❌ خرافة</div>
+    <div class="askw"><div class="ask">🤔 صحيح أم لا؟</div><div class="ans" data-at="13.7">✅ يحق له من اليوم الأول · بلا سبب</div></div>
+    <div class="stamp no">❌ غير صحيح</div>
   </div>
   <div class="list" data-at="10.45" style="margin-top:30px">
     <div class="r" data-at="10.45"><span class="n">القانون: عادةً بعد<small class="lt">§ 5 EFZG</small></span><span class="d ar"><span class="cu" data-from="0" data-to="3" data-suf="">3</span> أيام</span></div>
@@ -169,13 +169,13 @@ body{font-family:C,sans-serif;color:#fff;position:relative}
 
 <!-- 3 krank im Urlaub -->
 <div class="scene" id="s3" data-sfx='[[10.7,"riser"],[12.15,"ding"],[13.3,"click"],[16.9,"click"],[18.8,"click"],[21.1,"click"],[24.2,"click"],[28.6,"click"]]'><div class="center">
-  <div class="kicker">3 من 4 · حقيقة أم خرافة؟</div>
+  <div class="kicker">3 من 4 · صحيح أم لا؟</div>
   <div class="title lt" style="font-size:96px;color:#ffcc00">krank im Urlaub</div>
   <div class="sub" style="font-size:52px">مرضتَ في الإجازة؟</div>
   <div class="claim" data-ask="10.8" data-stamp="12.15"><span class="qm">”</span>
     <div class="who">يقولون:</div>
     <div class="txt">تعود لك أيام الإجازة</div>
-    <div class="askw"><div class="ask">🤔 حقيقة أم خرافة؟</div><div class="ans" data-at="13.3">📄 بشرط: تقرير من الطبيب</div></div>
+    <div class="askw"><div class="ask">🤔 صحيح أم لا؟</div><div class="ans" data-at="13.3">📄 بشرط: تقرير من الطبيب</div></div>
     <div class="stamp yes">✅ حقيقة</div>
   </div>
   <div class="swap">
@@ -191,14 +191,14 @@ body{font-family:C,sans-serif;color:#fff;position:relative}
 
 <!-- 4 Kündigung -->
 <div class="scene" id="s4" data-sfx='[[6.68,"lowpop"],[7.85,"click"],[12.3,"click"],[14.95,"click"],[22.0,"ding"]]'><div class="center">
-  <div class="kicker">4 من 4 · حقيقة أم خرافة؟</div>
+  <div class="kicker">4 من 4 · صحيح أم لا؟</div>
   <div class="title lt" style="font-size:110px;color:#ffcc00">Kündigung</div>
   <div class="sub" style="font-size:54px">الفصل من العمل</div>
   <div class="claim" data-ask="5.3" data-stamp="6.68"><span class="qm">”</span>
     <div class="who">يقولون:</div>
     <div class="txt">لا يمكن فصلك وأنت مريض</div>
-    <div class="askw"><div class="ask">🤔 حقيقة أم خرافة؟</div><div class="ans" data-at="7.85" style="color:#ff7b7b">المرض لا يمنع الفصل</div></div>
-    <div class="stamp no">❌ خرافة</div>
+    <div class="askw"><div class="ask">🤔 صحيح أم لا؟</div><div class="ans" data-at="7.85" style="color:#ff7b7b">المرض لا يمنع الفصل</div></div>
+    <div class="stamp no">❌ غير صحيح</div>
   </div>
   <div class="list" data-at="12.3" style="margin-top:30px;padding:4px 30px">
     <div class="r" data-at="12.3"><span class="n">🛡️ تعمل منذ</span><span class="d ar">أكثر من <span class="cu" data-from="0" data-to="6" data-suf="">6</span> أشهر</span></div>
