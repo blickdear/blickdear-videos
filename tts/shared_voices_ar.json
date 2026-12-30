@@ -10938,6 +10938,110 @@
   ]
  },
  {
+  "name": "Sara - Friendly, Professional and Clear",
+  "voice_id": "gMB389pj77Qe5nErWNjd",
+  "public_owner_id": "0f88c3e95f5c0d7e60f3632395d18e4549ad7e7a5196a7d230629f7a0ecd1277",
+  "gender": "female",
+  "age": "middle_aged",
+  "accent": "modern standard",
+  "language": "ar",
+  "locale": "ar-SA",
+  "descriptive": "calm",
+  "use_case": "informative_educational",
+  "category": "professional",
+  "description": "Friendly and professional female voice.",
+  "cloned_by_count": 56963,
+  "usage_character_count_1y": 73135641,
+  "free_users_allowed": true,
+  "preview_url": "https://api.us.elevenlabs.io/v1/voices/gMB389pj77Qe5nErWNjd/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiY3RzaWE4b0FQaVpLM2tKSDk5YlhlZ2VQbGRpMiIsImZpbGVuYW1lIjoiZ2dMcDBRZ3NucU13MTdna1FKMWsubXAzIiwidGltZXN0YW1wIjoxNzk4NjM5MjAwMDAwMDAwfQ%3D%3D",
+  "verified_languages": [
+   {
+    "language": "ar",
+    "model_id": "eleven_multilingual_v2",
+    "accent": "modern standard",
+    "locale": "ar-SA",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/gMB389pj77Qe5nErWNjd/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiY3RzaWE4b0FQaVpLM2tKSDk5YlhlZ2VQbGRpMiIsImZpbGVuYW1lIjoiZ2dMcDBRZ3NucU13MTdna1FKMWsubXAzIiwidGltZXN0YW1wIjoxNzk4NjM5MjAwMDAwMDAwfQ%3D%3D"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_turbo_v2_5",
+    "accent": "modern standard",
+    "locale": "ar-SA",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/gMB389pj77Qe5nErWNjd/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiY3RzaWE4b0FQaVpLM2tKSDk5YlhlZ2VQbGRpMiIsImZpbGVuYW1lIjoiZ2dMcDBRZ3NucU13MTdna1FKMWsubXAzIiwidGltZXN0YW1wIjoxNzk4NjM5MjAwMDAwMDAwfQ%3D%3D"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v2_5_flash",
+    "accent": "modern standard",
+    "locale": "ar-SA",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/gMB389pj77Qe5nErWNjd/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiY3RzaWE4b0FQaVpLM2tKSDk5YlhlZ2VQbGRpMiIsImZpbGVuYW1lIjoiZ2dMcDBRZ3NucU13MTdna1FKMWsubXAzIiwidGltZXN0YW1wIjoxNzk4NjM5MjAwMDAwMDAwfQ%3D%3D"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_flash_v2_5",
+    "accent": "modern standard",
+    "locale": "ar-SA",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/gMB389pj77Qe5nErWNjd/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiY3RzaWE4b0FQaVpLM2tKSDk5YlhlZ2VQbGRpMiIsImZpbGVuYW1lIjoiZ2dMcDBRZ3NucU13MTdna1FKMWsubXAzIiwidGltZXN0YW1wIjoxNzk4NjM5MjAwMDAwMDAwfQ%3D%3D"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_multilingual_sts_v2",
+    "accent": "modern standard",
+    "locale": "ar-SA",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/gMB389pj77Qe5nErWNjd/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiY3RzaWE4b0FQaVpLM2tKSDk5YlhlZ2VQbGRpMiIsImZpbGVuYW1lIjoiZ2dMcDBRZ3NucU13MTdna1FKMWsubXAzIiwidGltZXN0YW1wIjoxNzk4NjM5MjAwMDAwMDAwfQ%3D%3D"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4",
+    "accent": "modern standard",
+    "locale": "ar-SA",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/gMB389pj77Qe5nErWNjd/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiY3RzaWE4b0FQaVpLM2tKSDk5YlhlZ2VQbGRpMiIsImZpbGVuYW1lIjoiZ2dMcDBRZ3NucU13MTdna1FKMWsubXAzIiwidGltZXN0YW1wIjoxNzk4NjM5MjAwMDAwMDAwfQ%3D%3D"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_eval",
+    "accent": "modern standard",
+    "locale": "ar-SA",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/gMB389pj77Qe5nErWNjd/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiY3RzaWE4b0FQaVpLM2tKSDk5YlhlZ2VQbGRpMiIsImZpbGVuYW1lIjoiZ2dMcDBRZ3NucU13MTdna1FKMWsubXAzIiwidGltZXN0YW1wIjoxNzk4NjM5MjAwMDAwMDAwfQ%3D%3D"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_exp",
+    "accent": "modern standard",
+    "locale": "ar-SA",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/gMB389pj77Qe5nErWNjd/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiY3RzaWE4b0FQaVpLM2tKSDk5YlhlZ2VQbGRpMiIsImZpbGVuYW1lIjoiZ2dMcDBRZ3NucU13MTdna1FKMWsubXAzIiwidGltZXN0YW1wIjoxNzk4NjM5MjAwMDAwMDAwfQ%3D%3D"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_hq",
+    "accent": "modern standard",
+    "locale": "ar-SA",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/gMB389pj77Qe5nErWNjd/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiY3RzaWE4b0FQaVpLM2tKSDk5YlhlZ2VQbGRpMiIsImZpbGVuYW1lIjoiZ2dMcDBRZ3NucU13MTdna1FKMWsubXAzIiwidGltZXN0YW1wIjoxNzk4NjM5MjAwMDAwMDAwfQ%3D%3D"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_post_trained",
+    "accent": "modern standard",
+    "locale": "ar-SA",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/gMB389pj77Qe5nErWNjd/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiY3RzaWE4b0FQaVpLM2tKSDk5YlhlZ2VQbGRpMiIsImZpbGVuYW1lIjoiZ2dMcDBRZ3NucU13MTdna1FKMWsubXAzIiwidGltZXN0YW1wIjoxNzk4NjM5MjAwMDAwMDAwfQ%3D%3D"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_turbo",
+    "accent": "modern standard",
+    "locale": "ar-SA",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/gMB389pj77Qe5nErWNjd/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiY3RzaWE4b0FQaVpLM2tKSDk5YlhlZ2VQbGRpMiIsImZpbGVuYW1lIjoiZ2dMcDBRZ3NucU13MTdna1FKMWsubXAzIiwidGltZXN0YW1wIjoxNzk4NjM5MjAwMDAwMDAwfQ%3D%3D"
+   },
+   {
+    "language": "ar",
+    "model_id": "eleven_v4_turbo_exp",
+    "accent": "modern standard",
+    "locale": "ar-SA",
+    "preview_url": "https://api.us.elevenlabs.io/v1/voices/gMB389pj77Qe5nErWNjd/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiY3RzaWE4b0FQaVpLM2tKSDk5YlhlZ2VQbGRpMiIsImZpbGVuYW1lIjoiZ2dMcDBRZ3NucU13MTdna1FKMWsubXAzIiwidGltZXN0YW1wIjoxNzk4NjM5MjAwMDAwMDAwfQ%3D%3D"
+   }
+  ]
+ },
+ {
   "name": "Areen - Rich, resonant Arabic",
   "voice_id": "s7VusoUfleDWGRQNqsF6",
   "public_owner_id": "79c1fb41d07414bc4f323438d924b45e67ddd99d861f97b133465a38ea922e12",
@@ -12292,110 +12396,6 @@
     "accent": "modern standard",
     "locale": "ar-SA",
     "preview_url": "https://api.us.elevenlabs.io/v1/voices/G1HOkzin3NMwRHSq60UI/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJkZDUxYzYyYzNkNDc0MDdmOGU3YjhkZjQxNTVlNWI3NyIsImZpbGVuYW1lIjoiRkNwTE9LWEt6ZFY5eFpqcUxvYVcubXAzIiwidGltZXN0YW1wIjoxNzk4NjM5MjAwMDAwMDAwfQ%3D%3D"
-   }
-  ]
- },
- {
-  "name": "Sara - Friendly, Professional and Clear",
-  "voice_id": "gMB389pj77Qe5nErWNjd",
-  "public_owner_id": "0f88c3e95f5c0d7e60f3632395d18e4549ad7e7a5196a7d230629f7a0ecd1277",
-  "gender": "female",
-  "age": "middle_aged",
-  "accent": "modern standard",
-  "language": "ar",
-  "locale": "ar-SA",
-  "descriptive": "calm",
-  "use_case": "informative_educational",
-  "category": "professional",
-  "description": "Friendly and professional female voice.",
-  "cloned_by_count": 56902,
-  "usage_character_count_1y": 73035664,
-  "free_users_allowed": true,
-  "preview_url": "https://api.us.elevenlabs.io/v1/voices/gMB389pj77Qe5nErWNjd/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiY3RzaWE4b0FQaVpLM2tKSDk5YlhlZ2VQbGRpMiIsImZpbGVuYW1lIjoiZ2dMcDBRZ3NucU13MTdna1FKMWsubXAzIiwidGltZXN0YW1wIjoxNzk4NjM5MjAwMDAwMDAwfQ%3D%3D",
-  "verified_languages": [
-   {
-    "language": "ar",
-    "model_id": "eleven_multilingual_v2",
-    "accent": "modern standard",
-    "locale": "ar-SA",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/gMB389pj77Qe5nErWNjd/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiY3RzaWE4b0FQaVpLM2tKSDk5YlhlZ2VQbGRpMiIsImZpbGVuYW1lIjoiZ2dMcDBRZ3NucU13MTdna1FKMWsubXAzIiwidGltZXN0YW1wIjoxNzk4NjM5MjAwMDAwMDAwfQ%3D%3D"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_turbo_v2_5",
-    "accent": "modern standard",
-    "locale": "ar-SA",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/gMB389pj77Qe5nErWNjd/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiY3RzaWE4b0FQaVpLM2tKSDk5YlhlZ2VQbGRpMiIsImZpbGVuYW1lIjoiZ2dMcDBRZ3NucU13MTdna1FKMWsubXAzIiwidGltZXN0YW1wIjoxNzk4NjM5MjAwMDAwMDAwfQ%3D%3D"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v2_5_flash",
-    "accent": "modern standard",
-    "locale": "ar-SA",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/gMB389pj77Qe5nErWNjd/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiY3RzaWE4b0FQaVpLM2tKSDk5YlhlZ2VQbGRpMiIsImZpbGVuYW1lIjoiZ2dMcDBRZ3NucU13MTdna1FKMWsubXAzIiwidGltZXN0YW1wIjoxNzk4NjM5MjAwMDAwMDAwfQ%3D%3D"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_flash_v2_5",
-    "accent": "modern standard",
-    "locale": "ar-SA",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/gMB389pj77Qe5nErWNjd/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiY3RzaWE4b0FQaVpLM2tKSDk5YlhlZ2VQbGRpMiIsImZpbGVuYW1lIjoiZ2dMcDBRZ3NucU13MTdna1FKMWsubXAzIiwidGltZXN0YW1wIjoxNzk4NjM5MjAwMDAwMDAwfQ%3D%3D"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_multilingual_sts_v2",
-    "accent": "modern standard",
-    "locale": "ar-SA",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/gMB389pj77Qe5nErWNjd/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiY3RzaWE4b0FQaVpLM2tKSDk5YlhlZ2VQbGRpMiIsImZpbGVuYW1lIjoiZ2dMcDBRZ3NucU13MTdna1FKMWsubXAzIiwidGltZXN0YW1wIjoxNzk4NjM5MjAwMDAwMDAwfQ%3D%3D"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4",
-    "accent": "modern standard",
-    "locale": "ar-SA",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/gMB389pj77Qe5nErWNjd/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiY3RzaWE4b0FQaVpLM2tKSDk5YlhlZ2VQbGRpMiIsImZpbGVuYW1lIjoiZ2dMcDBRZ3NucU13MTdna1FKMWsubXAzIiwidGltZXN0YW1wIjoxNzk4NjM5MjAwMDAwMDAwfQ%3D%3D"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_eval",
-    "accent": "modern standard",
-    "locale": "ar-SA",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/gMB389pj77Qe5nErWNjd/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiY3RzaWE4b0FQaVpLM2tKSDk5YlhlZ2VQbGRpMiIsImZpbGVuYW1lIjoiZ2dMcDBRZ3NucU13MTdna1FKMWsubXAzIiwidGltZXN0YW1wIjoxNzk4NjM5MjAwMDAwMDAwfQ%3D%3D"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_exp",
-    "accent": "modern standard",
-    "locale": "ar-SA",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/gMB389pj77Qe5nErWNjd/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiY3RzaWE4b0FQaVpLM2tKSDk5YlhlZ2VQbGRpMiIsImZpbGVuYW1lIjoiZ2dMcDBRZ3NucU13MTdna1FKMWsubXAzIiwidGltZXN0YW1wIjoxNzk4NjM5MjAwMDAwMDAwfQ%3D%3D"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_hq",
-    "accent": "modern standard",
-    "locale": "ar-SA",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/gMB389pj77Qe5nErWNjd/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiY3RzaWE4b0FQaVpLM2tKSDk5YlhlZ2VQbGRpMiIsImZpbGVuYW1lIjoiZ2dMcDBRZ3NucU13MTdna1FKMWsubXAzIiwidGltZXN0YW1wIjoxNzk4NjM5MjAwMDAwMDAwfQ%3D%3D"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_post_trained",
-    "accent": "modern standard",
-    "locale": "ar-SA",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/gMB389pj77Qe5nErWNjd/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiY3RzaWE4b0FQaVpLM2tKSDk5YlhlZ2VQbGRpMiIsImZpbGVuYW1lIjoiZ2dMcDBRZ3NucU13MTdna1FKMWsubXAzIiwidGltZXN0YW1wIjoxNzk4NjM5MjAwMDAwMDAwfQ%3D%3D"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_turbo",
-    "accent": "modern standard",
-    "locale": "ar-SA",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/gMB389pj77Qe5nErWNjd/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiY3RzaWE4b0FQaVpLM2tKSDk5YlhlZ2VQbGRpMiIsImZpbGVuYW1lIjoiZ2dMcDBRZ3NucU13MTdna1FKMWsubXAzIiwidGltZXN0YW1wIjoxNzk4NjM5MjAwMDAwMDAwfQ%3D%3D"
-   },
-   {
-    "language": "ar",
-    "model_id": "eleven_v4_turbo_exp",
-    "accent": "modern standard",
-    "locale": "ar-SA",
-    "preview_url": "https://api.us.elevenlabs.io/v1/voices/gMB389pj77Qe5nErWNjd/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiY3RzaWE4b0FQaVpLM2tKSDk5YlhlZ2VQbGRpMiIsImZpbGVuYW1lIjoiZ2dMcDBRZ3NucU13MTdna1FKMWsubXAzIiwidGltZXN0YW1wIjoxNzk4NjM5MjAwMDAwMDAwfQ%3D%3D"
    }
   ]
  },
@@ -74402,8 +74402,8 @@
   "use_case": "informative_educational",
   "category": "professional",
   "description": "Natural male Punjabi speaker with a raw, down-to-earth style. He explains things simply, like a friend explaining to you. Speaks clear everyday Punjabi and mixes in common English words smoothly. Great for educational videos, explainers, storytelling, narration, podcasts and e-learning.",
-  "cloned_by_count": 149,
-  "usage_character_count_1y": 147545,
+  "cloned_by_count": 172,
+  "usage_character_count_1y": 202492,
   "free_users_allowed": true,
   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/ff1ff0eba92c449ab3d4984e07056947/voices/zoKRYCfVrJkitAjRNop8/NhZwCRhMRmQ39Mpgbbjm.mp3",
   "verified_languages": [
