@@ -323,19 +323,6 @@
   "category": "professional"
  },
  {
-  "name": "Khaled Alnajjar - Strong and Expressive",
-  "voice_id": "drMurExmkWVIH5nW8snR",
-  "labels": {
-   "age": "middle_aged",
-   "gender": "male",
-   "language": "ar",
-   "descriptive": "deep",
-   "accent": "palestinian",
-   "use_case": "social_media"
-  },
-  "category": "professional"
- },
- {
   "name": "Hijazi - Professional, and Expressive",
   "voice_id": "fkqevZRU7Xj52dY1CTkq",
   "labels": {
@@ -345,6 +332,19 @@
    "descriptive": "professional",
    "accent": "modern standard",
    "use_case": "narrative_story"
+  },
+  "category": "professional"
+ },
+ {
+  "name": "Khaled Alnajjar - Strong and Expressive",
+  "voice_id": "drMurExmkWVIH5nW8snR",
+  "labels": {
+   "age": "middle_aged",
+   "gender": "male",
+   "language": "ar",
+   "descriptive": "deep",
+   "accent": "palestinian",
+   "use_case": "social_media"
   },
   "category": "professional"
  },
