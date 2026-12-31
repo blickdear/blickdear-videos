@@ -274,25 +274,12 @@
   "name": "Anas - Calm, Attractive and Clear",
   "voice_id": "R6nda3uM038xEEKi7GFl",
   "labels": {
-   "gender": "male",
-   "descriptive": "gentle",
-   "use_case": "narrative_story",
-   "language": "ar",
    "age": "middle_aged",
-   "accent": "modern standard"
-  },
-  "category": "professional"
- },
- {
-  "name": "Habibah - Expressive, Clear and Warm",
-  "voice_id": "w4LX7bK479eHGM1k15Em",
-  "labels": {
-   "gender": "female",
-   "descriptive": "pleasant",
-   "use_case": "informative_educational",
+   "gender": "male",
    "language": "ar",
-   "age": "young",
-   "accent": "modern standard"
+   "descriptive": "gentle",
+   "accent": "modern standard",
+   "use_case": "narrative_story"
   },
   "category": "professional"
  },
@@ -300,25 +287,25 @@
   "name": "Chaouki - Deep, Clear and Engaging",
   "voice_id": "G1HOkzin3NMwRHSq60UI",
   "labels": {
-   "gender": "male",
-   "descriptive": "confident",
-   "use_case": "informative_educational",
    "age": "middle_aged",
+   "gender": "male",
+   "accent": "modern standard",
+   "descriptive": "confident",
    "language": "ar",
-   "accent": "modern standard"
+   "use_case": "informative_educational"
   },
   "category": "professional"
  },
  {
-  "name": "Khaled Alnajjar - Strong and Expressive",
-  "voice_id": "drMurExmkWVIH5nW8snR",
+  "name": "Habibah - Expressive, Clear and Warm",
+  "voice_id": "w4LX7bK479eHGM1k15Em",
   "labels": {
-   "gender": "male",
-   "descriptive": "deep",
-   "use_case": "social_media",
-   "age": "middle_aged",
+   "age": "young",
    "language": "ar",
-   "accent": "palestinian"
+   "accent": "modern standard",
+   "descriptive": "pleasant",
+   "gender": "female",
+   "use_case": "informative_educational"
   },
   "category": "professional"
  },
@@ -326,12 +313,25 @@
   "name": "Hamid - Friendly, Natural and Positive",
   "voice_id": "A9ATTqUUQ6GHu0coCz8t",
   "labels": {
+   "age": "young",
+   "accent": "moroccan",
    "gender": "male",
    "descriptive": "pleasant",
-   "use_case": "entertainment_tv",
    "language": "ar",
-   "age": "young",
-   "accent": "moroccan"
+   "use_case": "entertainment_tv"
+  },
+  "category": "professional"
+ },
+ {
+  "name": "Khaled Alnajjar - Strong and Expressive",
+  "voice_id": "drMurExmkWVIH5nW8snR",
+  "labels": {
+   "age": "middle_aged",
+   "gender": "male",
+   "language": "ar",
+   "descriptive": "deep",
+   "accent": "palestinian",
+   "use_case": "social_media"
   },
   "category": "professional"
  },
@@ -339,12 +339,12 @@
   "name": "Hijazi - Professional, and Expressive",
   "voice_id": "fkqevZRU7Xj52dY1CTkq",
   "labels": {
+   "age": "middle_aged",
+   "language": "ar",
    "gender": "male",
    "descriptive": "professional",
-   "use_case": "narrative_story",
-   "language": "ar",
-   "age": "middle_aged",
-   "accent": "modern standard"
+   "accent": "modern standard",
+   "use_case": "narrative_story"
   },
   "category": "professional"
  },
@@ -352,12 +352,12 @@
   "name": "Mazen Lawand - Deep & Professional",
   "voice_id": "rPNcQ53R703tTmtue1AT",
   "labels": {
-   "gender": "male",
-   "descriptive": "confident",
-   "use_case": "advertisement",
-   "language": "ar",
    "age": "middle_aged",
-   "accent": "modern standard"
+   "language": "ar",
+   "accent": "modern standard",
+   "descriptive": "confident",
+   "gender": "male",
+   "use_case": "advertisement"
   },
   "category": "professional"
  }
