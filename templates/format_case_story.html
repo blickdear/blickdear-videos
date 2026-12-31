@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<!-- FORMAT case_story («قصة حالة»), first full video 31.12.2026 (2026-12-31_pflegegrad2-2027), recurring family عائلة أبو أحمد (templates/characters/).
+     Based on format_before_after.html (statement hook of the hook-test week, follow badge, CTA buttons). Scenes: hook (A statement + character, B big number, C title card with character),
+     1 family + letter with stamp («مثال · قصة خيالية»), 2–3 info scenes with characters + cards, ⚠️ warn card with counter, CTA with series line.
+     Elements with data-d appear at that second of the scene (sync with the voice); .ch images breathe/tilt gently. Build: format_case_story_build.py -->
+<meta charset="utf-8">
+<style>
+@font-face{font-family:C;font-weight:600;src:url(../fonts/fontsource-cairo-5.3.0/files/cairo-arabic-600-normal.woff2);unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F;}
+@font-face{font-family:C;font-weight:600;src:url(../fonts/fontsource-cairo-5.3.0/files/cairo-latin-600-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2192;}
+@font-face{font-family:C;font-weight:900;src:url(../fonts/fontsource-cairo-5.3.0/files/cairo-arabic-900-normal.woff2);unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F;}
+@font-face{font-family:C;font-weight:900;src:url(../fonts/fontsource-cairo-5.3.0/files/cairo-latin-900-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2192;}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0b1020}
+body{font-family:C,sans-serif;color:#fff;position:relative}
+#bg{position:absolute;inset:0;background:radial-gradient(1200px 900px at 80% 10%,#1c2a55 0%,rgba(11,16,32,0) 60%),radial-gradient(900px 900px at 10% 95%,#3a1420 0%,rgba(11,16,32,0) 60%),#0b1020}
+#grid{position:absolute;inset:-200px;background-image:linear-gradient(rgba(255,255,255,.04) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.04) 2px,transparent 2px);background-size:90px 90px}
+.flag{position:absolute;left:0;right:0;height:14px;display:flex;direction:ltr}
+.flag i{flex:1}
+.flag i:nth-child(1){background:#111}.flag i:nth-child(2){background:#dd1c1c}.flag i:nth-child(3){background:#ffcc00}
+#top{top:0}
+#brand{position:absolute;top:230px;right:170px;left:80px;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:40px;color:#c9d2ea}
+#brand b{font-weight:900;color:#fff;font-size:46px}
+#brand .h{direction:ltr;color:#ffcc00}
+#prog{position:absolute;top:320px;right:170px;left:80px;display:flex;gap:16px}
+#prog div{flex:1;height:10px;border-radius:6px;background:rgba(255,255,255,.15);overflow:hidden}
+#prog div span{display:block;height:100%;width:0;background:#ffcc00}
+.scene{position:absolute;inset:0;opacity:0}
+.center{position:absolute;left:70px;right:160px;top:400px;bottom:470px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.kicker{font-size:50px;font-weight:600;color:#ffcc00}
+.sub{font-size:84px;font-weight:900;line-height:1.3}
+.title{font-size:82px;font-weight:900;line-height:1.2}
+.de{font-size:42px;font-weight:600;color:#9fb0d8;direction:ltr;margin-top:6px}
+.chips{display:flex;gap:18px;direction:ltr;margin:30px 0 6px;flex-wrap:wrap;justify-content:center}
+.chips span{font-size:46px;font-weight:900;padding:8px 30px;border-radius:22px;background:rgba(255,255,255,.08);border:3px solid rgba(255,255,255,.18)}
+.list{margin-top:30px;width:100%;background:rgba(255,255,255,.06);border:3px solid rgba(255,255,255,.12);border-radius:40px;padding:10px 34px}
+.r{display:flex;justify-content:space-between;align-items:center;padding:16px 0;border-bottom:2px solid rgba(255,255,255,.1)}
+.r:last-child{border-bottom:0}
+.r .n{font-size:52px;font-weight:900;text-align:right;line-height:1.2}
+.r .n small{display:block;font-size:34px;font-weight:600;color:#9fb0d8}
+.r .n .g{color:#ffcc00;font-size:56px}
+.lt{direction:ltr;unicode-bidi:isolate}
+.d{direction:ltr;font-size:60px;font-weight:900;color:#ffcc00;white-space:nowrap}
+.d small{font-size:34px;color:#c9d2ea;font-weight:600}
+.d.red{color:#ff5a5a}
+/* RULE (Sultan 20.12.2026): .d is direction:ltr for formulas/numbers only. Any value that contains Arabic words MUST get class "ar". */
+.d.ar{direction:rtl}
+.status{margin-top:30px;font-size:42px;font-weight:600;padding:12px 40px;border-radius:60px;display:inline-flex;align-items:center;gap:18px;line-height:1.3}
+.status.ok{background:rgba(46,204,113,.16);color:#5fe39a;border:3px solid rgba(95,227,154,.5)}
+.status.wait{background:rgba(255,204,0,.12);color:#ffd84d;border:3px solid rgba(255,216,77,.5)}
+.dot{width:22px;height:22px;border-radius:11px;background:currentColor;flex:none}
+#src{position:absolute;bottom:360px;left:80px;right:170px;text-align:center;font-size:30px;font-weight:600;color:#7f8bab}
+#ai{position:absolute;bottom:310px;left:80px;right:170px;text-align:center;font-size:30px;font-weight:600;color:#5d678a}
+.handle{direction:ltr;font-size:96px;font-weight:900;color:#ffcc00;margin:18px 0}
+.cta{font-size:56px;font-weight:600;color:#c9d2ea;line-height:1.5}
+.fixed{font-size:60px;font-weight:900;line-height:1.45;margin-top:46px}
+.plat{direction:ltr;font-size:44px;font-weight:600;color:#c9d2ea}
+/* breaking_news elements */
+#brk{position:absolute;top:385px;right:170px;display:flex;align-items:center;gap:16px;background:#dd1c1c;color:#fff;font-size:44px;font-weight:900;padding:6px 30px 8px;border-radius:14px;box-shadow:0 8px 30px rgba(221,28,28,.45)}
+#brk i{width:20px;height:20px;border-radius:10px;background:#fff;display:inline-block}
+#tick{position:absolute;left:70px;right:160px;top:1385px;height:76px;border-radius:16px;overflow:hidden;background:rgba(255,204,0,.10);border:3px solid rgba(255,204,0,.45);opacity:0}
+#tick .lab{position:absolute;right:0;top:0;bottom:0;width:150px;background:#dd1c1c;display:flex;align-items:center;justify-content:center;font-size:40px;font-weight:900;z-index:2}
+#tick .run{position:absolute;top:0;bottom:0;right:0;white-space:nowrap;display:flex;align-items:center;font-size:38px;font-weight:900;color:#ffd84d}
+#tick .run b{font-weight:900;margin:0 26px;color:#fff}
+#tick .clip{position:absolute;top:0;bottom:0;left:0;right:150px;overflow:hidden}
+.hk{position:absolute;inset:0}
+.q{font-size:104px;font-weight:900;line-height:1.25}
+.q2{font-size:64px;font-weight:900;color:#ffcc00}
+.date{display:inline-block;font-size:60px;font-weight:900;background:#ffcc00;color:#0b1020;border-radius:30px;padding:10px 40px}
+.big{direction:ltr;font-size:270px;font-weight:900;color:#ffcc00;line-height:1.05;display:inline-block}
+.big small{font-size:120px}
+.lbl{font-size:72px;font-weight:900;line-height:1.25}
+.qs{display:flex;flex-direction:column;gap:24px;margin-top:40px;width:100%}
+.qq{font-size:58px;font-weight:900;background:rgba(255,255,255,.08);border:3px solid rgba(255,255,255,.18);border-radius:34px;padding:16px 36px;text-align:right}
+
+/* before_after elements */
+.ba{display:flex;direction:rtl;align-items:stretch;gap:0;width:100%;margin-top:24px}
+.card{flex:1;border-radius:36px;padding:16px 14px 20px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.card.old{background:rgba(255,255,255,.05);border:3px solid rgba(255,255,255,.16)}
+.card.new{background:rgba(255,204,0,.10);border:4px solid #ffcc00;box-shadow:0 0 40px rgba(255,204,0,.18)}
+.card .tag{font-size:40px;font-weight:900;padding:4px 30px;border-radius:30px;background:rgba(255,255,255,.14);color:#c9d2ea}
+.card.new .tag{background:#ffcc00;color:#0b1020}
+.card .v{direction:ltr;font-size:100px;font-weight:900;line-height:1.15;margin-top:10px;white-space:nowrap}
+.card.old .v{color:#8d97b3}
+.card.new .v{color:#ffcc00}
+.card .v.w{font-size:84px;direction:rtl}
+.card .u{font-size:40px;font-weight:600;color:#c9d2ea;line-height:1.3}
+.arr{width:92px;display:flex;align-items:center;justify-content:center;font-size:76px;font-weight:900;color:#ffcc00;flex:none}
+.mx{margin-top:22px;font-size:36px;font-weight:900;padding:10px 30px;border-radius:24px;background:#ffcc00;color:#0b1020;direction:rtl;display:inline-block}
+.mx.red{background:#dd1c1c;color:#fff}
+/* case_story elements */
+.ex{display:inline-block;font-size:36px;font-weight:900;color:#ffcc00;border:3px solid #ffcc00;border-radius:18px;padding:2px 24px}
+.chars{display:flex;justify-content:center;align-items:flex-end;gap:6px;direction:ltr}
+.chars img{display:block}
+.chars .nm{font-size:34px;font-weight:900;color:#c9d2ea;margin-top:-4px;text-align:center}
+.glow{background:radial-gradient(closest-side,rgba(255,204,0,.22),rgba(255,204,0,0) 75%)}
+.letter{margin-top:18px;width:800px;background:#f4efe3;color:#1b2340;border-radius:26px;padding:18px 30px 24px;box-shadow:0 20px 50px rgba(0,0,0,.45)}
+.letter .from{font-size:38px;font-weight:900;color:#55607e}
+.stamp{display:inline-block;margin-top:4px;font-size:84px;font-weight:900;color:#dd1c1c;border:8px solid #dd1c1c;border-radius:20px;padding:0 34px;direction:ltr;line-height:1.25}
+.letter .ar2{font-size:46px;font-weight:900;color:#1b2340;margin-top:6px}
+.story{width:100%;background:rgba(255,255,255,.07);border:3px solid rgba(255,255,255,.12);border-right:10px solid #ffcc00;border-radius:28px;padding:16px 30px;font-size:44px;font-weight:600;line-height:1.5;text-align:right;margin-top:20px}
+.y{color:#ffcc00}
+.kc{width:100%;display:flex;align-items:center;gap:20px;background:rgba(255,255,255,.07);border:3px solid rgba(255,255,255,.14);border-radius:30px;padding:14px 26px;margin-top:20px;text-align:right}
+.kc .ic{font-size:62px}
+.kc .t{flex:1}
+.kc .t b{display:block;font-size:50px;font-weight:900;color:#ffcc00;direction:ltr;text-align:right;line-height:1.2}
+.kc .t span{font-size:36px;font-weight:600;color:#c9d2ea;line-height:1.3}
+.kc .v{font-size:58px;font-weight:900;white-space:nowrap;color:#ffcc00;text-align:center;line-height:1.1}
+.kc .v small{display:block;font-size:32px;font-weight:600;color:#c9d2ea}
+.warn{width:100%;margin-top:24px;border:5px solid #ffcc00;background:rgba(221,28,28,.13);border-radius:34px;padding:16px 26px 20px;box-shadow:0 0 40px rgba(255,204,0,.15)}
+.warn .h{font-size:50px;font-weight:900;color:#ffcc00}
+.warn .line{font-size:42px;font-weight:600;color:#fff;line-height:1.4}
+.warn .n{direction:ltr;font-size:110px;font-weight:900;color:#ff5a5a;line-height:1.1;display:inline-block}
+.or{font-size:44px;font-weight:900;color:#9fb0d8;margin-top:8px}
+.bigc{direction:ltr;font-size:150px;font-weight:900;color:#ffcc00;line-height:1.05}
+.pill2{display:inline-block;margin-top:10px;font-size:38px;font-weight:900;padding:6px 30px;border-radius:40px;background:rgba(255,255,255,.1);border:3px solid rgba(255,255,255,.25);color:#e6ebf7}
+.bubble{font-size:42px;font-weight:900;background:#fff;color:#0b1020;border-radius:30px;padding:12px 28px;margin-bottom:120px;margin-right:-10px;position:relative}
+.next{margin-top:24px;font-size:40px;font-weight:600;background:rgba(221,28,28,.15);border:3px solid rgba(255,90,90,.5);border-radius:24px;padding:10px 28px;color:#ffd0d0;line-height:1.4}
+</style>
+</head>
+<body>
+<div id="bg"></div><div id="grid"></div>
+<div class="flag" id="top"><i></i><i></i><i></i></div>
+<div id="brand"><span><b>عين على ألمانيا</b></span><span class="h">@blickdear</span></div>
+<div id="prog"><div><span></span></div><div><span></span></div><div><span></span></div></div>
+
+<!-- 0 hook: A family + letter + key number (statement) / B big number / C title card (cover) -->
+<div class="scene" id="s0">
+ <div class="hk" id="hA"><div class="center">
+  <div><span class="ex">مثال · قصة خيالية</span></div>
+  <div class="chars" style="margin-top:10px">
+   <div><img src="characters/umm_ahmad@2x.png" style="height:230px"><div class="nm">أم أحمد</div></div>
+   <div class="glow"><img src="characters/umm_khaled@2x.png" style="height:280px"><div class="nm y">الجدة أم خالد <span class="lt">(73)</span></div></div>
+   <div><img src="characters/abu_ahmad@2x.png" style="height:230px"><div class="nm">أبو أحمد</div></div>
+  </div>
+  <div class="letter" style="margin-top:14px"><div class="from">✉️ رسالة من <span class="lt">Pflegekasse</span></div><div class="stamp" style="transform:rotate(-4deg)">Pflegegrad 2</div><div class="ar2">درجة الرعاية الثانية</div></div>
+  <div class="big" style="font-size:190px;margin-top:10px">347<small>€</small></div>
+  <div class="lbl" style="font-size:54px;color:#c9d2ea;margin-top:-6px">كل شهر · نقداً</div>
+ </div></div>
+ <div class="hk" id="hB"><div class="center">
+  <div class="date">📅 <span class="lt">Pflegegeld 2027</span></div>
+  <div class="lbl" id="b0" style="margin-top:34px">في السنة · نقداً</div>
+  <div class="big" id="num">0<small>€</small></div>
+  <div class="lbl" id="b1" style="font-size:54px;color:#c9d2ea"><span class="lt">347€ × 12</span> شهراً</div>
+ </div></div>
+ <div class="hk" id="hC"><div class="center">
+  <div class="kicker">🎬 قصة حالة · عائلة أبو أحمد</div>
+  <div class="title lt" style="font-size:136px;color:#ffcc00;margin-top:10px;line-height:1.1">Pflegegrad 2</div>
+  <div class="title" style="font-size:72px;margin-top:6px">كم تحصل العائلة<br>في <span class="lt" style="color:#ffcc00">2027</span>؟</div>
+  <div class="qs" style="gap:16px;margin-top:34px">
+    <div class="qq" id="c1" style="font-size:52px">💶 كم تحصل نقداً كل شهر؟</div>
+    <div class="qq" id="c2" style="font-size:52px">🧹 ما الذي ليس نقداً؟</div>
+    <div class="qq" id="c3" style="font-size:52px">😟 من يحصل على أقل؟</div>
+  </div>
+ </div></div>
+</div>
+
+<!-- 2 Pflegegeld / Pflegesachleistung -->
+<div class="scene" id="s1" data-sfx='[[4.3,"cash"]]'><div class="center">
+  <div class="kicker">1 من 3 · المال الشهري</div>
+  <div class="title lt" style="font-size:100px;color:#ffcc00;line-height:1.1">Pflegegeld</div>
+  <div class="sub" style="font-size:50px">مال الرعاية · إذا رعتها العائلة بنفسها</div>
+  <div class="chars" style="margin-top:10px">
+   <div><img class="ch" src="characters/umm_ahmad@2x.png" style="height:190px" data-b="0.2"></div>
+   <div><img class="ch" src="characters/umm_khaled@2x.png" style="height:190px" data-b="0"></div>
+  </div>
+  <div class="bigc"><span class="cu" data-from="0" data-to="347" data-suf="€" data-t="2.9">347€</span></div>
+  <div class="lbl" style="font-size:50px">كل شهر · نقداً</div>
+  <div class="pill2" data-d="9.8">لا زيادة في <span class="lt">2027</span> · <span class="lt">+9€</span> في <span class="lt">2028</span></div>
+  <div class="or" data-d="12.1">أو مع خدمة رعاية 👇</div>
+  <div class="kc" data-d="12.6"><div class="ic">🚑</div><div class="t"><b>Pflegesachleistung</b><span>خدمة رعاية تأتي إلى البيت</span></div><div class="v">حتى <span class="lt">796€</span><small>في الشهر</small></div></div>
+</div></div>
+
+<!-- 3 Entlastungsbetrag + Verhinderungspflege warning -->
+<div class="scene" id="s2" data-sfx='[[0,"riser"],[7.0,"pop"],[26.6,"pop"],[31.6,"ding"]]'><div class="center">
+  <div class="kicker">2 من 3 · وفوق ذلك</div>
+  <div class="kc" data-d="0.3"><div class="ic">🧹</div><div class="t"><b>Entlastungsbetrag</b><span>مبلغ الإعفاء<br>لفواتير المساعدة · ليس نقداً</span></div><div class="v"><span class="lt">393€</span><small>كل <span class="lt">3</span> أشهر</small></div></div>
+  <div class="warn" data-d="7.0" style="background:rgba(255,204,0,.08);padding:14px 24px 16px">
+    <div class="h" style="font-size:46px">❗ مهم جداً: ليس نقداً</div>
+    <div class="line" style="font-size:40px">بل مقابل فواتير خدمات معترف بها:</div>
+    <div style="font-size:42px;font-weight:900;line-height:1.5;margin-top:6px">🧹 تنظيف البيت · 🚶 مرافقة إلى الطبيب<br>🏠 مساعدة الجيران <span style="font-size:32px;color:#c9d2ea">(في بعض الولايات)</span></div>
+  </div>
+  <div class="kc" data-d="22.8" style="margin-top:16px;padding:8px 26px"><div class="ic">🧳</div><div class="t"><b>Verhinderungspflege</b><span>الرعاية البديلة · إذا سافر أبو أحمد</span></div></div>
+  <div class="warn" data-d="26.5">
+    <div class="h">⚠️ انتبه: من يناير في <span class="lt">Pflegegrad 2</span></div>
+    <div><span class="n"><span class="cu" data-from="3539" data-to="1100" data-suf="€" data-t="30.2">1.100€</span></span></div>
+    <div class="line">فقط في السنة · بدل <span class="lt">3.539€</span> حتى الآن</div>
+  </div>
+</div></div>
+
+<!-- 3 Pflegehilfsmittel + Beratungseinsatz -->
+<div class="scene" id="s3" data-sfx='[[6.2,"pop"],[12.9,"pop"],[14.1,"ding"]]'><div class="center">
+  <div class="kicker">3 من 3 · من يحصل على أقل؟</div>
+  <div class="title lt" style="font-size:96px;color:#ffcc00;line-height:1.1">Pflegehilfsmittel</div>
+  <div class="sub" style="font-size:50px">مواد الرعاية: قفازات، مطهّرات…</div>
+  <div class="kc" data-d="6.2"><div class="glow" style="position:relative"><img class="ch" src="characters/umm_khaled@2x.png" style="height:210px;display:block" data-b="0"><span style="position:absolute;left:-6px;top:0;font-size:64px">😟</span></div>
+   <div class="t"><span style="font-size:40px;color:#fff;font-weight:900">الجدة <span class="lt">(73)</span> من يناير:</span><br><span>فقط لمن عمره أقل من <span class="lt">25</span> سنة</span></div>
+   <div class="v" style="color:#ff5a5a"><span class="cu" data-from="42" data-to="0" data-suf="€" data-t="11.4">0€</span><small>بدل <span class="lt">42€</span> بالشهر</small></div></div>
+  <div class="warn" data-d="14.1">
+    <div class="h">⚠️ انتبه: <span class="lt">Beratungseinsatz</span></div>
+    <div class="line" style="font-size:44px;font-weight:900">زيارة استشارة كل <span class="lt">6</span> أشهر<br>مع مال الرعاية</div>
+    <div class="line" style="color:#ffb0b0">وإلا فقد يُخفَّض مال الرعاية</div>
+  </div>
+</div></div>
+
+<!-- 4 CTA -->
+<div class="scene" id="s4" data-sfx='[[10.1,"click"],[10.9,"click"],[13.0,"click"],[13.1,"ding"]]'><div class="center" style="top:370px;bottom:450px">
+  <div class="sub" style="font-size:66px">هل يعتني أحدٌ في عائلتك<br>بشخصٍ كبير في البيت؟</div>
+  <div class="cta" style="margin-top:6px;font-size:50px">اكتب لنا في التعليقات 👇</div>
+  <div class="next">📺 تابعونا لتعرفوا ماذا يحدث<br>مع عائلة أبو أحمد</div>
+  <div class="fixed" style="margin-top:24px;font-size:54px">تابعنا على جميع المنصات<br>لتعرف حقوقك وكل جديد<br>في ألمانيا… <span style="color:#ffcc00">بالعربي</span></div>
+  <div class="handle" style="font-size:88px;margin:10px 0">@blickdear</div>
+  <div class="plat">TikTok • Instagram • Facebook • YouTube</div>
+  <div id="sf" data-clicks="10.1,10.9,13.0" style="display:flex;gap:18px;justify-content:center;margin-top:24px;opacity:0">
+    <div class="btn" style="font-size:40px;font-weight:900;padding:10px 30px;border-radius:50px;" data-off="🔖 احفظ" data-on="✓ محفوظ" data-c0="rgba(255,255,255,.12)" data-c1="#ffcc00" data-t1="#0b1020">🔖 احفظ</div>
+    <div class="btn" style="font-size:40px;font-weight:900;padding:10px 30px;border-radius:50px;" data-off="📤 انشُره" data-on="✓ تم النشر" data-c0="rgba(255,255,255,.12)" data-c1="#2f7cf6" data-t1="#fff">📤 انشُره</div>
+    <div class="btn" style="font-size:40px;font-weight:900;padding:10px 30px;border-radius:50px;" data-off="＋ تابِعنا" data-on="✓ تتابعنا" data-c0="#dd1c1c" data-c1="#1fa863" data-t1="#fff">＋ تابِعنا</div>
+  </div>
+</div></div>
+
+<div id="follow" style="position:absolute;left:0;right:160px;top:1300px;display:flex;justify-content:center;opacity:0"><div style="background:#fe2c55;color:#fff;font-weight:900;font-size:54px;padding:14px 46px;border-radius:60px;box-shadow:0 10px 40px rgba(254,44,85,.45)">＋ تابِعنا <span class="lt">@blickdear</span></div></div>
+
+<svg id="cur" width="70" height="90" viewBox="0 0 24 30" style="position:absolute;left:0;top:0;opacity:0;z-index:50;filter:drop-shadow(0 4px 8px rgba(0,0,0,.6))"><path d="M2 2 L2 24 L8 18 L12 28 L16 26 L12 17 L20 17 Z" fill="#fff" stroke="#0b1020" stroke-width="1.6"/></svg>
+<div id="src">المصادر: <span class="lt">Bundesgesetzblatt · AOK · Verbraucherzentrale · BMG</span></div>
+<div id="ai">محتوى مُعدّ بمساعدة الذكاء الاصطناعي</div>
+<div class="flag" style="bottom:0"><i></i><i></i><i></i></div>
+<script>
+let MB=[0,0];
+const H=[3.4,9.0];
+const NBT=0.75;   /* fraction of phase B at which the voice says the number (set by the build) */
+const S=[[0,14],[14,30],[30,50],[50,74],[74,94]];
+const ease=x=>x<0?0:x>1?1:1-Math.pow(1-x,3);
+const clamp=x=>Math.max(0,Math.min(1,x));
+const fmt=v=>Math.round(v).toString().replace(/\B(?=(\d{3})+(?!\d))/g,'.');
+function hook(t){
+  const A=document.getElementById('hA'),B=document.getElementById('hB'),C=document.getElementById('hC');
+  const pA=t<H[0]?clamp((H[0]-t)/0.15):0, pB=(t>=H[0]&&t<H[1])?Math.min(clamp((t-H[0])/0.15),clamp((H[1]-t)/0.15)):0, pC=t>=H[1]?clamp((t-H[1])/0.15):0;
+  A.style.opacity=t<0.001?1:pA; B.style.opacity=pB; C.style.opacity=pC;
+  A.style.transform=`scale(${1+0.04*ease(t/H[0])})`;
+  B.style.transform=`scale(${1.08-0.08*ease((t-H[0])/0.3)})`; C.style.transform=`scale(${1.06-0.06*ease((t-H[1])/0.3)})`;
+  const n=document.getElementById('num'),T1=H[0]+NBT*(H[1]-H[0]),T0=T1-1.2,ln=t-T0;
+  const v=4164*ease(ln/(T1-T0));
+  n.innerHTML=(ln<0?'0':fmt(v))+'<small>€</small>';
+  const pe=t-T1; n.style.transform=(pe>0&&pe<0.4)?`scale(${1+0.25*Math.sin(Math.PI*pe/0.4)})`:'none';
+  n.style.textShadow=(ln>0&&pe<0)?'0 0 40px rgba(255,204,0,.6)':'none';
+  document.getElementById('b1').style.opacity=clamp((t-T1-0.1)/0.25);
+  const d0c=(S[0][1]-0.5)-(H[1]+0.1);
+  [['c1',H[1]+0.15],['c2',H[1]+0.1+0.3*d0c],['c3',H[1]+0.1+0.6*d0c]].forEach(([id,st])=>{const e=document.getElementById(id),p=ease((t-st)/0.35);e.style.opacity=clamp((t-st)/0.2);e.style.transform=`translateX(${(1-p)*-80}px)`;});
+}
+window.render=function(t){
+  document.getElementById('grid').style.transform=`translateY(${-(t*12)%90}px)`;
+  S.forEach(([a,b],i)=>{
+    const el=document.getElementById('s'+i);
+    const lt=t-a;
+    let op=0;
+    if(t>=a&&t<b){op=Math.min(clamp(lt/0.35),clamp((b-t)/0.3)); if(i==0)op=clamp((b-t)/0.3); if(i==S.length-1)op=clamp(lt/0.35);}
+    el.style.opacity=op;
+    if(i>0){const z=clamp(lt/0.45);el.style.transform=`scale(${1.07-0.07*ease(z)})`;}
+    if(i==0){hook(t);return;}
+    const kids=el.querySelectorAll('.center > *');
+    kids.forEach((k,j)=>{const d=k.dataset.d?+k.dataset.d:0.12*j;const p=ease((lt-d)/0.5);k.style.transform=`translateY(${(1-p)*60}px)`;k.style.opacity=p;});
+    el.querySelectorAll('.ch').forEach(x=>{const bb=+x.dataset.b;x.style.transformOrigin='50% 100%';x.style.transform=`translateY(${-4*Math.sin(2*Math.PI*(t/3+bb))}px) scale(${1+0.015*Math.sin(2*Math.PI*(t/3+bb))}) rotate(${1.5*Math.sin(2*Math.PI*(t/3.4+bb))}deg)`;});
+  });
+  const fl=document.getElementById('follow');const fp=Math.min(clamp((t-MB[0])/0.3),clamp((MB[1]-t)/0.3));fl.style.opacity=fp;document.querySelectorAll('#s1 .or, #s1 .kc').forEach(st=>{if(fp>0)st.style.opacity=Math.min(parseFloat(st.style.opacity||1),1-fp);});fl.style.transform=`scale(${0.9+0.1*fp+0.03*Math.sin(t*8)*fp})`;
+  document.querySelectorAll('.cu').forEach(c=>{const sc=c.closest('.scene');const i=+sc.id.slice(1);if(i==0)return;const lt=t-S[i][0];
+    const t0=c.dataset.t?+c.dataset.t:0.7;const p=ease((lt-t0)/1.4);const f=+c.dataset.from,to=+c.dataset.to;const v=Math.round(f+(to-f)*p);
+    c.textContent=(c.dataset.sign?(v<0?'−':'+'):(v<0?'−':''))+fmt(Math.abs(v))+c.dataset.suf;
+    c.style.textShadow=(p>0&&p<1)?'0 0 24px rgba(255,204,0,.55)':'none';
+    const pe=lt-t0-1.4;c.style.display='inline-block';c.style.transform=(pe>0&&pe<0.35)?`scale(${1+0.22*Math.sin(Math.PI*pe/0.35)})`:'none';});
+  {const a=S[S.length-1][0],lt=t-a,sf=document.getElementById('sf'),cur=document.getElementById('cur');
+   const C=sf.dataset.clicks.split(',').map(Number),B=[...sf.querySelectorAll('.btn')];
+   sf.style.opacity=clamp((lt-(C[0]-1.6))/0.3);
+   const pts=B.map(b=>{const r=b.getBoundingClientRect();return [r.left+r.width*0.55,r.top+r.height*0.55];});
+   let P=[880,1750],t0=C[0]-1.2;
+   if(lt<C[0]-0.1){const k=ease((lt-t0)/0.9);P=[P[0]+(pts[0][0]-P[0])*k,P[1]+(pts[0][1]-P[1])*k];}
+   else{P=pts[0];for(let j=1;j<C.length;j++){const s0=C[j-1]+0.15,s1=C[j]-0.1;if(lt>=s0){const k=ease((lt-s0)/Math.max(0.2,s1-s0));P=[pts[j-1][0]+(pts[j][0]-pts[j-1][0])*k,pts[j-1][1]+(pts[j][1]-pts[j-1][1])*k];}}}
+   const last=C[C.length-1];
+   cur.style.opacity=lt>t0?Math.min(clamp((lt-t0)/0.2),clamp((last+2.5-lt)/0.3)):0;
+   const press=(x)=>(lt>x&&lt<x+0.15)?0.88:1;let pc=1;C.forEach(x=>pc*=press(x));
+   cur.style.transform=`translate(${P[0]-6}px,${P[1]-4}px) scale(${pc})`;
+   B.forEach((b,j)=>{const on=lt>=C[j];b.style.transform=`scale(${press(C[j])})`;b.textContent=on?b.dataset.on:b.dataset.off;
+     b.style.background=on?b.dataset.c1:b.dataset.c0;b.style.color=on?b.dataset.t1:'#fff';b.style.border='3px solid '+(on?b.dataset.c1:'rgba(255,255,255,.35)');});}
+  /* AI note only in the final scene; sources hidden in hook phases A/B and in the CTA */
+  document.getElementById('ai').style.opacity=clamp((t-S[S.length-1][0])/0.4);
+  document.getElementById('src').style.opacity=t<H[1]?0:(t<S[0][1]?clamp((t-H[1])/0.3):1-clamp((t-S[S.length-1][0])/0.4));
+  const bars=document.querySelectorAll('#prog span');
+  bars.forEach((s,k)=>{const [a,b]=S[k+1];s.style.width=(clamp((t-a)/(b-a))*100)+'%';});
+};
+render(0);
+</script>
+</body>
+</html>
