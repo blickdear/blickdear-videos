@@ -27474,8 +27474,8 @@
   "use_case": "social_media",
   "category": "professional",
   "description": "A heavy, melodious Arabic voice that symbolizes strength and chivalry. It is eloquent and expresses feelings and emotions, making you feel as if you are seeing the voice.\n",
-  "cloned_by_count": 91224,
-  "usage_character_count_1y": 189591329,
+  "cloned_by_count": 91260,
+  "usage_character_count_1y": 189782317,
   "free_users_allowed": true,
   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/user/fTWO37tZNnd4ihmohrzHTeGcGxg1/voices/drMurExmkWVIH5nW8snR/fEYj55DSMODMgTJY46dG.mp3",
   "verified_languages": [
@@ -51468,8 +51468,8 @@
   "use_case": "narrative_story",
   "category": "professional",
   "description": "A natural warm and expressive male Arabic voice with clear modern standard Arabic pronunciation.",
-  "cloned_by_count": 1663,
-  "usage_character_count_1y": 4809438,
+  "cloned_by_count": 1667,
+  "usage_character_count_1y": 4832975,
   "free_users_allowed": true,
   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/9e3436a2008b4678b593404a3d461e54/voices/EWL7YWWtO8XZFXJjJcOS/beb8a431-b7a9-4933-94ed-51f98dabff3c.mp3",
   "verified_languages": [
@@ -55273,8 +55273,8 @@
   "use_case": "narrative_story",
   "category": "professional",
   "description": "A natural Arabic-speaking voice with an authentic Iraqi accent, clear pronunciation, and a warm delivery.",
-  "cloned_by_count": 2118,
-  "usage_character_count_1y": 2707947,
+  "cloned_by_count": 2140,
+  "usage_character_count_1y": 2720223,
   "free_users_allowed": true,
   "preview_url": "https://api.us.elevenlabs.io/v1/voices/GnZI8rydE9bsNKQrAhwn/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiIxMmQxYzA0ZGNhOTA0NDYwODI0OTNiYjBlNmIzMmZlMiIsImZpbGVuYW1lIjoiYzI2YTU2ZDUtNmYyMC00ZTZmLWFiZWYtYWQwNWFjZDk1OGFjLm1wMyIsInRpbWVzdGFtcCI6MTc5ODcxNDgwMDAwMDAwMH0%3D",
   "verified_languages": [
