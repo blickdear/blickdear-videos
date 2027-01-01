@@ -61,5 +61,19 @@
   "p_de": 0.957,
   "sentence_heard": "Das Thema heute heißt Kindergeld. Danach geht es weiter.",
   "sentence_lang": "de"
+ },
+ "altersvorsorgedepot__hijazi.wav": {
+  "word_heard": "Altersvorsorge Depot",
+  "word_lang": "de",
+  "p_de": 0.957,
+  "sentence_heard": "Das Thema heute heißt Altersvorsorgedepot. Danach geht es weiter.",
+  "sentence_lang": "de"
+ },
+ "minijob__hijazi.wav": {
+  "word_heard": "Minijob.",
+  "word_lang": "en",
+  "p_de": 0.014,
+  "sentence_heard": "Das Thema heute heißt Mini-Job. Danach geht es weiter.",
+  "sentence_lang": "de"
  }
 }
