@@ -1,6 +1,19 @@
 {
  "tier": "creator",
- "character_count": 1262,
+ "status": "active",
+ "character_count": 1371,
  "character_limit": 121726,
- "next_character_count_reset_unix": 1801494910
+ "next_character_count_reset_unix": 1801494910,
+ "can_extend_character_limit": false,
+ "allowed_to_extend_character_limit": false,
+ "max_character_limit_extension": 0,
+ "voice_slots_used": 0,
+ "voice_limit": 30,
+ "professional_voice_slots_used": 0,
+ "professional_voice_limit": 1,
+ "can_use_instant_voice_cloning": true,
+ "can_use_professional_voice_cloning": true,
+ "billing_period": "monthly_period",
+ "character_refresh_period": "monthly_period",
+ "currency": "usd"
 }
