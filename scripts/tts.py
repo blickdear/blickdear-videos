@@ -23,7 +23,7 @@ try:
 except Exception as e: print("models list failed:", e)
 try:
     sub = json.loads(api("/v1/user/subscription"))
-    json.dump({k: sub.get(k) for k in ("tier", "character_count", "character_limit", "next_character_count_reset_unix")}, open("tts/usage.json", "w"), indent=1)
+    json.dump({k: sub.get(k) for k in ("tier", "status", "character_count", "character_limit", "next_character_count_reset_unix", "can_extend_character_limit", "allowed_to_extend_character_limit", "max_character_limit_extension", "voice_slots_used", "voice_limit", "professional_voice_slots_used", "professional_voice_limit", "can_use_instant_voice_cloning", "can_use_professional_voice_cloning", "billing_period", "character_refresh_period", "currency")}, open("tts/usage.json", "w"), indent=1)
 except Exception as e: print("usage failed:", e, getattr(e, "read", lambda: b"")()[:200])
 # Arabic voices from the shared Voice Library (native speakers) so Claude can compare more natural voices
 try:
