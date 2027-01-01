@@ -40,5 +40,26 @@
   "p_de": 0.403,
   "sentence_heard": "Das Thema heute heißt IKFZ. Danach geht es weiter.",
   "sentence_lang": "de"
+ },
+ "grundzulage__hijazi.wav": {
+  "word_heard": "Grundzulage",
+  "word_lang": "de",
+  "p_de": 0.991,
+  "sentence_heard": "Das Thema heute heißt Grundzulage. Danach geht es weiter.",
+  "sentence_lang": "de"
+ },
+ "kinderzulage__hijazi.wav": {
+  "word_heard": "Kinderzulage",
+  "word_lang": "de",
+  "p_de": 0.735,
+  "sentence_heard": "Das Thema heute heißt Kinderzulage. Danach geht es weiter.",
+  "sentence_lang": "de"
+ },
+ "kindergeld__hijazi.wav": {
+  "word_heard": "Kindergeld",
+  "word_lang": "de",
+  "p_de": 0.957,
+  "sentence_heard": "Das Thema heute heißt Kindergeld. Danach geht es weiter.",
+  "sentence_lang": "de"
  }
 }

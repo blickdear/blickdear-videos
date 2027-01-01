@@ -67036,8 +67036,8 @@
   "use_case": "informative_educational",
   "category": "professional",
   "description": "An adult male Arabic voice with a Saudi accent, suitable for professional narration, corporate presentations, educational content, and everyday conversation.",
-  "cloned_by_count": 1726,
-  "usage_character_count_1y": 3438575,
+  "cloned_by_count": 1727,
+  "usage_character_count_1y": 3446306,
   "free_users_allowed": true,
   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/ffef3757b8f74200aeec611dfdf64045/voices/Rc0jb4oaYXOM4EVr0Jij/c0c6c7c5-6450-4f25-8033-c726d3e75bc4.mp3",
   "verified_languages": [
@@ -72174,8 +72174,8 @@
   "use_case": "informative_educational",
   "category": "professional",
   "description": "Young adult woman with a calm, articulate, and patient voice and a neutral American accent that sounds approachable.",
-  "cloned_by_count": 252,
-  "usage_character_count_1y": 453323,
+  "cloned_by_count": 259,
+  "usage_character_count_1y": 548451,
   "free_users_allowed": false,
   "preview_url": "https://api.us.elevenlabs.io/v1/voices/G60LOLWdQW143Zwf4PnG/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiIyNjhlODFjYmMxOGU0ODAyOTllNTFjMzVjMzc2N2YwMSIsImZpbGVuYW1lIjoiYzIyMDlhNjYtYWFmMS00MGExLTkxZDctODM5YjVmZTJiODE4Lm1wMyIsInRpbWVzdGFtcCI6MTc5ODgxNTYwMDAwMDAwMH0%3D",
   "verified_languages": [
