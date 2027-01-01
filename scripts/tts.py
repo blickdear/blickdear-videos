@@ -54,11 +54,11 @@ def tts(vid, model, text, lang, settings, prev=None, nxt=None):
     if prev: body["previous_text"] = prev
     if nxt: body["next_text"] = nxt
     try:
-        return api(f"/v1/text-to-speech/{vid}?output_format=mp3_44100_128", body)
+        return api(f"/v1/text-to-speech/{vid}?output_format=mp3_44100_192", body)
     except Exception as e:
         print("retry without extras:", e, getattr(e, "read", lambda: b"")()[:300])
         for k in ("previous_text", "next_text"): body.pop(k, None)
-        return api(f"/v1/text-to-speech/{vid}?output_format=mp3_44100_128", body)
+        return api(f"/v1/text-to-speech/{vid}?output_format=mp3_44100_192", body)
 
 def trimmed(src, dst):
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", src, "-af",

@@ -31,7 +31,7 @@ def word(api, vid, vname, model, w):
     os.makedirs(LIB, exist_ok=True); f = os.path.join(LIB, f"{slug(w)}__{vname}.wav")
     if not os.path.exists(f):
         text = f"Das Thema heute heißt: „{w}“. Danach geht es weiter."
-        r = json.loads(api(f"/v1/text-to-speech/{vid}/with-timestamps?output_format=mp3_44100_128", {"text": text, "model_id": model, "language_code": "de",
+        r = json.loads(api(f"/v1/text-to-speech/{vid}/with-timestamps?output_format=mp3_44100_192", {"text": text, "model_id": model, "language_code": "de",
             "voice_settings": {"stability": .6, "similarity_boost": .8, "style": .1, "use_speaker_boost": True}}))
         full = f[:-4] + "__satz.mp3"; open(full, "wb").write(base64.b64decode(r["audio_base64"]))
         al = r["alignment"]; i = "".join(al["characters"]).index(w); j = i + len(w) - 1
