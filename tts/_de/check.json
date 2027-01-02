@@ -103,5 +103,19 @@
   "p_de": 0.985,
   "sentence_heard": "Das Thema heute heißt Sonderkündigungsrecht. Danach geht es weiter.",
   "sentence_lang": "de"
+ },
+ "vergleichsbeitrag__hijazi.wav": {
+  "word_heard": "Vergleichsbeitrag",
+  "word_lang": "de",
+  "p_de": 0.976,
+  "sentence_heard": "Das Thema heute heißt Vergleichsbeitrag. Danach geht es weiter.",
+  "sentence_lang": "de"
+ },
+ "kasko__hijazi.wav": {
+  "word_heard": "Casco.",
+  "word_lang": "en",
+  "p_de": 0.014,
+  "sentence_heard": "Das Thema heute heißt CASCO. Danach geht es weiter.",
+  "sentence_lang": "de"
  }
 }
