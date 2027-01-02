@@ -75,5 +75,33 @@
   "p_de": 0.014,
   "sentence_heard": "Das Thema heute heißt Mini-Job. Danach geht es weiter.",
   "sentence_lang": "de"
+ },
+ "kfz_versicherung__hijazi.wav": {
+  "word_heard": "Kfz-Versicherung",
+  "word_lang": "de",
+  "p_de": 0.909,
+  "sentence_heard": "Das Thema heute heißt KFZ-Versicherung. Danach geht es weiter.",
+  "sentence_lang": "de"
+ },
+ "typklasse__hijazi.wav": {
+  "word_heard": "Typklasse",
+  "word_lang": "de",
+  "p_de": 0.965,
+  "sentence_heard": "Das Thema heute heißt Typklasse. Danach geht es weiter.",
+  "sentence_lang": "de"
+ },
+ "regionalklasse__hijazi.wav": {
+  "word_heard": "Regionalklasse",
+  "word_lang": "de",
+  "p_de": 0.883,
+  "sentence_heard": "Das Thema heute heißt Regionalklasse. Danach geht es weiter.",
+  "sentence_lang": "de"
+ },
+ "sonderkündigungsrecht__hijazi.wav": {
+  "word_heard": "Sonderkündigungsrecht",
+  "word_lang": "de",
+  "p_de": 0.985,
+  "sentence_heard": "Das Thema heute heißt Sonderkündigungsrecht. Danach geht es weiter.",
+  "sentence_lang": "de"
  }
 }
