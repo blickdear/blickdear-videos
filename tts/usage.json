@@ -1,7 +1,7 @@
 {
  "tier": "creator",
  "status": "active",
- "character_count": 1488,
+ "character_count": 2040,
  "character_limit": 121726,
  "next_character_count_reset_unix": 1801494910,
  "can_extend_character_limit": false,
